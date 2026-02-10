@@ -397,59 +397,59 @@ The AI generates test cases with:
 | # | Enhancement | Description |
 |---|-------------|-------------|
 | 1 | **Pre-compute Embeddings** | Generate embeddings when story is created (not during test generation) to reduce generation time |
-| 6 | **Incremental Embedding Updates** | Only re-embed changed sections when story is edited |
+| 2 | **Incremental Embedding Updates** | Only re-embed changed sections when story is edited |
 
 ### 🔍 Advanced Retrieval Techniques
 | # | Enhancement | Description |
 |---|-------------|-------------|
-| 2 | **CRAG (Corrective RAG)** | Evaluate retrieval quality and correct if needed |
-| 2 | **Self-RAG** | Self-reflective retrieval with quality validation |
-| 2 | **Hybrid Retriever** | Combine Dense (embeddings) + Sparse (BM25) + Reranker |
-| 2 | **HyDE** | Hypothetical Document Embeddings for better semantic match |
-| 2 | **Query Expansion & Decomposition** | Expand queries for better coverage |
-| 2 | **Parent-Child Chunking** | Precise matching on small chunks, full context from parent |
-| 2 | **Multi-Index Strategy** | Separate indexes for requirements, test cases, bug reports |
-| 4 | **Project-Level Retrieval** | Combine context from current story + other stories in project |
-| 9 | **Contextual Compression** | Compress retrieved context to most relevant parts |
-| 9 | **Enhanced Metadata Filtering** | Filter by story type, date, author, tags before vector search |
-| 9 | **Dynamic Top-K Selection** | Adjust top_k based on query complexity |
+| 3 | **CRAG (Corrective RAG)** | Evaluate retrieval quality and correct if needed |
+| 4 | **Self-RAG** | Self-reflective retrieval with quality validation |
+| 5 | **Hybrid Retriever** | Combine Dense (embeddings) + Sparse (BM25) + Reranker |
+| 6 | **HyDE** | Hypothetical Document Embeddings for better semantic match |
+| 7 | **Query Expansion & Decomposition** | Expand queries for better coverage |
+| 8 | **Parent-Child Chunking** | Precise matching on small chunks, full context from parent |
+| 9 | **Multi-Index Strategy** | Separate indexes for requirements, test cases, bug reports |
+| 10 | **Project-Level Retrieval** | Combine context from current story + other stories in project |
+| 11 | **Contextual Compression** | Compress retrieved context to most relevant parts |
+| 12 | **Enhanced Metadata Filtering** | Filter by story type, date, author, tags before vector search |
+| 13 | **Dynamic Top-K Selection** | Adjust top_k based on query complexity |
 
 ### 💾 Caching & Performance
 | # | Enhancement | Description |
 |---|-------------|-------------|
-| 5 | **Semantic Cache** | Cache similar queries to avoid redundant LLM calls |
-| 5 | **Tiered Caching (Redis)** | L1: In-memory, L2: Redis, L3: Persistent storage |
-| 11 | **Batch Processing** | Process multiple stories/test cases in parallel |
+| 14 | **Semantic Cache** | Cache similar queries to avoid redundant LLM calls |
+| 15 | **Tiered Caching (Redis)** | L1: In-memory, L2: Redis, L3: Persistent storage |
+| 16 | **Batch Processing** | Process multiple stories/test cases in parallel |
 
 ### 🤖 Prompt & Model Optimization
 | # | Enhancement | Description |
 |---|-------------|-------------|
-| 7 | **Few-Shot Learning** | Include domain-specific examples in prompts |
-| 7 | **Chain-of-Thought Prompting** | Step-by-step reasoning for better test coverage |
-| 7 | **Strict JSON Output** | Enforce JSON schema validation in prompts |
-| 8 | **Model Routing** | Use cheaper models for simple tasks, GPT-4 for complex |
-| 8 | **Parallel Generation** | Generate different test types in parallel |
-| 8 | **Speculative Decoding** | Draft with small model, verify with large model |
+| 17 | **Few-Shot Learning** | Include domain-specific examples in prompts |
+| 18 | **Chain-of-Thought Prompting** | Step-by-step reasoning for better test coverage |
+| 19 | **Strict JSON Output** | Enforce JSON schema validation in prompts |
+| 20 | **Model Routing** | Use cheaper models for simple tasks, GPT-4 for complex |
+| 21 | **Parallel Generation** | Generate different test types in parallel |
+| 22 | **Speculative Decoding** | Draft with small model, verify with large model |
 
 ### 📈 Quality & Learning
 | # | Enhancement | Description |
 |---|-------------|-------------|
-| 10 | **Feedback Loop** | Track user approvals/rejections to improve prompts |
-| 10 | **A/B Testing Prompts** | Test different prompt versions for quality |
-| 10 | **LLM Quality Scoring** | Use separate LLM to score generated test cases |
-| 13 | **Two-Level Approval** | Auto-review by LLM + Manual review by user |
+| 23 | **Feedback Loop** | Track user approvals/rejections to improve prompts |
+| 24 | **A/B Testing Prompts** | Test different prompt versions for quality |
+| 25 | **LLM Quality Scoring** | Use separate LLM to score generated test cases |
+| 26 | **Two-Level Approval** | Auto-review by LLM + Manual review by user |
 
 ### 🔗 Integrations
 | # | Enhancement | Description |
 |---|-------------|-------------|
-| 3 | **Project-Level Input Sources** | Add global documents/context at project level |
-| 12 | **TestRail Integration** | Push approved test cases directly to TestRail |
+| 27 | **Project-Level Input Sources** | Add global documents/context at project level |
+| 28 | **TestRail Integration** | Push approved test cases directly to TestRail |
 
 ### 🔐 Security & User Management
 | # | Enhancement | Description |
 |---|-------------|-------------|
-| 14 | **Login Functionality** | User authentication with session management |
-| 15 | **Role-Based Access** | Normal User, Admin, Super Admin roles |
+| 29 | **Login Functionality** | User authentication with session management |
+| 30 | **Role-Based Access** | Normal User, Admin, Super Admin roles |
 
 ---
 
