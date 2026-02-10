@@ -1,0 +1,82 @@
+{
+  "documents": [
+    {
+      "id": "doc_3321734d",
+      "project_id": "proj_584fd6f3",
+      "story_id": "story_cbefffad",
+      "document_id": "23705585146b2575",
+      "file_name": "manual_story_cbefffad.txt",
+      "file_type": "txt",
+      "doc_type": "requirements",
+      "chunk_count": 1,
+      "file_size_bytes": 1712,
+      "scope": "story",
+      "uploaded_at": "2026-02-10T01:55:25.791774Z"
+    },
+    {
+      "id": "doc_276adec5",
+      "project_id": "proj_584fd6f3",
+      "story_id": "story_cbefffad",
+      "document_id": "23705585146b2575",
+      "file_name": "manual_story_cbefffad.txt",
+      "file_type": "txt",
+      "doc_type": "requirements",
+      "chunk_count": 1,
+      "file_size_bytes": 1712,
+      "scope": "story",
+      "uploaded_at": "2026-02-10T01:59:57.891272Z"
+    },
+    {
+      "id": "doc_a0c7f740",
+      "project_id": "proj_584fd6f3",
+      "story_id": "story_cbefffad",
+      "document_id": "23705585146b2575",
+      "file_name": "manual_story_cbefffad.txt",
+      "file_type": "txt",
+      "doc_type": "requirements",
+      "chunk_count": 1,
+      "file_size_bytes": 1712,
+      "scope": "story",
+      "uploaded_at": "2026-02-10T02:08:09.333483Z"
+    },
+    {
+      "id": "doc_36930c55",
+      "project_id": "proj_584fd6f3",
+      "story_id": "story_46dce643",
+      "document_id": "5ee7456dabe49cc8",
+      "file_name": "manual_story_46dce643.txt",
+      "file_type": "txt",
+      "doc_type": "requirements",
+      "chunk_count": 1,
+      "file_size_bytes": 2414,
+      "scope": "story",
+      "uploaded_at": "2026-02-10T03:06:44.822170Z"
+    },
+    {
+      "id": "doc_49dfb34d",
+      "project_id": "proj_584fd6f3",
+      "story_id": "story_e5795b8f",
+      "document_id": "6c935137b504817e",
+      "file_name": "manual_story_e5795b8f.txt",
+      "file_type": "txt",
+      "doc_type": "requirements",
+      "chunk_count": 1,
+      "file_size_bytes": 1371,
+      "scope": "story",
+      "uploaded_at": "2026-02-10T07:39:56.349645Z"
+    },
+    {
+      "id": "doc_53a51de9",
+      "project_id": "proj_ced8ee2c",
+      "story_id": "story_573d2e5e",
+      "document_id": "8f47a634c770541c",
+      "file_name": "Void_Fill_and_PA_Analysis.docx",
+      "file_type": "docx",
+      "doc_type": "requirements",
+      "chunk_count": 6,
+      "file_size_bytes": 16312,
+      "scope": "story",
+      "uploaded_at": "2026-02-10T07:51:49.148640Z"
+    }
+  ]
+}

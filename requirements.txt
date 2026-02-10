@@ -1,0 +1,51 @@
+# ===========================================
+# QE Test Case Generator POC - Requirements
+# ===========================================
+
+# Core Framework
+fastapi
+uvicorn
+python-dotenv
+pydantic
+pydantic-settings
+
+# AI/ML - OpenAI & Pinecone
+openai
+pinecone
+tiktoken
+
+# Document Processing - Docling (parsing + chunking)
+docling
+docling-core
+python-docx
+PyPDF2
+
+# Numerical Processing
+numpy
+
+# Streamlit UI
+streamlit
+streamlit-option-menu
+
+# Data Processing & Visualization
+pandas
+plotly
+openpyxl  # Excel export
+
+# Integrations - Jira & Confluence (Real API)
+atlassian-python-api
+beautifulsoup4
+
+# HTTP Client
+httpx
+
+# gRPC (required by some dependencies)
+grpcio
+grpcio-tools
+googleapis-common-protos
+
+# Development (optional)
+pytest
+pytest-asyncio
+black
+ruff

@@ -1,0 +1,13 @@
+[
+  {
+    "text": "Title: PLM Enhancement\n\nRequirements:\n## Jira: ERLR-115 - As an editorial team member, I want to access the Rights sharepoint document link directly from the Global Right section of the Product Setup tab, So that I can quickly navigate to relevant rights documentation without leaving the product context. \n\n* Display a label with SharePoint document link embedded in the Global Rights section of Product Setup:\n** *Label:* \"Rights Data User Aid\" (with SharePoint link embedded)\n** *Access:* The link should be accessible to all users who currently have access to the Global Rights section of Product Setup in PROD\n** *Dependency:* SharePoint document link to be provided: [https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]\n\n+*Screenshot of suggested location:*+\u00a0\n\n!image-20260130-161855.png|width=891,alt=\"image-20260130-161855.png\"!\n\n### Acceptance Criteria\n* Display a label with SharePoint document link embedded in the Global Rights section of Product Setup:\n** *Label:* \"Rights Data User Aid\" (with SharePoint link embedded)\n** *Access:* The link should be accessible to all users who currently have access to the Global Rights section of Product Setup in PROD\n** *Dependency:* SharePoint document link to be provided: [https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]\n\n+*Screenshot of suggested location:*+\u00a0\n\n!image-20260130-161855.png|width=891,alt=\"image-20260130-161855.png\"!",
+    "chunk_index": 0,
+    "token_count": 418,
+    "start_char": 0,
+    "end_char": 1688,
+    "headings": [],
+    "page_numbers": [],
+    "doc_items": [],
+    "captions": []
+  }
+]

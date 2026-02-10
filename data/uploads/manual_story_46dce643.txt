@@ -1,0 +1,71 @@
+Title: Enhancements in GBPM
+
+Requirements:
+## Jira: ERLR-106 - As a user with access to the Global Rights page under Rights & Permissions tab, I want to see an updated list of Licensing Rights, So that I can manage rights and permissions effectively.
+
+*Note*: Highlighted in {color:#bf2600}red {color}are the Licensing Rights that are NOT in Prod.
+
+*Licensing Rights to be displayed in sequential order as depicted below:*
+
+# 1st serial
+# 2nd serial
+# Book Club
+# Audio
+# {color:#bf2600}Audio adaptation{color}
+# {color:#bf2600}non dramatic Audio{color}
+# {color:#bf2600}Video adaptation{color}
+# Translation
+# Reprint
+# Permissions, in any media
+# Merchandising
+# All Electronic
+# {color:#bf2600}Electronic Courses{color}
+# {color:#bf2600}AI-Fine Tuning{color}
+# {color:#bf2600}AI-Training Rights{color}
+# {color:#bf2600}AI-RAG/Inference Rights{color}
+# {color:#bf2600}AI-Generative Rights{color}
+# {color:#bf2600}AI-Public Display Rights{color}
+# {color:#bf2600}AI-Product Rights{color}
+# {color:#bf2600}AI-Tokenize{color}
+# {color:#bf2600}AI-Vectorize{color}
+# {color:#bf2600}Multimedia{color}
+# {color:#bf2600}Electronic Media{color}
+# TV/Film
+# {color:#bf2600}Radio{color}
+# {color:#bf2600}Podcast{color}
+# {color:#bf2600}Adaptations{color}
+# {color:#bf2600}Database Rights{color}
+
+### Acceptance Criteria
+*Note*: Highlighted in {color:#bf2600}red {color}are the Licensing Rights that are NOT in Prod.
+
+*Licensing Rights to be displayed in sequential order as depicted below:*
+
+# 1st serial
+# 2nd serial
+# Book Club
+# Audio
+# {color:#bf2600}Audio adaptation{color}
+# {color:#bf2600}non dramatic Audio{color}
+# {color:#bf2600}Video adaptation{color}
+# Translation
+# Reprint
+# Permissions, in any media
+# Merchandising
+# All Electronic
+# {color:#bf2600}Electronic Courses{color}
+# {color:#bf2600}AI-Fine Tuning{color}
+# {color:#bf2600}AI-Training Rights{color}
+# {color:#bf2600}AI-RAG/Inference Rights{color}
+# {color:#bf2600}AI-Generative Rights{color}
+# {color:#bf2600}AI-Public Display Rights{color}
+# {color:#bf2600}AI-Product Rights{color}
+# {color:#bf2600}AI-Tokenize{color}
+# {color:#bf2600}AI-Vectorize{color}
+# {color:#bf2600}Multimedia{color}
+# {color:#bf2600}Electronic Media{color}
+# TV/Film
+# {color:#bf2600}Radio{color}
+# {color:#bf2600}Podcast{color}
+# {color:#bf2600}Adaptations{color}
+# {color:#bf2600}Database Rights{color}

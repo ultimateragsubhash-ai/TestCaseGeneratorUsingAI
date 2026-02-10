@@ -1,0 +1,23 @@
+Title: PLM Enhancement
+
+Requirements:
+## Jira: ERLR-115 - As an editorial team member, I want to access the Rights sharepoint document link directly from the Global Right section of the Product Setup tab, So that I can quickly navigate to relevant rights documentation without leaving the product context. 
+
+* Display a label with SharePoint document link embedded in the Global Rights section of Product Setup:
+** *Label:* "Rights Data User Aid" (with SharePoint link embedded)
+** *Access:* The link should be accessible to all users who currently have access to the Global Rights section of Product Setup in PROD
+** *Dependency:* SharePoint document link to be provided: [https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]
+
++*Screenshot of suggested location:*+ 
+
+!image-20260130-161855.png|width=891,alt="image-20260130-161855.png"!
+
+### Acceptance Criteria
+* Display a label with SharePoint document link embedded in the Global Rights section of Product Setup:
+** *Label:* "Rights Data User Aid" (with SharePoint link embedded)
+** *Access:* The link should be accessible to all users who currently have access to the Global Rights section of Product Setup in PROD
+** *Dependency:* SharePoint document link to be provided: [https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]
+
++*Screenshot of suggested location:*+ 
+
+!image-20260130-161855.png|width=891,alt="image-20260130-161855.png"!

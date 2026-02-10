@@ -1,0 +1,13 @@
+[
+  {
+    "text": "Title: GBPM Enhancement sharepoint\n\nRequirements:\n## Jira: ERLR-107 - As a GBPM user entering data on the Global Rights page, I want to have access to a SharePoint document link, So that I can reference the playbook for clarifications and details when managing licensing rights\n\n* Display a label with SharePoint document link embedded in the Global Rights page:\n** *Label:* \"Rights Data User Aid\" (with SharePoint link embedded)\n** *Access:* The link should be accessible for all users that currently have access to Global rights page in PROD\n** *Dependency:* SharePoint document link to be provided: [+https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx+|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]\n\n### Acceptance Criteria\n* Display a label with SharePoint document link embedded in the Global Rights page:\n** *Label:* \"Rights Data User Aid\" (with SharePoint link embedded)\n** *Access:* The link should be accessible for all users that currently have access to Global rights page in PROD\n** *Dependency:* SharePoint document link to be provided: [+https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx+|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]",
+    "chunk_index": 0,
+    "token_count": 328,
+    "start_char": 0,
+    "end_char": 1357,
+    "headings": [],
+    "page_numbers": [],
+    "doc_items": [],
+    "captions": []
+  }
+]

@@ -1,0 +1,1450 @@
+{
+  "test_cases": [
+    {
+      "test_case_id": "TC-001",
+      "test_case_name": "Verify Rights Data User Aid link is displayed",
+      "test_description": "Ensure the label 'Rights Data User Aid' is displayed in the Global Rights section.",
+      "test_type": "Positive",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights section.",
+      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the Global Rights section.\n   \u2192 Expected: The Global Rights section is visible.\n3. Check for the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "result": "Label is displayed."
+        }
+      },
+      "expected_result": "Label 'Rights Data User Aid' is visible in the Global Rights section.",
+      "postconditions": "User remains on the Product Setup page.",
+      "tags": [
+        "UI",
+        "functional"
+      ],
+      "estimated_duration": "2 minutes",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the Global Rights section.\n   \u2192 Expected: The Global Rights section is visible.\n3. Check for the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Product Setup tab.",
+          "expected_result": "The Product Setup page is displayed."
+        },
+        {
+          "step_no": 2,
+          "action": "Locate the Global Rights section.",
+          "expected_result": "The Global Rights section is visible."
+        },
+        {
+          "step_no": 3,
+          "action": "Check for the label 'Rights Data User Aid'.",
+          "expected_result": "The label 'Rights Data User Aid' is displayed."
+        }
+      ],
+      "id": "tc_83087fc4",
+      "story_id": "story_cbefffad",
+      "generated_at": "2026-02-10T02:09:44.227912Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-002",
+      "test_case_name": "Verify Rights Data User Aid link functionality",
+      "test_description": "Ensure the link redirects to the correct SharePoint document.",
+      "test_type": "Positive",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights section.",
+      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.\n3. Click on the 'Rights Data User Aid' link.\n   \u2192 Expected: User is redirected to the SharePoint document.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "result": "User is redirected to the SharePoint document."
+        }
+      },
+      "expected_result": "User successfully accesses the SharePoint document.",
+      "postconditions": "User is on the SharePoint document page.",
+      "tags": [
+        "UI",
+        "functional",
+        "link"
+      ],
+      "estimated_duration": "3 minutes",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.\n3. Click on the 'Rights Data User Aid' link.\n   \u2192 Expected: User is redirected to the SharePoint document.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Product Setup tab.",
+          "expected_result": "The Product Setup page is displayed."
+        },
+        {
+          "step_no": 2,
+          "action": "Locate the label 'Rights Data User Aid'.",
+          "expected_result": "The label 'Rights Data User Aid' is displayed."
+        },
+        {
+          "step_no": 3,
+          "action": "Click on the 'Rights Data User Aid' link.",
+          "expected_result": "User is redirected to the SharePoint document."
+        }
+      ],
+      "id": "tc_97438eea",
+      "story_id": "story_cbefffad",
+      "generated_at": "2026-02-10T02:09:44.228913Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-003",
+      "test_case_name": "Verify access to Rights Data User Aid link for unauthorized user",
+      "test_description": "Ensure unauthorized users cannot access the link.",
+      "test_type": "Negative",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in without access to the Global Rights section.",
+      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.\n3. Click on the 'Rights Data User Aid' link.\n   \u2192 Expected: Access denied message is displayed.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "result": "Access denied message."
+        }
+      },
+      "expected_result": "User receives an access denied message.",
+      "postconditions": "User remains on the Product Setup page.",
+      "tags": [
+        "UI",
+        "security"
+      ],
+      "estimated_duration": "2 minutes",
+      "automation_candidate": false,
+      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.\n3. Click on the 'Rights Data User Aid' link.\n   \u2192 Expected: Access denied message is displayed.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Product Setup tab.",
+          "expected_result": "The Product Setup page is displayed."
+        },
+        {
+          "step_no": 2,
+          "action": "Locate the label 'Rights Data User Aid'.",
+          "expected_result": "The label 'Rights Data User Aid' is displayed."
+        },
+        {
+          "step_no": 3,
+          "action": "Click on the 'Rights Data User Aid' link.",
+          "expected_result": "Access denied message is displayed."
+        }
+      ],
+      "id": "tc_c7e8e78c",
+      "story_id": "story_cbefffad",
+      "generated_at": "2026-02-10T02:09:44.228913Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-004",
+      "test_case_name": "Verify broken link handling for Rights Data User Aid",
+      "test_description": "Ensure proper error handling for a broken link.",
+      "test_type": "Negative",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights section.",
+      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.\n3. Simulate a broken link for the 'Rights Data User Aid'.\n   \u2192 Expected: Error message is displayed.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "result": "Error message indicating the link is broken."
+        }
+      },
+      "expected_result": "User sees an error message for the broken link.",
+      "postconditions": "User remains on the Product Setup page.",
+      "tags": [
+        "UI",
+        "error handling"
+      ],
+      "estimated_duration": "2 minutes",
+      "automation_candidate": false,
+      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.\n3. Simulate a broken link for the 'Rights Data User Aid'.\n   \u2192 Expected: Error message is displayed.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Product Setup tab.",
+          "expected_result": "The Product Setup page is displayed."
+        },
+        {
+          "step_no": 2,
+          "action": "Locate the label 'Rights Data User Aid'.",
+          "expected_result": "The label 'Rights Data User Aid' is displayed."
+        },
+        {
+          "step_no": 3,
+          "action": "Simulate a broken link for the 'Rights Data User Aid'.",
+          "expected_result": "Error message is displayed."
+        }
+      ],
+      "id": "tc_15bf8969",
+      "story_id": "story_cbefffad",
+      "generated_at": "2026-02-10T02:09:44.228913Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-005",
+      "test_case_name": "Verify label visibility with special characters",
+      "test_description": "Ensure the label displays correctly with special characters.",
+      "test_type": "Boundary",
+      "priority": "Medium",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights section.",
+      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid' with special characters.\n   \u2192 Expected: The label is displayed correctly.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "result": "Label displays correctly with special characters."
+        }
+      },
+      "expected_result": "Label is visible and correctly formatted.",
+      "postconditions": "User remains on the Product Setup page.",
+      "tags": [
+        "UI",
+        "boundary"
+      ],
+      "estimated_duration": "2 minutes",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid' with special characters.\n   \u2192 Expected: The label is displayed correctly.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Product Setup tab.",
+          "expected_result": "The Product Setup page is displayed."
+        },
+        {
+          "step_no": 2,
+          "action": "Locate the label 'Rights Data User Aid' with special characters.",
+          "expected_result": "The label is displayed correctly."
+        }
+      ],
+      "id": "tc_6207563e",
+      "story_id": "story_cbefffad",
+      "generated_at": "2026-02-10T02:09:44.228913Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-006",
+      "test_case_name": "Verify label visibility with long text",
+      "test_description": "Ensure the label displays correctly with long text.",
+      "test_type": "Boundary",
+      "priority": "Medium",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights section.",
+      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid' with long text.\n   \u2192 Expected: The label is displayed correctly without truncation.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "result": "Label displays correctly without truncation."
+        }
+      },
+      "expected_result": "Label is visible and correctly formatted.",
+      "postconditions": "User remains on the Product Setup page.",
+      "tags": [
+        "UI",
+        "boundary"
+      ],
+      "estimated_duration": "2 minutes",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid' with long text.\n   \u2192 Expected: The label is displayed correctly without truncation.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Product Setup tab.",
+          "expected_result": "The Product Setup page is displayed."
+        },
+        {
+          "step_no": 2,
+          "action": "Locate the label 'Rights Data User Aid' with long text.",
+          "expected_result": "The label is displayed correctly without truncation."
+        }
+      ],
+      "id": "tc_1b9a507f",
+      "story_id": "story_cbefffad",
+      "generated_at": "2026-02-10T02:09:44.228913Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-007",
+      "test_case_name": "Verify accessibility of Rights Data User Aid link",
+      "test_description": "Ensure the link is accessible for screen readers.",
+      "test_type": "Security",
+      "priority": "Medium",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights section.",
+      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Use a screen reader to check the label 'Rights Data User Aid'.\n   \u2192 Expected: Screen reader announces the label correctly.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "result": "Screen reader announces the label correctly."
+        }
+      },
+      "expected_result": "Label is accessible for screen readers.",
+      "postconditions": "User remains on the Product Setup page.",
+      "tags": [
+        "UI",
+        "accessibility"
+      ],
+      "estimated_duration": "3 minutes",
+      "automation_candidate": false,
+      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Use a screen reader to check the label 'Rights Data User Aid'.\n   \u2192 Expected: Screen reader announces the label correctly.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Product Setup tab.",
+          "expected_result": "The Product Setup page is displayed."
+        },
+        {
+          "step_no": 2,
+          "action": "Use a screen reader to check the label 'Rights Data User Aid'.",
+          "expected_result": "Screen reader announces the label correctly."
+        }
+      ],
+      "id": "tc_33f14cc7",
+      "story_id": "story_cbefffad",
+      "generated_at": "2026-02-10T02:09:44.228913Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-008",
+      "test_case_name": "Verify link security against XSS",
+      "test_description": "Ensure the link is secure against XSS attacks.",
+      "test_type": "Security",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights section.",
+      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Inject a script into the link.\n   \u2192 Expected: The application does not execute the script.",
+      "test_data": {
+        "inputs": {
+          "malicious_input": "<script>alert('XSS')</script>"
+        },
+        "expected_outputs": {
+          "result": "No script execution."
+        }
+      },
+      "expected_result": "Application is secure against XSS attacks.",
+      "postconditions": "User remains on the Product Setup page.",
+      "tags": [
+        "security",
+        "XSS"
+      ],
+      "estimated_duration": "3 minutes",
+      "automation_candidate": false,
+      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Inject a script into the link.\n   \u2192 Expected: The application does not execute the script.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Product Setup tab.",
+          "expected_result": "The Product Setup page is displayed."
+        },
+        {
+          "step_no": 2,
+          "action": "Inject a script into the link.",
+          "expected_result": "The application does not execute the script."
+        }
+      ],
+      "id": "tc_ed341b20",
+      "story_id": "story_cbefffad",
+      "generated_at": "2026-02-10T02:09:44.228913Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-009",
+      "test_case_name": "Verify link security against CSRF",
+      "test_description": "Ensure the link is secure against CSRF attacks.",
+      "test_type": "Security",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights section.",
+      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Attempt to access the link from an unauthorized source.\n   \u2192 Expected: Access is denied.",
+      "test_data": {
+        "inputs": {
+          "unauthorized_source": "http://malicious-site.com"
+        },
+        "expected_outputs": {
+          "result": "Access denied."
+        }
+      },
+      "expected_result": "Application is secure against CSRF attacks.",
+      "postconditions": "User remains on the Product Setup page.",
+      "tags": [
+        "security",
+        "CSRF"
+      ],
+      "estimated_duration": "3 minutes",
+      "automation_candidate": false,
+      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Attempt to access the link from an unauthorized source.\n   \u2192 Expected: Access is denied.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Product Setup tab.",
+          "expected_result": "The Product Setup page is displayed."
+        },
+        {
+          "step_no": 2,
+          "action": "Attempt to access the link from an unauthorized source.",
+          "expected_result": "Access is denied."
+        }
+      ],
+      "id": "tc_664ce9e1",
+      "story_id": "story_cbefffad",
+      "generated_at": "2026-02-10T02:09:44.228913Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-001",
+      "test_case_name": "Display Licensing Rights in Correct Order",
+      "test_description": "Verify that all licensing rights are displayed in the specified sequential order.",
+      "test_type": "Positive",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights page.",
+      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Verify the displayed licensing rights.\n   \u2192 Expected: Licensing rights are displayed in the following order: 1st serial, 2nd serial, Book Club, Audio, Audio adaptation, non dramatic Audio, Video adaptation, Translation, Reprint, Permissions, in any media, Merchandising, All Electronic, Electronic Courses, AI-Fine Tuning, AI-Training Rights, AI-RAG/Inference Rights, AI-Generative Rights, AI-Public Display Rights, AI-Product Rights, AI-Tokenize, AI-Vectorize, Multimedia, Electronic Media, TV/Film, Radio, Podcast, Adaptations, Database Rights.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "result": "Licensing rights displayed in correct order."
+        }
+      },
+      "expected_result": "All licensing rights are displayed in the correct order.",
+      "postconditions": "User remains on the Global Rights page.",
+      "tags": [
+        "functional",
+        "UI"
+      ],
+      "estimated_duration": "3 minutes",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Verify the displayed licensing rights.\n   \u2192 Expected: Licensing rights are displayed in the following order: 1st serial, 2nd serial, Book Club, Audio, Audio adaptation, non dramatic Audio, Video adaptation, Translation, Reprint, Permissions, in any media, Merchandising, All Electronic, Electronic Courses, AI-Fine Tuning, AI-Training Rights, AI-RAG/Inference Rights, AI-Generative Rights, AI-Public Display Rights, AI-Product Rights, AI-Tokenize, AI-Vectorize, Multimedia, Electronic Media, TV/Film, Radio, Podcast, Adaptations, Database Rights.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
+          "expected_result": "The page loads successfully."
+        },
+        {
+          "step_no": 2,
+          "action": "Verify the displayed licensing rights.",
+          "expected_result": "Licensing rights are displayed in the following order: 1st serial, 2nd serial, Book Club, Audio, Audio adaptation, non dramatic Audio, Video adaptation, Translation, Reprint, Permissions, in any media, Merchandising, All Electronic, Electronic Courses, AI-Fine Tuning, AI-Training Rights, AI-RAG/Inference Rights, AI-Generative Rights, AI-Public Display Rights, AI-Product Rights, AI-Tokenize, AI-Vectorize, Multimedia, Electronic Media, TV/Film, Radio, Podcast, Adaptations, Database Rights."
+        }
+      ],
+      "id": "tc_c99ca073",
+      "story_id": "story_46dce643",
+      "generated_at": "2026-02-10T03:07:40.845708Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-002",
+      "test_case_name": "Verify Presence of All Licensing Rights",
+      "test_description": "Ensure that all licensing rights are present on the Global Rights page.",
+      "test_type": "Positive",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights page.",
+      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Count the number of displayed licensing rights.\n   \u2192 Expected: The count matches the expected number of licensing rights.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "result": "All licensing rights are present."
+        }
+      },
+      "expected_result": "All licensing rights are present on the page.",
+      "postconditions": "User remains on the Global Rights page.",
+      "tags": [
+        "functional",
+        "UI"
+      ],
+      "estimated_duration": "2 minutes",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Count the number of displayed licensing rights.\n   \u2192 Expected: The count matches the expected number of licensing rights.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
+          "expected_result": "The page loads successfully."
+        },
+        {
+          "step_no": 2,
+          "action": "Count the number of displayed licensing rights.",
+          "expected_result": "The count matches the expected number of licensing rights."
+        }
+      ],
+      "id": "tc_a0ba269b",
+      "story_id": "story_46dce643",
+      "generated_at": "2026-02-10T03:07:40.845708Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-003",
+      "test_case_name": "Unauthorized Access to Global Rights Page",
+      "test_description": "Verify that users without access cannot view the Global Rights page.",
+      "test_type": "Negative",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged out or does not have permissions.",
+      "test_steps": "1. Attempt to navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: User is redirected to an access denied page.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "result": "Access denied message."
+        }
+      },
+      "expected_result": "User receives an access denied message.",
+      "postconditions": "User remains on the previous page.",
+      "tags": [
+        "security",
+        "access control"
+      ],
+      "estimated_duration": "2 minutes",
+      "automation_candidate": false,
+      "test_steps_formatted": "1. Attempt to navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: User is redirected to an access denied page.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Attempt to navigate to the Global Rights page under Rights & Permissions tab.",
+          "expected_result": "User is redirected to an access denied page."
+        }
+      ],
+      "id": "tc_013dbbe2",
+      "story_id": "story_46dce643",
+      "generated_at": "2026-02-10T03:07:40.845708Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-004",
+      "test_case_name": "Verify Error Handling for Invalid Permissions",
+      "test_description": "Check the system's response when a user with invalid permissions tries to access the Global Rights page.",
+      "test_type": "Negative",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in with invalid permissions.",
+      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: User is shown an error message indicating insufficient permissions.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "result": "Insufficient permissions error message."
+        }
+      },
+      "expected_result": "User receives an insufficient permissions error message.",
+      "postconditions": "User remains on the previous page.",
+      "tags": [
+        "security",
+        "error handling"
+      ],
+      "estimated_duration": "2 minutes",
+      "automation_candidate": false,
+      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: User is shown an error message indicating insufficient permissions.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
+          "expected_result": "User is shown an error message indicating insufficient permissions."
+        }
+      ],
+      "id": "tc_96409e26",
+      "story_id": "story_46dce643",
+      "generated_at": "2026-02-10T03:07:40.845708Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-005",
+      "test_case_name": "Display Licensing Rights with Special Characters",
+      "test_description": "Verify that licensing rights with special characters are displayed correctly.",
+      "test_type": "Boundary",
+      "priority": "Medium",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights page.",
+      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Verify the display of licensing rights with special characters.\n   \u2192 Expected: Licensing rights with special characters are displayed correctly.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "result": "Licensing rights displayed correctly."
+        }
+      },
+      "expected_result": "Licensing rights with special characters are displayed correctly.",
+      "postconditions": "User remains on the Global Rights page.",
+      "tags": [
+        "functional",
+        "UI"
+      ],
+      "estimated_duration": "3 minutes",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Verify the display of licensing rights with special characters.\n   \u2192 Expected: Licensing rights with special characters are displayed correctly.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
+          "expected_result": "The page loads successfully."
+        },
+        {
+          "step_no": 2,
+          "action": "Verify the display of licensing rights with special characters.",
+          "expected_result": "Licensing rights with special characters are displayed correctly."
+        }
+      ],
+      "id": "tc_efbb9ae5",
+      "story_id": "story_46dce643",
+      "generated_at": "2026-02-10T03:07:40.845708Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-006",
+      "test_case_name": "Display Licensing Rights with Long Names",
+      "test_description": "Verify that licensing rights with long names are displayed without truncation.",
+      "test_type": "Boundary",
+      "priority": "Medium",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights page.",
+      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Verify the display of licensing rights with long names.\n   \u2192 Expected: Licensing rights with long names are displayed without truncation.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "result": "Licensing rights displayed correctly."
+        }
+      },
+      "expected_result": "Licensing rights with long names are displayed correctly.",
+      "postconditions": "User remains on the Global Rights page.",
+      "tags": [
+        "functional",
+        "UI"
+      ],
+      "estimated_duration": "3 minutes",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Verify the display of licensing rights with long names.\n   \u2192 Expected: Licensing rights with long names are displayed without truncation.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
+          "expected_result": "The page loads successfully."
+        },
+        {
+          "step_no": 2,
+          "action": "Verify the display of licensing rights with long names.",
+          "expected_result": "Licensing rights with long names are displayed without truncation."
+        }
+      ],
+      "id": "tc_d504a63d",
+      "story_id": "story_46dce643",
+      "generated_at": "2026-02-10T03:07:40.846708Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-007",
+      "test_case_name": "SQL Injection Attempt on Global Rights Page",
+      "test_description": "Test for SQL injection vulnerability on the Global Rights page.",
+      "test_type": "Security",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights page.",
+      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Input SQL injection code in the search field.\n   \u2192 Expected: The system does not execute the SQL command and displays an error message.",
+      "test_data": {
+        "inputs": {
+          "search": "' OR '1'='1"
+        },
+        "expected_outputs": {
+          "result": "No SQL command executed."
+        }
+      },
+      "expected_result": "The system is secure against SQL injection.",
+      "postconditions": "User remains on the Global Rights page.",
+      "tags": [
+        "security",
+        "vulnerability"
+      ],
+      "estimated_duration": "3 minutes",
+      "automation_candidate": false,
+      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Input SQL injection code in the search field.\n   \u2192 Expected: The system does not execute the SQL command and displays an error message.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
+          "expected_result": "The page loads successfully."
+        },
+        {
+          "step_no": 2,
+          "action": "Input SQL injection code in the search field.",
+          "expected_result": "The system does not execute the SQL command and displays an error message."
+        }
+      ],
+      "id": "tc_1ac664d0",
+      "story_id": "story_46dce643",
+      "generated_at": "2026-02-10T03:07:40.846708Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-008",
+      "test_case_name": "Cross-Site Scripting (XSS) Attempt on Global Rights Page",
+      "test_description": "Test for XSS vulnerability on the Global Rights page.",
+      "test_type": "Security",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights page.",
+      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Input XSS script in the search field.\n   \u2192 Expected: The system does not execute the script and displays an error message.",
+      "test_data": {
+        "inputs": {
+          "search": "<script>alert('XSS')</script>"
+        },
+        "expected_outputs": {
+          "result": "No script executed."
+        }
+      },
+      "expected_result": "The system is secure against XSS attacks.",
+      "postconditions": "User remains on the Global Rights page.",
+      "tags": [
+        "security",
+        "vulnerability"
+      ],
+      "estimated_duration": "3 minutes",
+      "automation_candidate": false,
+      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Input XSS script in the search field.\n   \u2192 Expected: The system does not execute the script and displays an error message.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
+          "expected_result": "The page loads successfully."
+        },
+        {
+          "step_no": 2,
+          "action": "Input XSS script in the search field.",
+          "expected_result": "The system does not execute the script and displays an error message."
+        }
+      ],
+      "id": "tc_4192c208",
+      "story_id": "story_46dce643",
+      "generated_at": "2026-02-10T03:07:40.846708Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-009",
+      "test_case_name": "Verify Performance Under Load",
+      "test_description": "Check the performance of the Global Rights page under heavy load.",
+      "test_type": "Boundary",
+      "priority": "Medium",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights page.",
+      "test_steps": "1. Simulate multiple users accessing the Global Rights page simultaneously.\n   \u2192 Expected: The page loads within acceptable time limits.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "result": "Page loads successfully under load."
+        }
+      },
+      "expected_result": "The Global Rights page performs well under load.",
+      "postconditions": "User remains on the Global Rights page.",
+      "tags": [
+        "performance",
+        "load testing"
+      ],
+      "estimated_duration": "5 minutes",
+      "automation_candidate": false,
+      "test_steps_formatted": "1. Simulate multiple users accessing the Global Rights page simultaneously.\n   \u2192 Expected: The page loads within acceptable time limits.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Simulate multiple users accessing the Global Rights page simultaneously.",
+          "expected_result": "The page loads within acceptable time limits."
+        }
+      ],
+      "id": "tc_502031ee",
+      "story_id": "story_46dce643",
+      "generated_at": "2026-02-10T03:07:40.846708Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-010",
+      "test_case_name": "Verify Data Integrity of Licensing Rights",
+      "test_description": "Ensure that the data displayed matches the expected licensing rights data.",
+      "test_type": "Integration",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights page.",
+      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Compare displayed licensing rights with the database records.\n   \u2192 Expected: Displayed rights match the database records.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "result": "Data integrity verified."
+        }
+      },
+      "expected_result": "The displayed licensing rights match the expected data.",
+      "postconditions": "User remains on the Global Rights page.",
+      "tags": [
+        "integration",
+        "data validation"
+      ],
+      "estimated_duration": "4 minutes",
+      "automation_candidate": false,
+      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Compare displayed licensing rights with the database records.\n   \u2192 Expected: Displayed rights match the database records.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
+          "expected_result": "The page loads successfully."
+        },
+        {
+          "step_no": 2,
+          "action": "Compare displayed licensing rights with the database records.",
+          "expected_result": "Displayed rights match the database records."
+        }
+      ],
+      "id": "tc_b57daa09",
+      "story_id": "story_46dce643",
+      "generated_at": "2026-02-10T03:07:40.846708Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-001",
+      "test_case_name": "Verify SharePoint link is displayed correctly",
+      "test_description": "Ensure the SharePoint document link is displayed with the correct label on the Global Rights page.",
+      "test_type": "Positive",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights page.",
+      "test_steps": "1. Navigate to the Global Rights page.\n   \u2192 Expected: The Global Rights page is displayed.\n2. Locate the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is visible.\n3. Verify the SharePoint link is embedded in the label.\n   \u2192 Expected: The SharePoint link is correctly embedded and clickable.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "label": "Rights Data User Aid",
+          "link": "https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx"
+        }
+      },
+      "expected_result": "The SharePoint link is displayed correctly with the label.",
+      "postconditions": "User remains on the Global Rights page.",
+      "tags": [
+        "UI",
+        "functional"
+      ],
+      "estimated_duration": "3 minutes",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Navigate to the Global Rights page.\n   \u2192 Expected: The Global Rights page is displayed.\n2. Locate the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is visible.\n3. Verify the SharePoint link is embedded in the label.\n   \u2192 Expected: The SharePoint link is correctly embedded and clickable.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Global Rights page.",
+          "expected_result": "The Global Rights page is displayed."
+        },
+        {
+          "step_no": 2,
+          "action": "Locate the label 'Rights Data User Aid'.",
+          "expected_result": "The label 'Rights Data User Aid' is visible."
+        },
+        {
+          "step_no": 3,
+          "action": "Verify the SharePoint link is embedded in the label.",
+          "expected_result": "The SharePoint link is correctly embedded and clickable."
+        }
+      ],
+      "id": "tc_8622aa2e",
+      "story_id": "story_e5795b8f",
+      "generated_at": "2026-02-10T07:41:04.975766Z",
+      "approval_status": "approved",
+      "sent_for_approval_at": "2026-02-10T07:42:48.817521Z",
+      "approved_at": "2026-02-10T07:43:03.627622Z"
+    },
+    {
+      "test_case_id": "TC-002",
+      "test_case_name": "Verify SharePoint link accessibility for authorized users",
+      "test_description": "Ensure that authorized users can access the SharePoint document link.",
+      "test_type": "Positive",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights page.",
+      "test_steps": "1. Navigate to the Global Rights page.\n   \u2192 Expected: The Global Rights page is displayed.\n2. Click on the 'Rights Data User Aid' link.\n   \u2192 Expected: The SharePoint document opens in a new tab.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "link_access": "SharePoint document opens successfully"
+        }
+      },
+      "expected_result": "The SharePoint document opens successfully for authorized users.",
+      "postconditions": "User can view the SharePoint document.",
+      "tags": [
+        "UI",
+        "functional",
+        "accessibility"
+      ],
+      "estimated_duration": "2 minutes",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Navigate to the Global Rights page.\n   \u2192 Expected: The Global Rights page is displayed.\n2. Click on the 'Rights Data User Aid' link.\n   \u2192 Expected: The SharePoint document opens in a new tab.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Global Rights page.",
+          "expected_result": "The Global Rights page is displayed."
+        },
+        {
+          "step_no": 2,
+          "action": "Click on the 'Rights Data User Aid' link.",
+          "expected_result": "The SharePoint document opens in a new tab."
+        }
+      ],
+      "id": "tc_775290e0",
+      "story_id": "story_e5795b8f",
+      "generated_at": "2026-02-10T07:41:04.975766Z",
+      "approval_status": "approved",
+      "sent_for_approval_at": "2026-02-10T07:42:48.817521Z",
+      "approved_at": "2026-02-10T07:43:03.627622Z"
+    },
+    {
+      "test_case_id": "TC-003",
+      "test_case_name": "Verify SharePoint link is not accessible for unauthorized users",
+      "test_description": "Ensure that unauthorized users cannot access the SharePoint document link.",
+      "test_type": "Negative",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in but does not have access to the Global Rights page.",
+      "test_steps": "1. Navigate to the Global Rights page.\n   \u2192 Expected: The Global Rights page is displayed.\n2. Attempt to click on the 'Rights Data User Aid' link.\n   \u2192 Expected: Access denied or error message is displayed.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "error_message": "Access denied"
+        }
+      },
+      "expected_result": "Unauthorized users receive an access denied message.",
+      "postconditions": "User remains on the Global Rights page.",
+      "tags": [
+        "UI",
+        "security"
+      ],
+      "estimated_duration": "2 minutes",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Navigate to the Global Rights page.\n   \u2192 Expected: The Global Rights page is displayed.\n2. Attempt to click on the 'Rights Data User Aid' link.\n   \u2192 Expected: Access denied or error message is displayed.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Global Rights page.",
+          "expected_result": "The Global Rights page is displayed."
+        },
+        {
+          "step_no": 2,
+          "action": "Attempt to click on the 'Rights Data User Aid' link.",
+          "expected_result": "Access denied or error message is displayed."
+        }
+      ],
+      "id": "tc_211d585c",
+      "story_id": "story_e5795b8f",
+      "generated_at": "2026-02-10T07:41:04.975766Z",
+      "approval_status": "approved",
+      "sent_for_approval_at": "2026-02-10T07:42:48.817521Z",
+      "approved_at": "2026-02-10T07:43:03.627622Z"
+    },
+    {
+      "test_case_id": "TC-004",
+      "test_case_name": "Verify error handling for broken SharePoint link",
+      "test_description": "Ensure that the application handles errors gracefully if the SharePoint link is broken.",
+      "test_type": "Negative",
+      "priority": "Medium",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is logged in and has access to the Global Rights page.",
+      "test_steps": "1. Navigate to the Global Rights page.\n   \u2192 Expected: The Global Rights page is displayed.\n2. Simulate a broken link for 'Rights Data User Aid'.\n   \u2192 Expected: An error message is displayed when the link is clicked.",
+      "test_data": {
+        "inputs": {},
+        "expected_outputs": {
+          "error_message": "The document is not available"
+        }
+      },
+      "expected_result": "The application displays an appropriate error message for a broken link.",
+      "postconditions": "User remains on the Global Rights page.",
+      "tags": [
+        "UI",
+        "error handling"
+      ],
+      "estimated_duration": "3 minutes",
+      "automation_candidate": false,
+      "test_steps_formatted": "1. Navigate to the Global Rights page.\n   \u2192 Expected: The Global Rights page is displayed.\n2. Simulate a broken link for 'Rights Data User Aid'.\n   \u2192 Expected: An error message is displayed when the link is clicked.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Navigate to the Global Rights page.",
+          "expected_result": "The Global Rights page is displayed."
+        },
+        {
+          "step_no": 2,
+          "action": "Simulate a broken link for 'Rights Data User Aid'.",
+          "expected_result": "An error message is displayed when the link is clicked."
+        }
+      ],
+      "id": "tc_c64abe2c",
+      "story_id": "story_e5795b8f",
+      "generated_at": "2026-02-10T07:41:04.975766Z",
+      "approval_status": "approved",
+      "sent_for_approval_at": "2026-02-10T07:42:48.817521Z",
+      "approved_at": "2026-02-10T07:43:03.627622Z"
+    },
+    {
+      "test_case_id": "TC-001",
+      "test_case_name": "Verify void fill message displayed",
+      "test_description": "Ensure the system displays 'Requires Void Fill' message when an FCC is flagged.",
+      "test_type": "Positive",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "FCC is flagged for void fill in the system.",
+      "test_steps": "1. Access the flagged FCC in the system.\n   \u2192 Expected: The message 'Requires Void Fill' is displayed.",
+      "test_data": {
+        "inputs": {
+          "fcc_id": "FCC12345"
+        },
+        "expected_outputs": {
+          "message": "Requires Void Fill"
+        }
+      },
+      "expected_result": "The void fill message is correctly displayed.",
+      "postconditions": "Message is displayed for the operator.",
+      "tags": [
+        "void_fill",
+        "positive"
+      ],
+      "estimated_duration": "1 minute",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Access the flagged FCC in the system.\n   \u2192 Expected: The message 'Requires Void Fill' is displayed.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Access the flagged FCC in the system.",
+          "expected_result": "The message 'Requires Void Fill' is displayed."
+        }
+      ],
+      "id": "tc_f6acfe06",
+      "story_id": "story_573d2e5e",
+      "generated_at": "2026-02-10T07:52:50.983099Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-002",
+      "test_case_name": "Verify void fill message not displayed for non-flagged FCC",
+      "test_description": "Ensure no void fill message is displayed for FCC not flagged.",
+      "test_type": "Negative",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "FCC is not flagged for void fill in the system.",
+      "test_steps": "1. Access the non-flagged FCC in the system.\n   \u2192 Expected: No void fill message is displayed.",
+      "test_data": {
+        "inputs": {
+          "fcc_id": "FCC67890"
+        },
+        "expected_outputs": {
+          "message": "No message"
+        }
+      },
+      "expected_result": "No void fill message is displayed.",
+      "postconditions": "System remains in normal state.",
+      "tags": [
+        "void_fill",
+        "negative"
+      ],
+      "estimated_duration": "1 minute",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Access the non-flagged FCC in the system.\n   \u2192 Expected: No void fill message is displayed.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Access the non-flagged FCC in the system.",
+          "expected_result": "No void fill message is displayed."
+        }
+      ],
+      "id": "tc_67a39b3d",
+      "story_id": "story_573d2e5e",
+      "generated_at": "2026-02-10T07:52:50.983099Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-003",
+      "test_case_name": "Verify operator can add void fill paper",
+      "test_description": "Ensure the operator can successfully add void fill paper to the carton.",
+      "test_type": "Positive",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "Operator is logged in and has access to the flagged FCC.",
+      "test_steps": "1. Open the carton for the flagged FCC.\n   \u2192 Expected: Carton opens successfully.\n2. Add void fill paper as needed.\n   \u2192 Expected: Paper is added without errors.\n3. Close the carton.\n   \u2192 Expected: Carton closes successfully.",
+      "test_data": {
+        "inputs": {
+          "fcc_id": "FCC12345",
+          "paper_weight": "0.5 kg"
+        },
+        "expected_outputs": {
+          "status": "Carton closed"
+        }
+      },
+      "expected_result": "Void fill paper is added and carton is closed.",
+      "postconditions": "Carton is sealed and ready for shipping.",
+      "tags": [
+        "void_fill",
+        "positive"
+      ],
+      "estimated_duration": "3 minutes",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Open the carton for the flagged FCC.\n   \u2192 Expected: Carton opens successfully.\n2. Add void fill paper as needed.\n   \u2192 Expected: Paper is added without errors.\n3. Close the carton.\n   \u2192 Expected: Carton closes successfully.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Open the carton for the flagged FCC.",
+          "expected_result": "Carton opens successfully."
+        },
+        {
+          "step_no": 2,
+          "action": "Add void fill paper as needed.",
+          "expected_result": "Paper is added without errors."
+        },
+        {
+          "step_no": 3,
+          "action": "Close the carton.",
+          "expected_result": "Carton closes successfully."
+        }
+      ],
+      "id": "tc_f8570a34",
+      "story_id": "story_573d2e5e",
+      "generated_at": "2026-02-10T07:52:50.983099Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-004",
+      "test_case_name": "Verify error when adding excessive void fill paper",
+      "test_description": "Ensure the system handles error when too much void fill paper is added.",
+      "test_type": "Negative",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "Operator is logged in and has access to the flagged FCC.",
+      "test_steps": "1. Open the carton for the flagged FCC.\n   \u2192 Expected: Carton opens successfully.\n2. Add excessive void fill paper (e.g., 10 kg).\n   \u2192 Expected: Error message is displayed.",
+      "test_data": {
+        "inputs": {
+          "fcc_id": "FCC12345",
+          "paper_weight": "10 kg"
+        },
+        "expected_outputs": {
+          "error": "Exceeds maximum void fill weight"
+        }
+      },
+      "expected_result": "Error is displayed for excessive weight.",
+      "postconditions": "Carton remains open for correction.",
+      "tags": [
+        "void_fill",
+        "negative"
+      ],
+      "estimated_duration": "2 minutes",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Open the carton for the flagged FCC.\n   \u2192 Expected: Carton opens successfully.\n2. Add excessive void fill paper (e.g., 10 kg).\n   \u2192 Expected: Error message is displayed.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Open the carton for the flagged FCC.",
+          "expected_result": "Carton opens successfully."
+        },
+        {
+          "step_no": 2,
+          "action": "Add excessive void fill paper (e.g., 10 kg).",
+          "expected_result": "Error message is displayed."
+        }
+      ],
+      "id": "tc_b71f1636",
+      "story_id": "story_573d2e5e",
+      "generated_at": "2026-02-10T07:52:50.983099Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-005",
+      "test_case_name": "Verify void fill weight calculation",
+      "test_description": "Ensure the system calculates the correct void fill weight based on volume.",
+      "test_type": "Boundary",
+      "priority": "Medium",
+      "acceptance_criteria": "AC1",
+      "preconditions": "Carton volume is known.",
+      "test_steps": "1. Input carton volume of 0.01 m\u00b3.\n   \u2192 Expected: System calculates void fill weight.",
+      "test_data": {
+        "inputs": {
+          "carton_volume": "0.01 m\u00b3"
+        },
+        "expected_outputs": {
+          "void_fill_weight": "1 kg"
+        }
+      },
+      "expected_result": "Void fill weight is calculated as 1 kg.",
+      "postconditions": "Weight is stored in the system.",
+      "tags": [
+        "void_fill",
+        "boundary"
+      ],
+      "estimated_duration": "1 minute",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Input carton volume of 0.01 m\u00b3.\n   \u2192 Expected: System calculates void fill weight.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Input carton volume of 0.01 m\u00b3.",
+          "expected_result": "System calculates void fill weight."
+        }
+      ],
+      "id": "tc_824bcbe0",
+      "story_id": "story_573d2e5e",
+      "generated_at": "2026-02-10T07:52:50.983099Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-006",
+      "test_case_name": "Verify security against unauthorized access",
+      "test_description": "Ensure unauthorized users cannot access the void fill functionality.",
+      "test_type": "Security",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is not logged in or lacks permissions.",
+      "test_steps": "1. Attempt to access the void fill functionality.\n   \u2192 Expected: Access is denied.",
+      "test_data": {
+        "inputs": {
+          "user_role": "guest"
+        },
+        "expected_outputs": {
+          "access": "denied"
+        }
+      },
+      "expected_result": "Unauthorized access is blocked.",
+      "postconditions": "User remains in the previous state.",
+      "tags": [
+        "void_fill",
+        "security"
+      ],
+      "estimated_duration": "1 minute",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Attempt to access the void fill functionality.\n   \u2192 Expected: Access is denied.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Attempt to access the void fill functionality.",
+          "expected_result": "Access is denied."
+        }
+      ],
+      "id": "tc_682298b8",
+      "story_id": "story_573d2e5e",
+      "generated_at": "2026-02-10T07:52:50.983099Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-007",
+      "test_case_name": "Verify error handling for invalid FCC ID",
+      "test_description": "Ensure the system handles invalid FCC IDs gracefully.",
+      "test_type": "Negative",
+      "priority": "Medium",
+      "acceptance_criteria": "AC1",
+      "preconditions": "Operator is logged in.",
+      "test_steps": "1. Input an invalid FCC ID.\n   \u2192 Expected: Error message is displayed.",
+      "test_data": {
+        "inputs": {
+          "fcc_id": "INVALID_FCC"
+        },
+        "expected_outputs": {
+          "error": "Invalid FCC ID"
+        }
+      },
+      "expected_result": "Error is displayed for invalid FCC ID.",
+      "postconditions": "System remains in normal state.",
+      "tags": [
+        "void_fill",
+        "negative"
+      ],
+      "estimated_duration": "1 minute",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Input an invalid FCC ID.\n   \u2192 Expected: Error message is displayed.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Input an invalid FCC ID.",
+          "expected_result": "Error message is displayed."
+        }
+      ],
+      "id": "tc_ebec85ee",
+      "story_id": "story_573d2e5e",
+      "generated_at": "2026-02-10T07:52:50.983099Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-008",
+      "test_case_name": "Verify boundary condition for minimum carton volume",
+      "test_description": "Ensure the system handles minimum carton volume correctly.",
+      "test_type": "Boundary",
+      "priority": "Medium",
+      "acceptance_criteria": "AC1",
+      "preconditions": "Carton volume is known.",
+      "test_steps": "1. Input carton volume of 0 m\u00b3.\n   \u2192 Expected: System handles the minimum volume without errors.",
+      "test_data": {
+        "inputs": {
+          "carton_volume": "0 m\u00b3"
+        },
+        "expected_outputs": {
+          "void_fill_weight": "0 kg"
+        }
+      },
+      "expected_result": "Void fill weight is calculated as 0 kg.",
+      "postconditions": "Weight is stored in the system.",
+      "tags": [
+        "void_fill",
+        "boundary"
+      ],
+      "estimated_duration": "1 minute",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Input carton volume of 0 m\u00b3.\n   \u2192 Expected: System handles the minimum volume without errors.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Input carton volume of 0 m\u00b3.",
+          "expected_result": "System handles the minimum volume without errors."
+        }
+      ],
+      "id": "tc_7c5f21cc",
+      "story_id": "story_573d2e5e",
+      "generated_at": "2026-02-10T07:52:50.983099Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-009",
+      "test_case_name": "Verify boundary condition for maximum carton volume",
+      "test_description": "Ensure the system handles maximum carton volume correctly.",
+      "test_type": "Boundary",
+      "priority": "Medium",
+      "acceptance_criteria": "AC1",
+      "preconditions": "Carton volume is known.",
+      "test_steps": "1. Input carton volume of 100 m\u00b3.\n   \u2192 Expected: System handles the maximum volume without errors.",
+      "test_data": {
+        "inputs": {
+          "carton_volume": "100 m\u00b3"
+        },
+        "expected_outputs": {
+          "void_fill_weight": "10000 kg"
+        }
+      },
+      "expected_result": "Void fill weight is calculated as 10000 kg.",
+      "postconditions": "Weight is stored in the system.",
+      "tags": [
+        "void_fill",
+        "boundary"
+      ],
+      "estimated_duration": "1 minute",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Input carton volume of 100 m\u00b3.\n   \u2192 Expected: System handles the maximum volume without errors.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Input carton volume of 100 m\u00b3.",
+          "expected_result": "System handles the maximum volume without errors."
+        }
+      ],
+      "id": "tc_fa3129a3",
+      "story_id": "story_573d2e5e",
+      "generated_at": "2026-02-10T07:52:50.983099Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-010",
+      "test_case_name": "Verify system response to SQL injection attempt",
+      "test_description": "Ensure the system is secure against SQL injection in FCC ID input.",
+      "test_type": "Security",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "Operator is logged in.",
+      "test_steps": "1. Input FCC ID with SQL injection attempt (e.g., ' OR '1'='1').\n   \u2192 Expected: System does not execute the injection and returns an error.",
+      "test_data": {
+        "inputs": {
+          "fcc_id": "' OR '1'='1"
+        },
+        "expected_outputs": {
+          "error": "Invalid input"
+        }
+      },
+      "expected_result": "SQL injection is blocked and error is displayed.",
+      "postconditions": "System remains secure.",
+      "tags": [
+        "void_fill",
+        "security"
+      ],
+      "estimated_duration": "2 minutes",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Input FCC ID with SQL injection attempt (e.g., ' OR '1'='1').\n   \u2192 Expected: System does not execute the injection and returns an error.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Input FCC ID with SQL injection attempt (e.g., ' OR '1'='1').",
+          "expected_result": "System does not execute the injection and returns an error."
+        }
+      ],
+      "id": "tc_d7897dca",
+      "story_id": "story_573d2e5e",
+      "generated_at": "2026-02-10T07:52:50.983099Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-011",
+      "test_case_name": "Verify system response to XSS attack attempt",
+      "test_description": "Ensure the system is secure against XSS in FCC ID input.",
+      "test_type": "Security",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "Operator is logged in.",
+      "test_steps": "1. Input FCC ID with XSS attempt (e.g., <script>alert('XSS')</script>).\n   \u2192 Expected: System does not execute the script and returns an error.",
+      "test_data": {
+        "inputs": {
+          "fcc_id": "<script>alert('XSS')</script>"
+        },
+        "expected_outputs": {
+          "error": "Invalid input"
+        }
+      },
+      "expected_result": "XSS attack is blocked and error is displayed.",
+      "postconditions": "System remains secure.",
+      "tags": [
+        "void_fill",
+        "security"
+      ],
+      "estimated_duration": "2 minutes",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Input FCC ID with XSS attempt (e.g., <script>alert('XSS')</script>).\n   \u2192 Expected: System does not execute the script and returns an error.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Input FCC ID with XSS attempt (e.g., <script>alert('XSS')</script>).",
+          "expected_result": "System does not execute the script and returns an error."
+        }
+      ],
+      "id": "tc_b7563f81",
+      "story_id": "story_573d2e5e",
+      "generated_at": "2026-02-10T07:52:50.983099Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-012",
+      "test_case_name": "Verify system response to unauthorized access attempt",
+      "test_description": "Ensure the system logs unauthorized access attempts.",
+      "test_type": "Security",
+      "priority": "High",
+      "acceptance_criteria": "AC1",
+      "preconditions": "User is not logged in.",
+      "test_steps": "1. Attempt to access void fill functionality without logging in.\n   \u2192 Expected: Access is denied and attempt is logged.",
+      "test_data": {
+        "inputs": {
+          "user_role": "guest"
+        },
+        "expected_outputs": {
+          "access": "denied",
+          "log": "Unauthorized access attempt"
+        }
+      },
+      "expected_result": "Unauthorized access is blocked and logged.",
+      "postconditions": "User remains in the previous state.",
+      "tags": [
+        "void_fill",
+        "security"
+      ],
+      "estimated_duration": "1 minute",
+      "automation_candidate": true,
+      "test_steps_formatted": "1. Attempt to access void fill functionality without logging in.\n   \u2192 Expected: Access is denied and attempt is logged.",
+      "test_steps_array": [
+        {
+          "step_no": 1,
+          "action": "Attempt to access void fill functionality without logging in.",
+          "expected_result": "Access is denied and attempt is logged."
+        }
+      ],
+      "id": "tc_8c7c193c",
+      "story_id": "story_573d2e5e",
+      "generated_at": "2026-02-10T07:52:50.983099Z",
+      "approval_status": "draft"
+    }
+  ]
+}

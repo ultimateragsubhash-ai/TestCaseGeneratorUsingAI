@@ -1,0 +1,105 @@
+{
+  "stories": [
+    {
+      "id": "story_e386fe53",
+      "project_id": "proj_4e2fa9ab",
+      "title": "Test Test",
+      "requirements": "ACACCACACACACCACACCACACACCACCACA",
+      "source_type": "manual",
+      "jira_url": null,
+      "jira_id": null,
+      "created_at": "2026-02-06T12:59:30.228759Z"
+    },
+    {
+      "id": "story_96aab8fd",
+      "project_id": "proj_4e2fa9ab",
+      "title": "Second story",
+      "requirements": "Testting AC with new data new data new data",
+      "source_type": "manual",
+      "jira_url": null,
+      "jira_id": null,
+      "confluence_url": null,
+      "confluence_id": null,
+      "uploaded_file_path": null,
+      "created_at": "2026-02-09T07:14:30.743772Z"
+    },
+    {
+      "id": "story_258c5be4",
+      "project_id": "proj_4e2fa9ab",
+      "title": "As a GBPM user entering data on the Global Rights page, I want to have access to a SharePoint document link, So that I can reference the playbook for clarifications and details when managing licensing rights",
+      "requirements": "* Display a label with SharePoint document link embedded in the Global Rights page:\n** *Label:* \"Rights Data User Aid\" (with SharePoint link embedded)\n** *Access:* The link should be accessible for all users that currently have access to Global rights page in PROD\n** *Dependency:* SharePoint document link to be provided: [+https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx+|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]\n\nAcceptance Criteria:\n* Display a label with SharePoint document link embedded in the Global Rights page:\n** *Label:* \"Rights Data User Aid\" (with SharePoint link embedded)\n** *Access:* The link should be accessible for all users that currently have access to Global rights page in PROD\n** *Dependency:* SharePoint document link to be provided: [+https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx+|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]",
+      "source_type": "jira",
+      "jira_url": "https://wiley-global.atlassian.net/browse/ERLR-107",
+      "jira_id": "ERLR-107",
+      "confluence_url": null,
+      "confluence_id": null,
+      "uploaded_file_path": null,
+      "created_at": "2026-02-09T07:19:14.190968Z"
+    },
+    {
+      "id": "story_33f63f10",
+      "project_id": "proj_4e2fa9ab",
+      "title": "Story for multi resources",
+      "requirements": "## Manual Requirements\nTest for multi input sources\n\n---\n\n## Jira: ERLR-107 - As a GBPM user entering data on the Global Rights page, I want to have access to a SharePoint document link, So that I can reference the playbook for clarifications and details when managing licensing rights\n\n* Display a label with SharePoint document link embedded in the Global Rights page:\n** *Label:* \"Rights Data User Aid\" (with SharePoint link embedded)\n** *Access:* The link should be accessible for all users that currently have access to Global rights page in PROD\n** *Dependency:* SharePoint document link to be provided: [+https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx+|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]\n\n### Acceptance Criteria\n* Display a label with SharePoint document link embedded in the Global Rights page:\n** *Label:* \"Rights Data User Aid\" (with SharePoint link embedded)\n** *Access:* The link should be accessible for all users that currently have access to Global rights page in PROD\n** *Dependency:* SharePoint document link to be provided: [+https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx+|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]",
+      "source_type": "multi",
+      "jira_url": null,
+      "jira_id": "ERLR-107",
+      "confluence_url": null,
+      "confluence_id": null,
+      "uploaded_file_path": null,
+      "created_at": "2026-02-09T07:27:58.336358Z"
+    },
+    {
+      "id": "story_cbefffad",
+      "project_id": "proj_584fd6f3",
+      "title": "PLM Enhancement",
+      "requirements": "## Jira: ERLR-115 - As an editorial team member, I want to access the Rights sharepoint document link directly from the Global Right section of the Product Setup tab, So that I can quickly navigate to relevant rights documentation without leaving the product context. \n\n* Display a label with SharePoint document link embedded in the Global Rights section of Product Setup:\n** *Label:* \"Rights Data User Aid\" (with SharePoint link embedded)\n** *Access:* The link should be accessible to all users who currently have access to the Global Rights section of Product Setup in PROD\n** *Dependency:* SharePoint document link to be provided: [https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]\n\n+*Screenshot of suggested location:*+\u00a0\n\n!image-20260130-161855.png|width=891,alt=\"image-20260130-161855.png\"!\n\n### Acceptance Criteria\n* Display a label with SharePoint document link embedded in the Global Rights section of Product Setup:\n** *Label:* \"Rights Data User Aid\" (with SharePoint link embedded)\n** *Access:* The link should be accessible to all users who currently have access to the Global Rights section of Product Setup in PROD\n** *Dependency:* SharePoint document link to be provided: [https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]\n\n+*Screenshot of suggested location:*+\u00a0\n\n!image-20260130-161855.png|width=891,alt=\"image-20260130-161855.png\"!",
+      "source_type": "jira",
+      "jira_url": null,
+      "jira_id": "ERLR-115",
+      "confluence_url": null,
+      "confluence_id": null,
+      "uploaded_file_path": null,
+      "created_at": "2026-02-10T01:05:05.253111Z"
+    },
+    {
+      "id": "story_46dce643",
+      "project_id": "proj_584fd6f3",
+      "title": "Enhancements in GBPM",
+      "requirements": "## Jira: ERLR-106 - As a user with access to the Global Rights page under Rights & Permissions tab, I want to see an updated list of Licensing Rights, So that I can manage rights and permissions effectively.\n\n*Note*: Highlighted in {color:#bf2600}red {color}are the Licensing Rights that are NOT in Prod.\n\n*Licensing Rights to be displayed in sequential order as depicted below:*\n\n# 1st serial\n# 2nd serial\n# Book Club\n# Audio\n# {color:#bf2600}Audio adaptation{color}\n# {color:#bf2600}non dramatic Audio{color}\n# {color:#bf2600}Video adaptation{color}\n# Translation\n# Reprint\n# Permissions, in any media\n# Merchandising\n# All Electronic\n# {color:#bf2600}Electronic Courses{color}\n# {color:#bf2600}AI-Fine Tuning{color}\n# {color:#bf2600}AI-Training Rights{color}\n# {color:#bf2600}AI-RAG/Inference Rights{color}\n# {color:#bf2600}AI-Generative Rights{color}\n# {color:#bf2600}AI-Public Display Rights{color}\n# {color:#bf2600}AI-Product Rights{color}\n# {color:#bf2600}AI-Tokenize{color}\n# {color:#bf2600}AI-Vectorize{color}\n# {color:#bf2600}Multimedia{color}\n# {color:#bf2600}Electronic Media{color}\n# TV/Film\n# {color:#bf2600}Radio{color}\n# {color:#bf2600}Podcast{color}\n# {color:#bf2600}Adaptations{color}\n# {color:#bf2600}Database Rights{color}\n\n### Acceptance Criteria\n*Note*: Highlighted in {color:#bf2600}red {color}are the Licensing Rights that are NOT in Prod.\n\n*Licensing Rights to be displayed in sequential order as depicted below:*\n\n# 1st serial\n# 2nd serial\n# Book Club\n# Audio\n# {color:#bf2600}Audio adaptation{color}\n# {color:#bf2600}non dramatic Audio{color}\n# {color:#bf2600}Video adaptation{color}\n# Translation\n# Reprint\n# Permissions, in any media\n# Merchandising\n# All Electronic\n# {color:#bf2600}Electronic Courses{color}\n# {color:#bf2600}AI-Fine Tuning{color}\n# {color:#bf2600}AI-Training Rights{color}\n# {color:#bf2600}AI-RAG/Inference Rights{color}\n# {color:#bf2600}AI-Generative Rights{color}\n# {color:#bf2600}AI-Public Display Rights{color}\n# {color:#bf2600}AI-Product Rights{color}\n# {color:#bf2600}AI-Tokenize{color}\n# {color:#bf2600}AI-Vectorize{color}\n# {color:#bf2600}Multimedia{color}\n# {color:#bf2600}Electronic Media{color}\n# TV/Film\n# {color:#bf2600}Radio{color}\n# {color:#bf2600}Podcast{color}\n# {color:#bf2600}Adaptations{color}\n# {color:#bf2600}Database Rights{color}",
+      "source_type": "jira",
+      "jira_url": null,
+      "jira_id": "ERLR-106",
+      "confluence_url": null,
+      "confluence_id": null,
+      "uploaded_file_path": null,
+      "created_at": "2026-02-10T03:06:18.372624Z"
+    },
+    {
+      "id": "story_e5795b8f",
+      "project_id": "proj_584fd6f3",
+      "title": "GBPM Enhancement sharepoint",
+      "requirements": "## Jira: ERLR-107 - As a GBPM user entering data on the Global Rights page, I want to have access to a SharePoint document link, So that I can reference the playbook for clarifications and details when managing licensing rights\n\n* Display a label with SharePoint document link embedded in the Global Rights page:\n** *Label:* \"Rights Data User Aid\" (with SharePoint link embedded)\n** *Access:* The link should be accessible for all users that currently have access to Global rights page in PROD\n** *Dependency:* SharePoint document link to be provided: [+https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx+|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]\n\n### Acceptance Criteria\n* Display a label with SharePoint document link embedded in the Global Rights page:\n** *Label:* \"Rights Data User Aid\" (with SharePoint link embedded)\n** *Access:* The link should be accessible for all users that currently have access to Global rights page in PROD\n** *Dependency:* SharePoint document link to be provided: [+https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx+|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]",
+      "source_type": "jira",
+      "jira_url": null,
+      "jira_id": "ERLR-107",
+      "confluence_url": null,
+      "confluence_id": null,
+      "uploaded_file_path": null,
+      "created_at": "2026-02-10T07:36:43.271357Z"
+    },
+    {
+      "id": "story_573d2e5e",
+      "project_id": "proj_ced8ee2c",
+      "title": "WOAD FIll",
+      "requirements": "## Document: Void_Fill_and_PA_Analysis.docx\n\n[Content from uploaded file - processed via RAG]",
+      "source_type": "upload",
+      "jira_url": null,
+      "jira_id": null,
+      "confluence_url": null,
+      "confluence_id": null,
+      "uploaded_file_path": "C:\\Users\\jsubhash\\AppData\\Local\\Temp\\tc_uploads\\Void_Fill_and_PA_Analysis.docx",
+      "created_at": "2026-02-10T07:44:51.338064Z"
+    }
+  ]
+}

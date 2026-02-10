@@ -1,0 +1,10 @@
+{
+  "document_id": "23705585146b257512d077239acf6e69ef47c1879b88631fb51e1eb69493a5eb",
+  "original_filename": "manual_story_cbefffad.txt",
+  "upload_timestamp": "2026-02-10T01:43:50.431859Z",
+  "file_size_bytes": 1712,
+  "chunk_count": 1,
+  "embedding_model": "text-embedding-3-small",
+  "chunk_size": 1024,
+  "file_extension": "txt"
+}

@@ -1,0 +1,10 @@
+{
+  "document_id": "de796e7fa922206f6d1323b145c94cb99b9c435eb993f5ee2b4d5954636e11d3",
+  "original_filename": "manual_story_5cbc661f.txt",
+  "upload_timestamp": "2026-02-10T02:58:55.183454Z",
+  "file_size_bytes": 2411,
+  "chunk_count": 1,
+  "embedding_model": "text-embedding-3-small",
+  "chunk_size": 1024,
+  "file_extension": "txt"
+}

@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "id": "proj_4e2fa9ab",
+      "name": "Test demo",
+      "description": "",
+      "created_at": "2026-02-06T12:57:50.634914Z"
+    },
+    {
+      "id": "proj_584fd6f3",
+      "name": "Demo 2 project",
+      "description": "",
+      "created_at": "2026-02-09T07:17:27.826470Z"
+    },
+    {
+      "id": "proj_ced8ee2c",
+      "name": "WMS",
+      "description": "",
+      "created_at": "2026-02-10T07:43:53.189624Z"
+    }
+  ]
+}

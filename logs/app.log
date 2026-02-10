@@ -1,0 +1,437 @@
+2026-02-10 07:13:04 - rag_app - INFO - [main.py:484] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-10 07:13:04 - rag_app - INFO - [main.py:486] - ============================================================
+2026-02-10 07:13:04 - rag_app - INFO - [main.py:487] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-10 07:13:04 - rag_app - INFO - [main.py:488] - ============================================================
+2026-02-10 07:13:04 - rag_app - INFO - [main.py:493] - Initializing Document RAG services...
+2026-02-10 07:13:08 - rag_app.vector_service - INFO - [vector_service.py:48] - Creating Pinecone index: TC_Generator
+2026-02-10 07:13:08 - rag_app - ERROR - [main.py:503] - Failed to initialize RAG services: Failed to connect to Pinecone index: (400)
+Reason: Bad Request
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': 'd6cc94dd240687e81209b85f9b760ba3', 'date': 'Tue, 10 Feb 2026 01:43:09 GMT', 'server': 'Google Frontend', 'Content-Length': '125', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"INVALID_ARGUMENT","message":"Name must consist of lower case alphanumeric characters or '-'"},"status":400}
+Traceback (most recent call last):
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\services\vector_service.py", line 49, in connect_to_index
+    self.pc.create_index(
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\pinecone.py", line 499, in create_index
+    return self.db.index.create(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\utils\require_kwargs.py", line 26, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\db_control\resources\sync\index.py", line 95, in create
+    resp = self._index_api.create_index(create_index_request=req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\endpoint.py", line 102, in __call__
+    return self.callable(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\core\openapi\db_control\api\manage_indexes_api.py", line 375, in __create_index
+    return cast(IndexModel | ApplyResult[IndexModel], self.call_with_http_info(**kwargs))
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\endpoint.py", line 134, in call_with_http_info
+    return self.api_client.call_api(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 320, in call_api
+    return self.__call_api(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 185, in __call_api
+    raise e
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 173, in __call_api
+    response_data = self.request(
+                    ^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 400, in request
+    return self.rest_client.POST(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_utils.py", line 146, in POST
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_urllib3.py", line 270, in request
+    return raise_exceptions_or_return(r)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_utils.py", line 49, in raise_exceptions_or_return
+    raise PineconeApiException(http_resp=r)
+pinecone.exceptions.exceptions.PineconeApiException: (400)
+Reason: Bad Request
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': 'd6cc94dd240687e81209b85f9b760ba3', 'date': 'Tue, 10 Feb 2026 01:43:09 GMT', 'server': 'Google Frontend', 'Content-Length': '125', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"INVALID_ARGUMENT","message":"Name must consist of lower case alphanumeric characters or '-'"},"status":400}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\main.py", line 496, in initialize_services
+    vector_service.connect_to_index()
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\services\vector_service.py", line 66, in connect_to_index
+    raise Exception(f"Failed to connect to Pinecone index: {str(e)}")
+Exception: Failed to connect to Pinecone index: (400)
+Reason: Bad Request
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': 'd6cc94dd240687e81209b85f9b760ba3', 'date': 'Tue, 10 Feb 2026 01:43:09 GMT', 'server': 'Google Frontend', 'Content-Length': '125', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"INVALID_ARGUMENT","message":"Name must consist of lower case alphanumeric characters or '-'"},"status":400}
+
+2026-02-10 07:13:08 - rag_app - WARNING - [main.py:504] - Document RAG features will be unavailable.
+2026-02-10 07:13:09 - rag_app - INFO - [main.py:508] - Initializing document cache service (local)...
+2026-02-10 07:13:09 - rag_app - INFO - [main.py:510] - ✓ Document cache service initialized!
+2026-02-10 07:13:09 - rag_app - INFO - [main.py:515] - ============================================================
+2026-02-10 07:13:09 - rag_app - INFO - [main.py:516] - API is ready!
+2026-02-10 07:13:09 - rag_app - INFO - [main.py:517] - ============================================================
+2026-02-10 07:13:43 - rag_app - INFO - [main.py:159] - Document ID computed: 23705585146b257512d077239acf6e69ef47c1879b88631fb51e1eb69493a5eb
+2026-02-10 07:13:43 - rag_app - INFO - [main.py:171] - Cache MISS for document: manual_story_cbefffad.txt
+2026-02-10 07:13:43 - rag_app - INFO - [main.py:178] - Processing document: manual_story_cbefffad.txt
+2026-02-10 07:13:43 - rag_app.docling_service - INFO - [docling_service.py:299] - Processing simple text file: manual_story_cbefffad.txt
+2026-02-10 07:13:47 - rag_app.docling_service - INFO - [docling_service.py:302] - Simple text processing complete: 1 chunks
+2026-02-10 07:13:47 - rag_app - INFO - [main.py:184] - Created 1 chunks
+2026-02-10 07:13:47 - rag_app - INFO - [main.py:187] - Generating embeddings for 1 chunks...
+2026-02-10 07:13:50 - rag_app - INFO - [main.py:218] - Saved to cache: 23705585146b257512d077239acf6e69ef47c1879b88631fb51e1eb69493a5eb
+2026-02-10 07:13:50 - rag_app - INFO - [main.py:224] - Storing 1 vectors in Pinecone...
+2026-02-10 07:13:50 - rag_app.vector_service - INFO - [vector_service.py:48] - Creating Pinecone index: TC_Generator
+2026-02-10 07:16:02 - rag_app - INFO - [main.py:529] - Shutting down QE Test Case Generator - RAG API...
+2026-02-10 07:16:41 - rag_app - INFO - [main.py:484] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-10 07:16:41 - rag_app - INFO - [main.py:486] - ============================================================
+2026-02-10 07:16:41 - rag_app - INFO - [main.py:487] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-10 07:16:41 - rag_app - INFO - [main.py:488] - ============================================================
+2026-02-10 07:16:41 - rag_app - INFO - [main.py:493] - Initializing Document RAG services...
+2026-02-10 07:16:44 - rag_app.vector_service - INFO - [vector_service.py:48] - Creating Pinecone index: tc_generator
+2026-02-10 07:16:44 - rag_app - ERROR - [main.py:503] - Failed to initialize RAG services: Failed to connect to Pinecone index: (400)
+Reason: Bad Request
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': '2e9149db5142389cb1c7e4aef8ab4172', 'date': 'Tue, 10 Feb 2026 01:46:45 GMT', 'server': 'Google Frontend', 'Content-Length': '125', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"INVALID_ARGUMENT","message":"Name must consist of lower case alphanumeric characters or '-'"},"status":400}
+Traceback (most recent call last):
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\services\vector_service.py", line 49, in connect_to_index
+    self.pc.create_index(
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\pinecone.py", line 499, in create_index
+    return self.db.index.create(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\utils\require_kwargs.py", line 26, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\db_control\resources\sync\index.py", line 95, in create
+    resp = self._index_api.create_index(create_index_request=req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\endpoint.py", line 102, in __call__
+    return self.callable(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\core\openapi\db_control\api\manage_indexes_api.py", line 375, in __create_index
+    return cast(IndexModel | ApplyResult[IndexModel], self.call_with_http_info(**kwargs))
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\endpoint.py", line 134, in call_with_http_info
+    return self.api_client.call_api(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 320, in call_api
+    return self.__call_api(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 185, in __call_api
+    raise e
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 173, in __call_api
+    response_data = self.request(
+                    ^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 400, in request
+    return self.rest_client.POST(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_utils.py", line 146, in POST
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_urllib3.py", line 270, in request
+    return raise_exceptions_or_return(r)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_utils.py", line 49, in raise_exceptions_or_return
+    raise PineconeApiException(http_resp=r)
+pinecone.exceptions.exceptions.PineconeApiException: (400)
+Reason: Bad Request
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': '2e9149db5142389cb1c7e4aef8ab4172', 'date': 'Tue, 10 Feb 2026 01:46:45 GMT', 'server': 'Google Frontend', 'Content-Length': '125', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"INVALID_ARGUMENT","message":"Name must consist of lower case alphanumeric characters or '-'"},"status":400}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\main.py", line 496, in initialize_services
+    vector_service.connect_to_index()
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\services\vector_service.py", line 66, in connect_to_index
+    raise Exception(f"Failed to connect to Pinecone index: {str(e)}")
+Exception: Failed to connect to Pinecone index: (400)
+Reason: Bad Request
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': '2e9149db5142389cb1c7e4aef8ab4172', 'date': 'Tue, 10 Feb 2026 01:46:45 GMT', 'server': 'Google Frontend', 'Content-Length': '125', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"INVALID_ARGUMENT","message":"Name must consist of lower case alphanumeric characters or '-'"},"status":400}
+
+2026-02-10 07:16:44 - rag_app - WARNING - [main.py:504] - Document RAG features will be unavailable.
+2026-02-10 07:16:44 - rag_app - INFO - [main.py:508] - Initializing document cache service (local)...
+2026-02-10 07:16:44 - rag_app - INFO - [main.py:510] - ✓ Document cache service initialized!
+2026-02-10 07:16:44 - rag_app - INFO - [main.py:515] - ============================================================
+2026-02-10 07:16:44 - rag_app - INFO - [main.py:516] - API is ready!
+2026-02-10 07:16:45 - rag_app - INFO - [main.py:517] - ============================================================
+2026-02-10 07:17:00 - rag_app - INFO - [main.py:159] - Document ID computed: 23705585146b257512d077239acf6e69ef47c1879b88631fb51e1eb69493a5eb
+2026-02-10 07:17:00 - rag_app - INFO - [main.py:162] - Cache HIT for document: manual_story_cbefffad.txt
+2026-02-10 07:17:00 - rag_app - INFO - [main.py:169] - Loaded 1 chunks from cache
+2026-02-10 07:17:00 - rag_app - INFO - [main.py:224] - Storing 1 vectors in Pinecone...
+2026-02-10 07:17:00 - rag_app.vector_service - INFO - [vector_service.py:48] - Creating Pinecone index: tc_generator
+2026-02-10 07:20:19 - rag_app - INFO - [main.py:529] - Shutting down QE Test Case Generator - RAG API...
+2026-02-10 07:20:56 - rag_app - INFO - [main.py:484] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-10 07:20:56 - rag_app - INFO - [main.py:486] - ============================================================
+2026-02-10 07:20:56 - rag_app - INFO - [main.py:487] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-10 07:20:56 - rag_app - INFO - [main.py:488] - ============================================================
+2026-02-10 07:20:56 - rag_app - INFO - [main.py:493] - Initializing Document RAG services...
+2026-02-10 07:21:00 - rag_app.vector_service - INFO - [vector_service.py:48] - Creating Pinecone index: tc-generator
+2026-02-10 07:21:00 - rag_app - ERROR - [main.py:503] - Failed to initialize RAG services: Failed to connect to Pinecone index: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': 'c02287fe8a02df66c555baa2871af714', 'date': 'Tue, 10 Feb 2026 01:51:01 GMT', 'server': 'Google Frontend', 'Content-Length': '96', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource cloud: aws region: us not found"},"status":404}
+Traceback (most recent call last):
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\services\vector_service.py", line 49, in connect_to_index
+    self.pc.create_index(
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\pinecone.py", line 499, in create_index
+    return self.db.index.create(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\utils\require_kwargs.py", line 26, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\db_control\resources\sync\index.py", line 95, in create
+    resp = self._index_api.create_index(create_index_request=req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\endpoint.py", line 102, in __call__
+    return self.callable(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\core\openapi\db_control\api\manage_indexes_api.py", line 375, in __create_index
+    return cast(IndexModel | ApplyResult[IndexModel], self.call_with_http_info(**kwargs))
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\endpoint.py", line 134, in call_with_http_info
+    return self.api_client.call_api(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 320, in call_api
+    return self.__call_api(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 185, in __call_api
+    raise e
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 173, in __call_api
+    response_data = self.request(
+                    ^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 400, in request
+    return self.rest_client.POST(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_utils.py", line 146, in POST
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_urllib3.py", line 270, in request
+    return raise_exceptions_or_return(r)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_utils.py", line 44, in raise_exceptions_or_return
+    raise NotFoundException(http_resp=r)
+pinecone.exceptions.exceptions.NotFoundException: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': 'c02287fe8a02df66c555baa2871af714', 'date': 'Tue, 10 Feb 2026 01:51:01 GMT', 'server': 'Google Frontend', 'Content-Length': '96', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource cloud: aws region: us not found"},"status":404}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\main.py", line 496, in initialize_services
+    vector_service.connect_to_index()
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\services\vector_service.py", line 66, in connect_to_index
+    raise Exception(f"Failed to connect to Pinecone index: {str(e)}")
+Exception: Failed to connect to Pinecone index: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': 'c02287fe8a02df66c555baa2871af714', 'date': 'Tue, 10 Feb 2026 01:51:01 GMT', 'server': 'Google Frontend', 'Content-Length': '96', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource cloud: aws region: us not found"},"status":404}
+
+2026-02-10 07:21:00 - rag_app - WARNING - [main.py:504] - Document RAG features will be unavailable.
+2026-02-10 07:21:00 - rag_app - INFO - [main.py:508] - Initializing document cache service (local)...
+2026-02-10 07:21:00 - rag_app - INFO - [main.py:510] - ✓ Document cache service initialized!
+2026-02-10 07:21:00 - rag_app - INFO - [main.py:515] - ============================================================
+2026-02-10 07:21:00 - rag_app - INFO - [main.py:516] - API is ready!
+2026-02-10 07:21:00 - rag_app - INFO - [main.py:517] - ============================================================
+2026-02-10 07:21:34 - rag_app - INFO - [main.py:159] - Document ID computed: 23705585146b257512d077239acf6e69ef47c1879b88631fb51e1eb69493a5eb
+2026-02-10 07:21:34 - rag_app - INFO - [main.py:162] - Cache HIT for document: manual_story_cbefffad.txt
+2026-02-10 07:21:34 - rag_app - INFO - [main.py:169] - Loaded 1 chunks from cache
+2026-02-10 07:21:34 - rag_app - INFO - [main.py:224] - Storing 1 vectors in Pinecone...
+2026-02-10 07:21:34 - rag_app.vector_service - INFO - [vector_service.py:48] - Creating Pinecone index: tc-generator
+2026-02-10 07:23:40 - rag_app - INFO - [main.py:529] - Shutting down QE Test Case Generator - RAG API...
+2026-02-10 07:24:45 - rag_app - INFO - [main.py:484] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-10 07:24:45 - rag_app - INFO - [main.py:486] - ============================================================
+2026-02-10 07:24:45 - rag_app - INFO - [main.py:487] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-10 07:24:45 - rag_app - INFO - [main.py:488] - ============================================================
+2026-02-10 07:24:45 - rag_app - INFO - [main.py:493] - Initializing Document RAG services...
+2026-02-10 07:24:49 - rag_app.vector_service - INFO - [vector_service.py:48] - Creating Pinecone index: tc-generator
+2026-02-10 07:24:54 - rag_app.vector_service - INFO - [vector_service.py:63] - Index tc-generator created successfully
+2026-02-10 07:24:54 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-10 07:24:58 - rag_app - INFO - [main.py:498] - ✓ Document RAG services initialized!
+2026-02-10 07:24:58 - rag_app - INFO - [main.py:508] - Initializing document cache service (local)...
+2026-02-10 07:24:58 - rag_app - INFO - [main.py:510] - ✓ Document cache service initialized!
+2026-02-10 07:24:58 - rag_app - INFO - [main.py:515] - ============================================================
+2026-02-10 07:24:58 - rag_app - INFO - [main.py:516] - API is ready!
+2026-02-10 07:24:58 - rag_app - INFO - [main.py:517] - ============================================================
+2026-02-10 07:25:24 - rag_app - INFO - [main.py:159] - Document ID computed: 23705585146b257512d077239acf6e69ef47c1879b88631fb51e1eb69493a5eb
+2026-02-10 07:25:24 - rag_app - INFO - [main.py:162] - Cache HIT for document: manual_story_cbefffad.txt
+2026-02-10 07:25:24 - rag_app - INFO - [main.py:169] - Loaded 1 chunks from cache
+2026-02-10 07:25:24 - rag_app - INFO - [main.py:224] - Storing 1 vectors in Pinecone...
+2026-02-10 07:25:25 - rag_app.vector_service - INFO - [vector_service.py:133] - Successfully upserted 1 vectors to Pinecone
+2026-02-10 07:28:03 - rag_app - INFO - [main.py:529] - Shutting down QE Test Case Generator - RAG API...
+2026-02-10 07:29:16 - rag_app - INFO - [main.py:492] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-10 07:29:16 - rag_app - INFO - [main.py:494] - ============================================================
+2026-02-10 07:29:16 - rag_app - INFO - [main.py:495] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-10 07:29:16 - rag_app - INFO - [main.py:496] - ============================================================
+2026-02-10 07:29:16 - rag_app - INFO - [main.py:501] - Initializing Document RAG services...
+2026-02-10 07:29:19 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-10 07:29:23 - rag_app - INFO - [main.py:506] - ✓ Document RAG services initialized!
+2026-02-10 07:29:23 - rag_app - INFO - [main.py:516] - Initializing document cache service (local)...
+2026-02-10 07:29:23 - rag_app - INFO - [main.py:518] - ✓ Document cache service initialized!
+2026-02-10 07:29:23 - rag_app - INFO - [main.py:523] - ============================================================
+2026-02-10 07:29:23 - rag_app - INFO - [main.py:524] - API is ready!
+2026-02-10 07:29:23 - rag_app - INFO - [main.py:525] - ============================================================
+2026-02-10 07:29:56 - rag_app - INFO - [main.py:159] - Document ID computed: 23705585146b257512d077239acf6e69ef47c1879b88631fb51e1eb69493a5eb
+2026-02-10 07:29:56 - rag_app - INFO - [main.py:162] - Cache HIT for document: manual_story_cbefffad.txt
+2026-02-10 07:29:56 - rag_app - INFO - [main.py:169] - Loaded 1 chunks from cache
+2026-02-10 07:29:56 - rag_app - INFO - [main.py:224] - Storing 1 vectors in Pinecone...
+2026-02-10 07:29:57 - rag_app.vector_service - INFO - [vector_service.py:133] - Successfully upserted 1 vectors to Pinecone
+2026-02-10 07:32:19 - rag_app - INFO - [main.py:537] - Shutting down QE Test Case Generator - RAG API...
+2026-02-10 07:35:26 - rag_app - INFO - [main.py:491] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-10 07:35:26 - rag_app - INFO - [main.py:493] - ============================================================
+2026-02-10 07:35:26 - rag_app - INFO - [main.py:494] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-10 07:35:26 - rag_app - INFO - [main.py:495] - ============================================================
+2026-02-10 07:35:26 - rag_app - INFO - [main.py:500] - Initializing Document RAG services...
+2026-02-10 07:35:30 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-10 07:35:33 - rag_app - INFO - [main.py:505] - ✓ Document RAG services initialized!
+2026-02-10 07:35:33 - rag_app - INFO - [main.py:515] - Initializing document cache service (local)...
+2026-02-10 07:35:33 - rag_app - INFO - [main.py:517] - ✓ Document cache service initialized!
+2026-02-10 07:35:33 - rag_app - INFO - [main.py:522] - ============================================================
+2026-02-10 07:35:33 - rag_app - INFO - [main.py:523] - API is ready!
+2026-02-10 07:35:33 - rag_app - INFO - [main.py:524] - ============================================================
+2026-02-10 07:38:08 - rag_app - INFO - [main.py:160] - Document ID computed: 23705585146b257512d077239acf6e69ef47c1879b88631fb51e1eb69493a5eb
+2026-02-10 07:38:08 - rag_app - INFO - [main.py:163] - Cache HIT for document: manual_story_cbefffad.txt
+2026-02-10 07:38:08 - rag_app - INFO - [main.py:170] - Loaded 1 chunks from cache
+2026-02-10 07:38:08 - rag_app - INFO - [main.py:225] - Storing 1 vectors in Pinecone...
+2026-02-10 07:38:09 - rag_app.vector_service - INFO - [vector_service.py:133] - Successfully upserted 1 vectors to Pinecone
+2026-02-10 07:38:15 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-10 08:20:13 - rag_app - INFO - [main.py:160] - Document ID computed: 7771b20226018d70ba4efe90c0332ac9b3dee3491b373039a4c051c50b1e8b62
+2026-02-10 08:20:13 - rag_app - INFO - [main.py:172] - Cache MISS for document: manual_story_b964214e.txt
+2026-02-10 08:20:13 - rag_app - INFO - [main.py:179] - Processing document: manual_story_b964214e.txt
+2026-02-10 08:20:13 - rag_app.docling_service - INFO - [docling_service.py:299] - Processing simple text file: manual_story_b964214e.txt
+2026-02-10 08:20:15 - rag_app.docling_service - INFO - [docling_service.py:302] - Simple text processing complete: 1 chunks
+2026-02-10 08:20:15 - rag_app - INFO - [main.py:185] - Created 1 chunks
+2026-02-10 08:20:15 - rag_app - INFO - [main.py:188] - Generating embeddings for 1 chunks...
+2026-02-10 08:20:16 - rag_app - INFO - [main.py:219] - Saved to cache: 7771b20226018d70ba4efe90c0332ac9b3dee3491b373039a4c051c50b1e8b62
+2026-02-10 08:20:17 - rag_app - INFO - [main.py:225] - Storing 1 vectors in Pinecone...
+2026-02-10 08:20:18 - rag_app.vector_service - INFO - [vector_service.py:133] - Successfully upserted 1 vectors to Pinecone
+2026-02-10 08:28:54 - rag_app - INFO - [main.py:160] - Document ID computed: de796e7fa922206f6d1323b145c94cb99b9c435eb993f5ee2b4d5954636e11d3
+2026-02-10 08:28:54 - rag_app - INFO - [main.py:172] - Cache MISS for document: manual_story_5cbc661f.txt
+2026-02-10 08:28:54 - rag_app - INFO - [main.py:179] - Processing document: manual_story_5cbc661f.txt
+2026-02-10 08:28:54 - rag_app.docling_service - INFO - [docling_service.py:299] - Processing simple text file: manual_story_5cbc661f.txt
+2026-02-10 08:28:54 - rag_app.docling_service - INFO - [docling_service.py:302] - Simple text processing complete: 1 chunks
+2026-02-10 08:28:54 - rag_app - INFO - [main.py:185] - Created 1 chunks
+2026-02-10 08:28:54 - rag_app - INFO - [main.py:188] - Generating embeddings for 1 chunks...
+2026-02-10 08:28:55 - rag_app - INFO - [main.py:219] - Saved to cache: de796e7fa922206f6d1323b145c94cb99b9c435eb993f5ee2b4d5954636e11d3
+2026-02-10 08:28:55 - rag_app - INFO - [main.py:225] - Storing 1 vectors in Pinecone...
+2026-02-10 08:28:55 - rag_app.vector_service - INFO - [vector_service.py:133] - Successfully upserted 1 vectors to Pinecone
+2026-02-10 08:36:43 - rag_app - INFO - [main.py:160] - Document ID computed: 5ee7456dabe49cc87906613f82ae08ef511af22e9efb4a6d4051712a3750be00
+2026-02-10 08:36:43 - rag_app - INFO - [main.py:172] - Cache MISS for document: manual_story_46dce643.txt
+2026-02-10 08:36:43 - rag_app - INFO - [main.py:179] - Processing document: manual_story_46dce643.txt
+2026-02-10 08:36:43 - rag_app.docling_service - INFO - [docling_service.py:299] - Processing simple text file: manual_story_46dce643.txt
+2026-02-10 08:36:43 - rag_app.docling_service - INFO - [docling_service.py:302] - Simple text processing complete: 1 chunks
+2026-02-10 08:36:43 - rag_app - INFO - [main.py:185] - Created 1 chunks
+2026-02-10 08:36:43 - rag_app - INFO - [main.py:188] - Generating embeddings for 1 chunks...
+2026-02-10 08:36:44 - rag_app - INFO - [main.py:219] - Saved to cache: 5ee7456dabe49cc87906613f82ae08ef511af22e9efb4a6d4051712a3750be00
+2026-02-10 08:36:44 - rag_app - INFO - [main.py:225] - Storing 1 vectors in Pinecone...
+2026-02-10 08:36:44 - rag_app.vector_service - INFO - [vector_service.py:133] - Successfully upserted 1 vectors to Pinecone
+2026-02-10 08:46:03 - rag_app - INFO - [main.py:536] - Shutting down QE Test Case Generator - RAG API...
+2026-02-10 08:46:55 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-10 08:46:55 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-10 08:46:55 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-10 08:46:55 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-10 08:46:55 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-10 08:47:00 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-10 08:47:03 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-10 08:47:03 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-10 08:47:03 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-10 08:47:03 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-10 08:47:03 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-10 08:47:03 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-10 13:09:49 - rag_app - INFO - [main.py:164] - Document ID computed: 6c935137b504817e5382ca4687784db14f360391ff27a0f97685e690f1705f91
+2026-02-10 13:09:49 - rag_app - INFO - [main.py:176] - Cache MISS for document: manual_story_e5795b8f.txt
+2026-02-10 13:09:49 - rag_app - INFO - [main.py:183] - Processing document: manual_story_e5795b8f.txt
+2026-02-10 13:09:49 - rag_app.docling_service - INFO - [docling_service.py:299] - Processing simple text file: manual_story_e5795b8f.txt
+2026-02-10 13:09:50 - rag_app.docling_service - INFO - [docling_service.py:302] - Simple text processing complete: 1 chunks
+2026-02-10 13:09:50 - rag_app - INFO - [main.py:189] - Created 1 chunks
+2026-02-10 13:09:50 - rag_app - INFO - [main.py:192] - Generating embeddings for 1 chunks...
+2026-02-10 13:09:54 - rag_app - INFO - [main.py:223] - Saved to cache: 6c935137b504817e5382ca4687784db14f360391ff27a0f97685e690f1705f91
+2026-02-10 13:09:54 - rag_app - INFO - [main.py:230] - Storing 1 vectors in Pinecone namespace: default...
+2026-02-10 13:09:56 - rag_app.vector_service - INFO - [vector_service.py:133] - Successfully upserted 1 vectors to Pinecone
+2026-02-10 13:10:01 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-10 13:20:21 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-10 13:21:38 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-10 13:21:38 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-10 13:21:38 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-10 13:21:38 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-10 13:21:38 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-10 13:21:41 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-10 13:21:44 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-10 13:21:44 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-10 13:21:44 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-10 13:21:44 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-10 13:21:44 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-10 13:21:44 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-10 13:21:44 - rag_app - INFO - [main.py:164] - Document ID computed: 8f47a634c770541cf3b726d49f0c9e8d114b31c232ec18cc299b33df9fbd0ad6
+2026-02-10 13:21:44 - rag_app - INFO - [main.py:176] - Cache MISS for document: Void_Fill_and_PA_Analysis.docx
+2026-02-10 13:21:44 - rag_app - INFO - [main.py:183] - Processing document: Void_Fill_and_PA_Analysis.docx
+2026-02-10 13:21:44 - rag_app.docling_service - INFO - [docling_service.py:310] - Processing with Docling: Void_Fill_and_PA_Analysis.docx
+2026-02-10 13:21:44 - rag_app.docling_service - INFO - [docling_service.py:120] - Converting document with Docling: Void_Fill_and_PA_Analysis.docx
+2026-02-10 13:21:44 - rag_app.docling_service - INFO - [docling_service.py:125] - Document converted successfully: 190 text elements
+2026-02-10 13:21:45 - rag_app.docling_service - INFO - [docling_service.py:167] - Chunking with HybridChunker (max_tokens=1024, merge_peers=True)
+2026-02-10 13:21:45 - rag_app.docling_service - INFO - [docling_service.py:172] - Generated 31 raw semantic chunks, merging to target 512-1024 tokens
+2026-02-10 13:21:46 - rag_app.docling_service - INFO - [docling_service.py:216] - After merging: 6 chunks (avg 577.3 tokens)
+2026-02-10 13:21:46 - rag_app.docling_service - INFO - [docling_service.py:268] - Sample chunk metadata - Headings: [], Pages: []
+2026-02-10 13:21:46 - rag_app.docling_service - INFO - [docling_service.py:318] - Docling processing complete: 6 chunks with context
+2026-02-10 13:21:46 - rag_app - INFO - [main.py:189] - Created 6 chunks
+2026-02-10 13:21:46 - rag_app - INFO - [main.py:192] - Generating embeddings for 6 chunks...
+2026-02-10 13:21:48 - rag_app - INFO - [main.py:223] - Saved to cache: 8f47a634c770541cf3b726d49f0c9e8d114b31c232ec18cc299b33df9fbd0ad6
+2026-02-10 13:21:48 - rag_app - INFO - [main.py:230] - Storing 6 vectors in Pinecone namespace: default...
+2026-02-10 13:21:49 - rag_app.vector_service - INFO - [vector_service.py:133] - Successfully upserted 6 vectors to Pinecone
+2026-02-10 13:21:53 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-10 13:37:13 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-10 13:38:09 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-10 13:38:09 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-10 13:38:09 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-10 13:38:09 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-10 13:38:09 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-10 13:38:16 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-10 13:38:20 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-10 13:38:20 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-10 13:38:20 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-10 13:38:20 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-10 13:38:20 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-10 13:38:20 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-10 13:49:12 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-10 13:51:09 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-10 13:51:09 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-10 13:51:09 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-10 13:51:09 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-10 13:51:09 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-10 13:51:13 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-10 13:51:20 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-10 13:51:20 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-10 13:51:20 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-10 13:51:20 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-10 13:51:20 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-10 13:51:21 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-10 14:04:23 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-10 14:05:53 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-10 14:05:53 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-10 14:05:53 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-10 14:05:53 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-10 14:05:53 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-10 14:06:03 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-10 14:06:09 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-10 14:06:09 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-10 14:06:09 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-10 14:06:09 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-10 14:06:09 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-10 14:06:10 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-10 14:42:29 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-10 14:43:45 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-10 14:43:45 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-10 14:43:45 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-10 14:43:45 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-10 14:43:46 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-10 14:43:52 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-10 14:43:57 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-10 14:43:57 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-10 14:43:57 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-10 14:43:57 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-10 14:43:57 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-10 14:43:57 - rag_app - INFO - [main.py:529] - ============================================================

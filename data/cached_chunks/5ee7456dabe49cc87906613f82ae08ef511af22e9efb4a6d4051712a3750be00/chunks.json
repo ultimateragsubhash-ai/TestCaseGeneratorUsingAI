@@ -1,0 +1,13 @@
+[
+  {
+    "text": "Title: Enhancements in GBPM\n\nRequirements:\n## Jira: ERLR-106 - As a user with access to the Global Rights page under Rights & Permissions tab, I want to see an updated list of Licensing Rights, So that I can manage rights and permissions effectively.\n\n*Note*: Highlighted in {color:#bf2600}red {color}are the Licensing Rights that are NOT in Prod.\n\n*Licensing Rights to be displayed in sequential order as depicted below:*\n\n# 1st serial\n# 2nd serial\n# Book Club\n# Audio\n# {color:#bf2600}Audio adaptation{color}\n# {color:#bf2600}non dramatic Audio{color}\n# {color:#bf2600}Video adaptation{color}\n# Translation\n# Reprint\n# Permissions, in any media\n# Merchandising\n# All Electronic\n# {color:#bf2600}Electronic Courses{color}\n# {color:#bf2600}AI-Fine Tuning{color}\n# {color:#bf2600}AI-Training Rights{color}\n# {color:#bf2600}AI-RAG/Inference Rights{color}\n# {color:#bf2600}AI-Generative Rights{color}\n# {color:#bf2600}AI-Public Display Rights{color}\n# {color:#bf2600}AI-Product Rights{color}\n# {color:#bf2600}AI-Tokenize{color}\n# {color:#bf2600}AI-Vectorize{color}\n# {color:#bf2600}Multimedia{color}\n# {color:#bf2600}Electronic Media{color}\n# TV/Film\n# {color:#bf2600}Radio{color}\n# {color:#bf2600}Podcast{color}\n# {color:#bf2600}Adaptations{color}\n# {color:#bf2600}Database Rights{color}\n\n### Acceptance Criteria\n*Note*: Highlighted in {color:#bf2600}red {color}are the Licensing Rights that are NOT in Prod.\n\n*Licensing Rights to be displayed in sequential order as depicted below:*\n\n# 1st serial\n# 2nd serial\n# Book Club\n# Audio\n# {color:#bf2600}Audio adaptation{color}\n# {color:#bf2600}non dramatic Audio{color}\n# {color:#bf2600}Video adaptation{color}\n# Translation\n# Reprint\n# Permissions, in any media\n# Merchandising\n# All Electronic\n# {color:#bf2600}Electronic Courses{color}\n# {color:#bf2600}AI-Fine Tuning{color}\n# {color:#bf2600}AI-Training Rights{color}\n# {color:#bf2600}AI-RAG/Inference Rights{color}\n# {color:#bf2600}AI-Generative Rights{color}\n# {color:#bf2600}AI-Public Display Rights{color}\n# {color:#bf2600}AI-Product Rights{color}\n# {color:#bf2600}AI-Tokenize{color}\n# {color:#bf2600}AI-Vectorize{color}\n# {color:#bf2600}Multimedia{color}\n# {color:#bf2600}Electronic Media{color}\n# TV/Film\n# {color:#bf2600}Radio{color}\n# {color:#bf2600}Podcast{color}\n# {color:#bf2600}Adaptations{color}\n# {color:#bf2600}Database Rights{color}",
+    "chunk_index": 0,
+    "token_count": 750,
+    "start_char": 0,
+    "end_char": 2344,
+    "headings": [],
+    "page_numbers": [],
+    "doc_items": [],
+    "captions": []
+  }
+]

@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+.venv
+run_poc.sh
+create_structure.sh
+
+# Environment variables
+.env
+.streamlit/secrets.toml
+
+# Data directories
+# data/uploads/*
+# !data/uploads/.gitkeep
+# data/cached_chunks/*
+#!data/cached_chunks/.gitkeep
+#data/poc_data/*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+# logs/
+#*.log
+
+# Streamlit
+.streamlit/config.toml.local

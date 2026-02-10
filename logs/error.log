@@ -1,0 +1,186 @@
+2026-02-10 07:13:08 - rag_app - ERROR - [main.py:503] - Failed to initialize RAG services: Failed to connect to Pinecone index: (400)
+Reason: Bad Request
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': 'd6cc94dd240687e81209b85f9b760ba3', 'date': 'Tue, 10 Feb 2026 01:43:09 GMT', 'server': 'Google Frontend', 'Content-Length': '125', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"INVALID_ARGUMENT","message":"Name must consist of lower case alphanumeric characters or '-'"},"status":400}
+Traceback (most recent call last):
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\services\vector_service.py", line 49, in connect_to_index
+    self.pc.create_index(
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\pinecone.py", line 499, in create_index
+    return self.db.index.create(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\utils\require_kwargs.py", line 26, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\db_control\resources\sync\index.py", line 95, in create
+    resp = self._index_api.create_index(create_index_request=req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\endpoint.py", line 102, in __call__
+    return self.callable(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\core\openapi\db_control\api\manage_indexes_api.py", line 375, in __create_index
+    return cast(IndexModel | ApplyResult[IndexModel], self.call_with_http_info(**kwargs))
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\endpoint.py", line 134, in call_with_http_info
+    return self.api_client.call_api(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 320, in call_api
+    return self.__call_api(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 185, in __call_api
+    raise e
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 173, in __call_api
+    response_data = self.request(
+                    ^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 400, in request
+    return self.rest_client.POST(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_utils.py", line 146, in POST
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_urllib3.py", line 270, in request
+    return raise_exceptions_or_return(r)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_utils.py", line 49, in raise_exceptions_or_return
+    raise PineconeApiException(http_resp=r)
+pinecone.exceptions.exceptions.PineconeApiException: (400)
+Reason: Bad Request
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': 'd6cc94dd240687e81209b85f9b760ba3', 'date': 'Tue, 10 Feb 2026 01:43:09 GMT', 'server': 'Google Frontend', 'Content-Length': '125', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"INVALID_ARGUMENT","message":"Name must consist of lower case alphanumeric characters or '-'"},"status":400}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\main.py", line 496, in initialize_services
+    vector_service.connect_to_index()
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\services\vector_service.py", line 66, in connect_to_index
+    raise Exception(f"Failed to connect to Pinecone index: {str(e)}")
+Exception: Failed to connect to Pinecone index: (400)
+Reason: Bad Request
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': 'd6cc94dd240687e81209b85f9b760ba3', 'date': 'Tue, 10 Feb 2026 01:43:09 GMT', 'server': 'Google Frontend', 'Content-Length': '125', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"INVALID_ARGUMENT","message":"Name must consist of lower case alphanumeric characters or '-'"},"status":400}
+
+2026-02-10 07:16:44 - rag_app - ERROR - [main.py:503] - Failed to initialize RAG services: Failed to connect to Pinecone index: (400)
+Reason: Bad Request
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': '2e9149db5142389cb1c7e4aef8ab4172', 'date': 'Tue, 10 Feb 2026 01:46:45 GMT', 'server': 'Google Frontend', 'Content-Length': '125', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"INVALID_ARGUMENT","message":"Name must consist of lower case alphanumeric characters or '-'"},"status":400}
+Traceback (most recent call last):
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\services\vector_service.py", line 49, in connect_to_index
+    self.pc.create_index(
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\pinecone.py", line 499, in create_index
+    return self.db.index.create(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\utils\require_kwargs.py", line 26, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\db_control\resources\sync\index.py", line 95, in create
+    resp = self._index_api.create_index(create_index_request=req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\endpoint.py", line 102, in __call__
+    return self.callable(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\core\openapi\db_control\api\manage_indexes_api.py", line 375, in __create_index
+    return cast(IndexModel | ApplyResult[IndexModel], self.call_with_http_info(**kwargs))
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\endpoint.py", line 134, in call_with_http_info
+    return self.api_client.call_api(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 320, in call_api
+    return self.__call_api(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 185, in __call_api
+    raise e
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 173, in __call_api
+    response_data = self.request(
+                    ^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 400, in request
+    return self.rest_client.POST(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_utils.py", line 146, in POST
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_urllib3.py", line 270, in request
+    return raise_exceptions_or_return(r)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_utils.py", line 49, in raise_exceptions_or_return
+    raise PineconeApiException(http_resp=r)
+pinecone.exceptions.exceptions.PineconeApiException: (400)
+Reason: Bad Request
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': '2e9149db5142389cb1c7e4aef8ab4172', 'date': 'Tue, 10 Feb 2026 01:46:45 GMT', 'server': 'Google Frontend', 'Content-Length': '125', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"INVALID_ARGUMENT","message":"Name must consist of lower case alphanumeric characters or '-'"},"status":400}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\main.py", line 496, in initialize_services
+    vector_service.connect_to_index()
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\services\vector_service.py", line 66, in connect_to_index
+    raise Exception(f"Failed to connect to Pinecone index: {str(e)}")
+Exception: Failed to connect to Pinecone index: (400)
+Reason: Bad Request
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': '2e9149db5142389cb1c7e4aef8ab4172', 'date': 'Tue, 10 Feb 2026 01:46:45 GMT', 'server': 'Google Frontend', 'Content-Length': '125', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"INVALID_ARGUMENT","message":"Name must consist of lower case alphanumeric characters or '-'"},"status":400}
+
+2026-02-10 07:21:00 - rag_app - ERROR - [main.py:503] - Failed to initialize RAG services: Failed to connect to Pinecone index: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': 'c02287fe8a02df66c555baa2871af714', 'date': 'Tue, 10 Feb 2026 01:51:01 GMT', 'server': 'Google Frontend', 'Content-Length': '96', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource cloud: aws region: us not found"},"status":404}
+Traceback (most recent call last):
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\services\vector_service.py", line 49, in connect_to_index
+    self.pc.create_index(
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\pinecone.py", line 499, in create_index
+    return self.db.index.create(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\utils\require_kwargs.py", line 26, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\db_control\resources\sync\index.py", line 95, in create
+    resp = self._index_api.create_index(create_index_request=req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\endpoint.py", line 102, in __call__
+    return self.callable(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\core\openapi\db_control\api\manage_indexes_api.py", line 375, in __create_index
+    return cast(IndexModel | ApplyResult[IndexModel], self.call_with_http_info(**kwargs))
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\endpoint.py", line 134, in call_with_http_info
+    return self.api_client.call_api(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 320, in call_api
+    return self.__call_api(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 185, in __call_api
+    raise e
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 173, in __call_api
+    response_data = self.request(
+                    ^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\api_client.py", line 400, in request
+    return self.rest_client.POST(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_utils.py", line 146, in POST
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_urllib3.py", line 270, in request
+    return raise_exceptions_or_return(r)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\.venv\Lib\site-packages\pinecone\openapi_support\rest_utils.py", line 44, in raise_exceptions_or_return
+    raise NotFoundException(http_resp=r)
+pinecone.exceptions.exceptions.NotFoundException: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': 'c02287fe8a02df66c555baa2871af714', 'date': 'Tue, 10 Feb 2026 01:51:01 GMT', 'server': 'Google Frontend', 'Content-Length': '96', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource cloud: aws region: us not found"},"status":404}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\main.py", line 496, in initialize_services
+    vector_service.connect_to_index()
+  File "C:\Users\jsubhash\PycharmProjects\TC_Generation_App\app\services\vector_service.py", line 66, in connect_to_index
+    raise Exception(f"Failed to connect to Pinecone index: {str(e)}")
+Exception: Failed to connect to Pinecone index: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'content-type': 'text/plain; charset=utf-8', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'x-pinecone-api-version': '2025-10', 'x-cloud-trace-context': 'c02287fe8a02df66c555baa2871af714', 'date': 'Tue, 10 Feb 2026 01:51:01 GMT', 'server': 'Google Frontend', 'Content-Length': '96', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource cloud: aws region: us not found"},"status":404}
+
