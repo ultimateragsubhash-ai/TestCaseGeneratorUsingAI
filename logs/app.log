@@ -435,3 +435,170 @@ HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource cloud: aws 
 2026-02-10 14:43:57 - rag_app - INFO - [main.py:527] - ============================================================
 2026-02-10 14:43:57 - rag_app - INFO - [main.py:528] - API is ready!
 2026-02-10 14:43:57 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-11 17:09:25 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-11 17:09:25 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-11 17:09:25 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-11 17:09:25 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-11 17:09:25 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-11 17:09:32 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-11 17:09:35 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-11 17:09:35 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-11 17:09:35 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-11 17:09:35 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-11 17:09:35 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-11 17:09:35 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-12 13:06:28 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-12 13:06:28 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-12 13:06:28 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-12 13:06:28 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-12 13:06:28 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-12 13:06:33 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-12 13:06:36 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-12 13:06:36 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-12 13:06:36 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-12 13:06:36 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-12 13:06:36 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-12 13:06:36 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-12 13:41:59 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-12 13:41:59 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-12 13:42:00 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-12 13:42:01 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-12 13:42:01 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-12 13:42:14 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-12 13:42:20 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-12 13:42:20 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-12 13:42:20 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-12 13:42:20 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-12 13:42:20 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-12 13:42:21 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-12 13:47:23 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-12 13:48:19 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-12 13:48:19 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-12 13:48:19 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-12 13:48:19 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-12 13:48:20 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-12 13:48:23 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-12 13:48:26 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-12 13:48:26 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-12 13:48:26 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-12 13:48:26 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-12 13:48:26 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-12 13:48:26 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-12 13:48:26 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-12 13:50:05 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-12 13:50:05 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-12 13:50:05 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-12 13:50:05 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-12 13:50:05 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-12 13:50:11 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-12 13:50:14 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-12 13:50:14 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-12 13:50:14 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-12 13:50:14 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-12 13:50:14 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-12 13:50:14 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-12 14:29:30 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-12 14:30:50 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-12 14:30:50 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-12 14:30:51 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-12 14:30:51 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-12 14:30:51 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-12 14:30:59 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-12 14:31:03 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-12 14:31:03 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-12 14:31:03 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-12 14:31:03 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-12 14:31:04 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-12 14:31:04 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-12 15:32:07 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-12 15:42:50 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-12 15:42:50 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-12 15:42:51 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-12 15:42:51 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-12 15:42:51 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-12 15:42:57 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-12 15:43:01 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-12 15:43:01 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-12 15:43:01 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-12 15:43:02 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-12 15:43:02 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-12 15:43:02 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-12 16:18:33 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-12 19:38:49 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-12 19:38:49 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-12 19:38:49 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-12 19:38:49 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-12 19:38:49 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-12 19:38:53 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-12 19:38:56 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-12 19:38:56 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-12 19:38:56 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-12 19:38:56 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-12 19:38:56 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-12 19:38:56 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-12 20:23:40 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-12 20:25:40 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-12 20:25:40 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-12 20:25:40 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-12 20:25:41 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-12 20:25:41 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-12 20:25:46 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-12 20:25:50 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-12 20:25:50 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-12 20:25:50 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-12 20:25:50 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-12 20:25:50 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-12 20:25:50 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-12 20:28:53 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-12 20:52:29 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-12 20:52:30 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-12 20:52:31 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-12 20:52:32 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-12 20:52:33 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-12 20:54:18 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-12 20:54:27 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-12 20:54:27 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-12 20:54:27 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-12 20:54:27 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-12 20:54:28 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-12 20:54:28 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-12 20:54:52 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-12 20:56:20 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-12 20:56:20 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-12 20:56:20 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-12 20:56:20 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-12 20:56:20 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-12 20:56:24 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-12 20:56:27 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-12 20:56:27 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-12 20:56:27 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-12 20:56:27 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-12 20:56:27 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-12 20:56:27 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-12 21:33:53 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-12 21:38:18 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-12 21:38:18 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-12 21:38:18 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-12 21:38:18 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-12 21:38:18 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-12 21:38:22 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-12 21:38:26 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-12 21:38:26 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-12 21:38:26 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-12 21:38:26 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-12 21:38:26 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-12 21:38:26 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-12 21:55:39 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-13 21:11:20 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-13 21:11:20 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-13 21:11:20 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-13 21:11:20 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-13 21:11:20 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-13 21:11:25 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-13 21:11:31 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-13 21:11:31 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-13 21:11:31 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-13 21:11:31 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-13 21:11:31 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-13 21:11:32 - rag_app - INFO - [main.py:529] - ============================================================
+2026-02-13 21:18:47 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...

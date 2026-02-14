@@ -64,6 +64,7 @@ For EACH requirement, consider:
 4. Cover ALL acceptance criteria with MULTIPLE test cases each
 5. Think like a hacker for negative/security tests
 6. Return ONLY valid JSON - no markdown, no explanations outside JSON
+7. **TEST CASE IDs MUST be sequential**: TC-001, TC-002, TC-003, etc. (zero-padded, 3 digits)
 """
 
 # =============================================================================
@@ -101,7 +102,7 @@ OUTPUT_SCHEMA = """{
   
   "test_cases": [
     {
-      "test_case_id": "TC-001",
+      "test_case_id": "TC-001",  // MUST be sequential: TC-001, TC-002, TC-003, etc.
       "test_case_name": "Clear, descriptive name",
       "test_description": "Detailed description of what this test verifies",
       "test_type": "Positive|Negative|Boundary|Security|Integration",
@@ -110,9 +111,9 @@ OUTPUT_SCHEMA = """{
       "preconditions": "What must be true before test execution",
       "test_steps": [
         {
-          "step_no": 1,
-          "action": "What the tester does",
-          "expected_result": "What should happen"
+          "step_number": 1,
+          "step_description": "What the tester does",
+          "step_expected": "What should happen"
         }
       ],
       "test_data": {
@@ -172,6 +173,7 @@ USER_PROMPT_TEMPLATE = """## TASK: Generate Comprehensive Test Cases
 {output_schema}
 
 ### CRITICAL REMINDERS:
+- **test_case_id MUST follow format TC-001, TC-002, TC-003** (sequential, zero-padded to 3 digits)
 - Every acceptance criterion MUST have at least 2 test cases (positive + negative)
 - Include SPECIFIC test data, not placeholders like "valid username"
 - Test steps must be ACTIONABLE - a tester should be able to execute without guessing
@@ -181,6 +183,57 @@ USER_PROMPT_TEMPLATE = """## TASK: Generate Comprehensive Test Cases
 - Consider timing/sequence scenarios if applicable
 
 Generate the test cases now."""
+
+
+# =============================================================================
+# SIMPLE STREAMING PROMPT - For direct OpenAI streaming in Generate page
+# =============================================================================
+
+SIMPLE_SYSTEM_PROMPT = """You are an expert QA engineer. Generate comprehensive test cases as JSON.
+
+Output Format:
+{
+  "test_cases": [
+    {
+      "test_case_id": "TC-001",
+      "test_case_name": "Test case title",
+      "test_description": "What this test validates",
+      "preconditions": ["Precondition 1", "Precondition 2"],
+      "test_steps": [
+        {"step_number": 1, "step_description": "What the tester does", "step_expected": "What should happen"},
+        {"step_number": 2, "step_description": "Next action", "step_expected": "Expected result"}
+      ],
+      "expected_result": "Overall expected outcome",
+      "priority": "High|Medium|Low",
+      "test_type": "Positive|Negative|Functional|Security|Boundary",
+      "acceptance_criteria": "AC1"
+    }
+  ]
+}
+
+CRITICAL RULES:
+1. test_case_id MUST be sequential: TC-001, TC-002, TC-003, etc.
+2. test_steps MUST be an array with step_number, step_description, and step_expected for EACH step
+3. test_type should be: Positive, Negative, Functional, Security, or Boundary
+4. Generate 5-15 test cases covering ALL acceptance criteria
+5. Include positive, negative, boundary, and security test cases
+6. Each acceptance criterion should have at least 2 test cases
+7. Return ONLY valid JSON - no markdown, no explanations"""
+
+
+def build_simple_user_prompt(story_title: str, requirements: str, acceptance_criteria: str) -> str:
+    """Build a simple user prompt for streaming generation."""
+    return f"""Generate comprehensive test cases for:
+
+## Story: {story_title}
+
+## Requirements:
+{requirements}
+
+## Acceptance Criteria:
+{acceptance_criteria}
+
+Generate test cases now. Return ONLY valid JSON."""
 
 
 def build_test_generation_prompt(

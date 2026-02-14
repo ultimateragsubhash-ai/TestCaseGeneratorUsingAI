@@ -203,40 +203,38 @@ def upload_to_testrail(story_id: str, test_case_count: int):
 
 def reset_and_regenerate(story_id: str):
     """
-    Reset approval status and allow regeneration.
+    Reset approval status and allow regeneration using a dialog.
 
     Args:
         story_id: Story ID
     """
-    storage = LocalStorage()
-
-    # Confirm regeneration
-    if st.session_state.get('confirm_regenerate'):
-        # Reset approval status
-        storage.reset_approval_status(story_id)
-
-        # Clear session state
-        st.session_state.generated_tests = []
-        st.session_state.acceptance_criteria = []
-        st.session_state.show_results = False
-        st.session_state.confirm_regenerate = False
-
-        st.success("🔄 Approval status reset. You can now regenerate test cases.")
-        time.sleep(1)
-        st.rerun()
-
-    else:
-        st.warning("⚠️ Regenerating will reset approval status. All test cases will return to draft state. Continue?")
-
+    @st.dialog("Confirm Regeneration")
+    def confirm_regenerate_dialog():
+        st.warning("⚠️ **Regenerating will reset approval status.**")
+        st.write("")
+        st.write("All test cases will be deleted and you can generate new ones.")
+        st.write("")
+        
         col1, col2 = st.columns(2)
-
+        
         with col1:
             if st.button("✅ Yes, Regenerate", type="primary", use_container_width=True):
-                st.session_state.confirm_regenerate = True
+                storage = LocalStorage()
+                
+                # Delete existing test cases for this story
+                storage.delete_test_cases_for_story(story_id)
+                
+                # Clear session state
+                st.session_state.generated_tests = []
+                st.session_state.acceptance_criteria = []
+                st.session_state.show_results = False
+                
+                st.success("🔄 Test cases deleted. You can now regenerate.")
+                time.sleep(1)
                 st.rerun()
-
+        
         with col2:
             if st.button("❌ Cancel", use_container_width=True):
-                return
-
-        st.stop()
+                st.rerun()
+    
+    confirm_regenerate_dialog()

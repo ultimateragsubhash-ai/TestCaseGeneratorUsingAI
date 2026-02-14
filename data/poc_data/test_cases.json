@@ -2,799 +2,6 @@
   "test_cases": [
     {
       "test_case_id": "TC-001",
-      "test_case_name": "Verify Rights Data User Aid link is displayed",
-      "test_description": "Ensure the label 'Rights Data User Aid' is displayed in the Global Rights section.",
-      "test_type": "Positive",
-      "priority": "High",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights section.",
-      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the Global Rights section.\n   \u2192 Expected: The Global Rights section is visible.\n3. Check for the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.",
-      "test_data": {
-        "inputs": {},
-        "expected_outputs": {
-          "result": "Label is displayed."
-        }
-      },
-      "expected_result": "Label 'Rights Data User Aid' is visible in the Global Rights section.",
-      "postconditions": "User remains on the Product Setup page.",
-      "tags": [
-        "UI",
-        "functional"
-      ],
-      "estimated_duration": "2 minutes",
-      "automation_candidate": true,
-      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the Global Rights section.\n   \u2192 Expected: The Global Rights section is visible.\n3. Check for the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Product Setup tab.",
-          "expected_result": "The Product Setup page is displayed."
-        },
-        {
-          "step_no": 2,
-          "action": "Locate the Global Rights section.",
-          "expected_result": "The Global Rights section is visible."
-        },
-        {
-          "step_no": 3,
-          "action": "Check for the label 'Rights Data User Aid'.",
-          "expected_result": "The label 'Rights Data User Aid' is displayed."
-        }
-      ],
-      "id": "tc_83087fc4",
-      "story_id": "story_cbefffad",
-      "generated_at": "2026-02-10T02:09:44.227912Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-002",
-      "test_case_name": "Verify Rights Data User Aid link functionality",
-      "test_description": "Ensure the link redirects to the correct SharePoint document.",
-      "test_type": "Positive",
-      "priority": "High",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights section.",
-      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.\n3. Click on the 'Rights Data User Aid' link.\n   \u2192 Expected: User is redirected to the SharePoint document.",
-      "test_data": {
-        "inputs": {},
-        "expected_outputs": {
-          "result": "User is redirected to the SharePoint document."
-        }
-      },
-      "expected_result": "User successfully accesses the SharePoint document.",
-      "postconditions": "User is on the SharePoint document page.",
-      "tags": [
-        "UI",
-        "functional",
-        "link"
-      ],
-      "estimated_duration": "3 minutes",
-      "automation_candidate": true,
-      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.\n3. Click on the 'Rights Data User Aid' link.\n   \u2192 Expected: User is redirected to the SharePoint document.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Product Setup tab.",
-          "expected_result": "The Product Setup page is displayed."
-        },
-        {
-          "step_no": 2,
-          "action": "Locate the label 'Rights Data User Aid'.",
-          "expected_result": "The label 'Rights Data User Aid' is displayed."
-        },
-        {
-          "step_no": 3,
-          "action": "Click on the 'Rights Data User Aid' link.",
-          "expected_result": "User is redirected to the SharePoint document."
-        }
-      ],
-      "id": "tc_97438eea",
-      "story_id": "story_cbefffad",
-      "generated_at": "2026-02-10T02:09:44.228913Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-003",
-      "test_case_name": "Verify access to Rights Data User Aid link for unauthorized user",
-      "test_description": "Ensure unauthorized users cannot access the link.",
-      "test_type": "Negative",
-      "priority": "High",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in without access to the Global Rights section.",
-      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.\n3. Click on the 'Rights Data User Aid' link.\n   \u2192 Expected: Access denied message is displayed.",
-      "test_data": {
-        "inputs": {},
-        "expected_outputs": {
-          "result": "Access denied message."
-        }
-      },
-      "expected_result": "User receives an access denied message.",
-      "postconditions": "User remains on the Product Setup page.",
-      "tags": [
-        "UI",
-        "security"
-      ],
-      "estimated_duration": "2 minutes",
-      "automation_candidate": false,
-      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.\n3. Click on the 'Rights Data User Aid' link.\n   \u2192 Expected: Access denied message is displayed.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Product Setup tab.",
-          "expected_result": "The Product Setup page is displayed."
-        },
-        {
-          "step_no": 2,
-          "action": "Locate the label 'Rights Data User Aid'.",
-          "expected_result": "The label 'Rights Data User Aid' is displayed."
-        },
-        {
-          "step_no": 3,
-          "action": "Click on the 'Rights Data User Aid' link.",
-          "expected_result": "Access denied message is displayed."
-        }
-      ],
-      "id": "tc_c7e8e78c",
-      "story_id": "story_cbefffad",
-      "generated_at": "2026-02-10T02:09:44.228913Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-004",
-      "test_case_name": "Verify broken link handling for Rights Data User Aid",
-      "test_description": "Ensure proper error handling for a broken link.",
-      "test_type": "Negative",
-      "priority": "High",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights section.",
-      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.\n3. Simulate a broken link for the 'Rights Data User Aid'.\n   \u2192 Expected: Error message is displayed.",
-      "test_data": {
-        "inputs": {},
-        "expected_outputs": {
-          "result": "Error message indicating the link is broken."
-        }
-      },
-      "expected_result": "User sees an error message for the broken link.",
-      "postconditions": "User remains on the Product Setup page.",
-      "tags": [
-        "UI",
-        "error handling"
-      ],
-      "estimated_duration": "2 minutes",
-      "automation_candidate": false,
-      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid'.\n   \u2192 Expected: The label 'Rights Data User Aid' is displayed.\n3. Simulate a broken link for the 'Rights Data User Aid'.\n   \u2192 Expected: Error message is displayed.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Product Setup tab.",
-          "expected_result": "The Product Setup page is displayed."
-        },
-        {
-          "step_no": 2,
-          "action": "Locate the label 'Rights Data User Aid'.",
-          "expected_result": "The label 'Rights Data User Aid' is displayed."
-        },
-        {
-          "step_no": 3,
-          "action": "Simulate a broken link for the 'Rights Data User Aid'.",
-          "expected_result": "Error message is displayed."
-        }
-      ],
-      "id": "tc_15bf8969",
-      "story_id": "story_cbefffad",
-      "generated_at": "2026-02-10T02:09:44.228913Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-005",
-      "test_case_name": "Verify label visibility with special characters",
-      "test_description": "Ensure the label displays correctly with special characters.",
-      "test_type": "Boundary",
-      "priority": "Medium",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights section.",
-      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid' with special characters.\n   \u2192 Expected: The label is displayed correctly.",
-      "test_data": {
-        "inputs": {},
-        "expected_outputs": {
-          "result": "Label displays correctly with special characters."
-        }
-      },
-      "expected_result": "Label is visible and correctly formatted.",
-      "postconditions": "User remains on the Product Setup page.",
-      "tags": [
-        "UI",
-        "boundary"
-      ],
-      "estimated_duration": "2 minutes",
-      "automation_candidate": true,
-      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid' with special characters.\n   \u2192 Expected: The label is displayed correctly.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Product Setup tab.",
-          "expected_result": "The Product Setup page is displayed."
-        },
-        {
-          "step_no": 2,
-          "action": "Locate the label 'Rights Data User Aid' with special characters.",
-          "expected_result": "The label is displayed correctly."
-        }
-      ],
-      "id": "tc_6207563e",
-      "story_id": "story_cbefffad",
-      "generated_at": "2026-02-10T02:09:44.228913Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-006",
-      "test_case_name": "Verify label visibility with long text",
-      "test_description": "Ensure the label displays correctly with long text.",
-      "test_type": "Boundary",
-      "priority": "Medium",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights section.",
-      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid' with long text.\n   \u2192 Expected: The label is displayed correctly without truncation.",
-      "test_data": {
-        "inputs": {},
-        "expected_outputs": {
-          "result": "Label displays correctly without truncation."
-        }
-      },
-      "expected_result": "Label is visible and correctly formatted.",
-      "postconditions": "User remains on the Product Setup page.",
-      "tags": [
-        "UI",
-        "boundary"
-      ],
-      "estimated_duration": "2 minutes",
-      "automation_candidate": true,
-      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Locate the label 'Rights Data User Aid' with long text.\n   \u2192 Expected: The label is displayed correctly without truncation.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Product Setup tab.",
-          "expected_result": "The Product Setup page is displayed."
-        },
-        {
-          "step_no": 2,
-          "action": "Locate the label 'Rights Data User Aid' with long text.",
-          "expected_result": "The label is displayed correctly without truncation."
-        }
-      ],
-      "id": "tc_1b9a507f",
-      "story_id": "story_cbefffad",
-      "generated_at": "2026-02-10T02:09:44.228913Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-007",
-      "test_case_name": "Verify accessibility of Rights Data User Aid link",
-      "test_description": "Ensure the link is accessible for screen readers.",
-      "test_type": "Security",
-      "priority": "Medium",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights section.",
-      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Use a screen reader to check the label 'Rights Data User Aid'.\n   \u2192 Expected: Screen reader announces the label correctly.",
-      "test_data": {
-        "inputs": {},
-        "expected_outputs": {
-          "result": "Screen reader announces the label correctly."
-        }
-      },
-      "expected_result": "Label is accessible for screen readers.",
-      "postconditions": "User remains on the Product Setup page.",
-      "tags": [
-        "UI",
-        "accessibility"
-      ],
-      "estimated_duration": "3 minutes",
-      "automation_candidate": false,
-      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Use a screen reader to check the label 'Rights Data User Aid'.\n   \u2192 Expected: Screen reader announces the label correctly.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Product Setup tab.",
-          "expected_result": "The Product Setup page is displayed."
-        },
-        {
-          "step_no": 2,
-          "action": "Use a screen reader to check the label 'Rights Data User Aid'.",
-          "expected_result": "Screen reader announces the label correctly."
-        }
-      ],
-      "id": "tc_33f14cc7",
-      "story_id": "story_cbefffad",
-      "generated_at": "2026-02-10T02:09:44.228913Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-008",
-      "test_case_name": "Verify link security against XSS",
-      "test_description": "Ensure the link is secure against XSS attacks.",
-      "test_type": "Security",
-      "priority": "High",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights section.",
-      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Inject a script into the link.\n   \u2192 Expected: The application does not execute the script.",
-      "test_data": {
-        "inputs": {
-          "malicious_input": "<script>alert('XSS')</script>"
-        },
-        "expected_outputs": {
-          "result": "No script execution."
-        }
-      },
-      "expected_result": "Application is secure against XSS attacks.",
-      "postconditions": "User remains on the Product Setup page.",
-      "tags": [
-        "security",
-        "XSS"
-      ],
-      "estimated_duration": "3 minutes",
-      "automation_candidate": false,
-      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Inject a script into the link.\n   \u2192 Expected: The application does not execute the script.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Product Setup tab.",
-          "expected_result": "The Product Setup page is displayed."
-        },
-        {
-          "step_no": 2,
-          "action": "Inject a script into the link.",
-          "expected_result": "The application does not execute the script."
-        }
-      ],
-      "id": "tc_ed341b20",
-      "story_id": "story_cbefffad",
-      "generated_at": "2026-02-10T02:09:44.228913Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-009",
-      "test_case_name": "Verify link security against CSRF",
-      "test_description": "Ensure the link is secure against CSRF attacks.",
-      "test_type": "Security",
-      "priority": "High",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights section.",
-      "test_steps": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Attempt to access the link from an unauthorized source.\n   \u2192 Expected: Access is denied.",
-      "test_data": {
-        "inputs": {
-          "unauthorized_source": "http://malicious-site.com"
-        },
-        "expected_outputs": {
-          "result": "Access denied."
-        }
-      },
-      "expected_result": "Application is secure against CSRF attacks.",
-      "postconditions": "User remains on the Product Setup page.",
-      "tags": [
-        "security",
-        "CSRF"
-      ],
-      "estimated_duration": "3 minutes",
-      "automation_candidate": false,
-      "test_steps_formatted": "1. Navigate to the Product Setup tab.\n   \u2192 Expected: The Product Setup page is displayed.\n2. Attempt to access the link from an unauthorized source.\n   \u2192 Expected: Access is denied.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Product Setup tab.",
-          "expected_result": "The Product Setup page is displayed."
-        },
-        {
-          "step_no": 2,
-          "action": "Attempt to access the link from an unauthorized source.",
-          "expected_result": "Access is denied."
-        }
-      ],
-      "id": "tc_664ce9e1",
-      "story_id": "story_cbefffad",
-      "generated_at": "2026-02-10T02:09:44.228913Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-001",
-      "test_case_name": "Display Licensing Rights in Correct Order",
-      "test_description": "Verify that all licensing rights are displayed in the specified sequential order.",
-      "test_type": "Positive",
-      "priority": "High",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights page.",
-      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Verify the displayed licensing rights.\n   \u2192 Expected: Licensing rights are displayed in the following order: 1st serial, 2nd serial, Book Club, Audio, Audio adaptation, non dramatic Audio, Video adaptation, Translation, Reprint, Permissions, in any media, Merchandising, All Electronic, Electronic Courses, AI-Fine Tuning, AI-Training Rights, AI-RAG/Inference Rights, AI-Generative Rights, AI-Public Display Rights, AI-Product Rights, AI-Tokenize, AI-Vectorize, Multimedia, Electronic Media, TV/Film, Radio, Podcast, Adaptations, Database Rights.",
-      "test_data": {
-        "inputs": {},
-        "expected_outputs": {
-          "result": "Licensing rights displayed in correct order."
-        }
-      },
-      "expected_result": "All licensing rights are displayed in the correct order.",
-      "postconditions": "User remains on the Global Rights page.",
-      "tags": [
-        "functional",
-        "UI"
-      ],
-      "estimated_duration": "3 minutes",
-      "automation_candidate": true,
-      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Verify the displayed licensing rights.\n   \u2192 Expected: Licensing rights are displayed in the following order: 1st serial, 2nd serial, Book Club, Audio, Audio adaptation, non dramatic Audio, Video adaptation, Translation, Reprint, Permissions, in any media, Merchandising, All Electronic, Electronic Courses, AI-Fine Tuning, AI-Training Rights, AI-RAG/Inference Rights, AI-Generative Rights, AI-Public Display Rights, AI-Product Rights, AI-Tokenize, AI-Vectorize, Multimedia, Electronic Media, TV/Film, Radio, Podcast, Adaptations, Database Rights.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
-          "expected_result": "The page loads successfully."
-        },
-        {
-          "step_no": 2,
-          "action": "Verify the displayed licensing rights.",
-          "expected_result": "Licensing rights are displayed in the following order: 1st serial, 2nd serial, Book Club, Audio, Audio adaptation, non dramatic Audio, Video adaptation, Translation, Reprint, Permissions, in any media, Merchandising, All Electronic, Electronic Courses, AI-Fine Tuning, AI-Training Rights, AI-RAG/Inference Rights, AI-Generative Rights, AI-Public Display Rights, AI-Product Rights, AI-Tokenize, AI-Vectorize, Multimedia, Electronic Media, TV/Film, Radio, Podcast, Adaptations, Database Rights."
-        }
-      ],
-      "id": "tc_c99ca073",
-      "story_id": "story_46dce643",
-      "generated_at": "2026-02-10T03:07:40.845708Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-002",
-      "test_case_name": "Verify Presence of All Licensing Rights",
-      "test_description": "Ensure that all licensing rights are present on the Global Rights page.",
-      "test_type": "Positive",
-      "priority": "High",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights page.",
-      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Count the number of displayed licensing rights.\n   \u2192 Expected: The count matches the expected number of licensing rights.",
-      "test_data": {
-        "inputs": {},
-        "expected_outputs": {
-          "result": "All licensing rights are present."
-        }
-      },
-      "expected_result": "All licensing rights are present on the page.",
-      "postconditions": "User remains on the Global Rights page.",
-      "tags": [
-        "functional",
-        "UI"
-      ],
-      "estimated_duration": "2 minutes",
-      "automation_candidate": true,
-      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Count the number of displayed licensing rights.\n   \u2192 Expected: The count matches the expected number of licensing rights.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
-          "expected_result": "The page loads successfully."
-        },
-        {
-          "step_no": 2,
-          "action": "Count the number of displayed licensing rights.",
-          "expected_result": "The count matches the expected number of licensing rights."
-        }
-      ],
-      "id": "tc_a0ba269b",
-      "story_id": "story_46dce643",
-      "generated_at": "2026-02-10T03:07:40.845708Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-003",
-      "test_case_name": "Unauthorized Access to Global Rights Page",
-      "test_description": "Verify that users without access cannot view the Global Rights page.",
-      "test_type": "Negative",
-      "priority": "High",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged out or does not have permissions.",
-      "test_steps": "1. Attempt to navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: User is redirected to an access denied page.",
-      "test_data": {
-        "inputs": {},
-        "expected_outputs": {
-          "result": "Access denied message."
-        }
-      },
-      "expected_result": "User receives an access denied message.",
-      "postconditions": "User remains on the previous page.",
-      "tags": [
-        "security",
-        "access control"
-      ],
-      "estimated_duration": "2 minutes",
-      "automation_candidate": false,
-      "test_steps_formatted": "1. Attempt to navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: User is redirected to an access denied page.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Attempt to navigate to the Global Rights page under Rights & Permissions tab.",
-          "expected_result": "User is redirected to an access denied page."
-        }
-      ],
-      "id": "tc_013dbbe2",
-      "story_id": "story_46dce643",
-      "generated_at": "2026-02-10T03:07:40.845708Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-004",
-      "test_case_name": "Verify Error Handling for Invalid Permissions",
-      "test_description": "Check the system's response when a user with invalid permissions tries to access the Global Rights page.",
-      "test_type": "Negative",
-      "priority": "High",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in with invalid permissions.",
-      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: User is shown an error message indicating insufficient permissions.",
-      "test_data": {
-        "inputs": {},
-        "expected_outputs": {
-          "result": "Insufficient permissions error message."
-        }
-      },
-      "expected_result": "User receives an insufficient permissions error message.",
-      "postconditions": "User remains on the previous page.",
-      "tags": [
-        "security",
-        "error handling"
-      ],
-      "estimated_duration": "2 minutes",
-      "automation_candidate": false,
-      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: User is shown an error message indicating insufficient permissions.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
-          "expected_result": "User is shown an error message indicating insufficient permissions."
-        }
-      ],
-      "id": "tc_96409e26",
-      "story_id": "story_46dce643",
-      "generated_at": "2026-02-10T03:07:40.845708Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-005",
-      "test_case_name": "Display Licensing Rights with Special Characters",
-      "test_description": "Verify that licensing rights with special characters are displayed correctly.",
-      "test_type": "Boundary",
-      "priority": "Medium",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights page.",
-      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Verify the display of licensing rights with special characters.\n   \u2192 Expected: Licensing rights with special characters are displayed correctly.",
-      "test_data": {
-        "inputs": {},
-        "expected_outputs": {
-          "result": "Licensing rights displayed correctly."
-        }
-      },
-      "expected_result": "Licensing rights with special characters are displayed correctly.",
-      "postconditions": "User remains on the Global Rights page.",
-      "tags": [
-        "functional",
-        "UI"
-      ],
-      "estimated_duration": "3 minutes",
-      "automation_candidate": true,
-      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Verify the display of licensing rights with special characters.\n   \u2192 Expected: Licensing rights with special characters are displayed correctly.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
-          "expected_result": "The page loads successfully."
-        },
-        {
-          "step_no": 2,
-          "action": "Verify the display of licensing rights with special characters.",
-          "expected_result": "Licensing rights with special characters are displayed correctly."
-        }
-      ],
-      "id": "tc_efbb9ae5",
-      "story_id": "story_46dce643",
-      "generated_at": "2026-02-10T03:07:40.845708Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-006",
-      "test_case_name": "Display Licensing Rights with Long Names",
-      "test_description": "Verify that licensing rights with long names are displayed without truncation.",
-      "test_type": "Boundary",
-      "priority": "Medium",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights page.",
-      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Verify the display of licensing rights with long names.\n   \u2192 Expected: Licensing rights with long names are displayed without truncation.",
-      "test_data": {
-        "inputs": {},
-        "expected_outputs": {
-          "result": "Licensing rights displayed correctly."
-        }
-      },
-      "expected_result": "Licensing rights with long names are displayed correctly.",
-      "postconditions": "User remains on the Global Rights page.",
-      "tags": [
-        "functional",
-        "UI"
-      ],
-      "estimated_duration": "3 minutes",
-      "automation_candidate": true,
-      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Verify the display of licensing rights with long names.\n   \u2192 Expected: Licensing rights with long names are displayed without truncation.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
-          "expected_result": "The page loads successfully."
-        },
-        {
-          "step_no": 2,
-          "action": "Verify the display of licensing rights with long names.",
-          "expected_result": "Licensing rights with long names are displayed without truncation."
-        }
-      ],
-      "id": "tc_d504a63d",
-      "story_id": "story_46dce643",
-      "generated_at": "2026-02-10T03:07:40.846708Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-007",
-      "test_case_name": "SQL Injection Attempt on Global Rights Page",
-      "test_description": "Test for SQL injection vulnerability on the Global Rights page.",
-      "test_type": "Security",
-      "priority": "High",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights page.",
-      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Input SQL injection code in the search field.\n   \u2192 Expected: The system does not execute the SQL command and displays an error message.",
-      "test_data": {
-        "inputs": {
-          "search": "' OR '1'='1"
-        },
-        "expected_outputs": {
-          "result": "No SQL command executed."
-        }
-      },
-      "expected_result": "The system is secure against SQL injection.",
-      "postconditions": "User remains on the Global Rights page.",
-      "tags": [
-        "security",
-        "vulnerability"
-      ],
-      "estimated_duration": "3 minutes",
-      "automation_candidate": false,
-      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Input SQL injection code in the search field.\n   \u2192 Expected: The system does not execute the SQL command and displays an error message.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
-          "expected_result": "The page loads successfully."
-        },
-        {
-          "step_no": 2,
-          "action": "Input SQL injection code in the search field.",
-          "expected_result": "The system does not execute the SQL command and displays an error message."
-        }
-      ],
-      "id": "tc_1ac664d0",
-      "story_id": "story_46dce643",
-      "generated_at": "2026-02-10T03:07:40.846708Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-008",
-      "test_case_name": "Cross-Site Scripting (XSS) Attempt on Global Rights Page",
-      "test_description": "Test for XSS vulnerability on the Global Rights page.",
-      "test_type": "Security",
-      "priority": "High",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights page.",
-      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Input XSS script in the search field.\n   \u2192 Expected: The system does not execute the script and displays an error message.",
-      "test_data": {
-        "inputs": {
-          "search": "<script>alert('XSS')</script>"
-        },
-        "expected_outputs": {
-          "result": "No script executed."
-        }
-      },
-      "expected_result": "The system is secure against XSS attacks.",
-      "postconditions": "User remains on the Global Rights page.",
-      "tags": [
-        "security",
-        "vulnerability"
-      ],
-      "estimated_duration": "3 minutes",
-      "automation_candidate": false,
-      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Input XSS script in the search field.\n   \u2192 Expected: The system does not execute the script and displays an error message.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
-          "expected_result": "The page loads successfully."
-        },
-        {
-          "step_no": 2,
-          "action": "Input XSS script in the search field.",
-          "expected_result": "The system does not execute the script and displays an error message."
-        }
-      ],
-      "id": "tc_4192c208",
-      "story_id": "story_46dce643",
-      "generated_at": "2026-02-10T03:07:40.846708Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-009",
-      "test_case_name": "Verify Performance Under Load",
-      "test_description": "Check the performance of the Global Rights page under heavy load.",
-      "test_type": "Boundary",
-      "priority": "Medium",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights page.",
-      "test_steps": "1. Simulate multiple users accessing the Global Rights page simultaneously.\n   \u2192 Expected: The page loads within acceptable time limits.",
-      "test_data": {
-        "inputs": {},
-        "expected_outputs": {
-          "result": "Page loads successfully under load."
-        }
-      },
-      "expected_result": "The Global Rights page performs well under load.",
-      "postconditions": "User remains on the Global Rights page.",
-      "tags": [
-        "performance",
-        "load testing"
-      ],
-      "estimated_duration": "5 minutes",
-      "automation_candidate": false,
-      "test_steps_formatted": "1. Simulate multiple users accessing the Global Rights page simultaneously.\n   \u2192 Expected: The page loads within acceptable time limits.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Simulate multiple users accessing the Global Rights page simultaneously.",
-          "expected_result": "The page loads within acceptable time limits."
-        }
-      ],
-      "id": "tc_502031ee",
-      "story_id": "story_46dce643",
-      "generated_at": "2026-02-10T03:07:40.846708Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-010",
-      "test_case_name": "Verify Data Integrity of Licensing Rights",
-      "test_description": "Ensure that the data displayed matches the expected licensing rights data.",
-      "test_type": "Integration",
-      "priority": "High",
-      "acceptance_criteria": "AC1",
-      "preconditions": "User is logged in and has access to the Global Rights page.",
-      "test_steps": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Compare displayed licensing rights with the database records.\n   \u2192 Expected: Displayed rights match the database records.",
-      "test_data": {
-        "inputs": {},
-        "expected_outputs": {
-          "result": "Data integrity verified."
-        }
-      },
-      "expected_result": "The displayed licensing rights match the expected data.",
-      "postconditions": "User remains on the Global Rights page.",
-      "tags": [
-        "integration",
-        "data validation"
-      ],
-      "estimated_duration": "4 minutes",
-      "automation_candidate": false,
-      "test_steps_formatted": "1. Navigate to the Global Rights page under Rights & Permissions tab.\n   \u2192 Expected: The page loads successfully.\n2. Compare displayed licensing rights with the database records.\n   \u2192 Expected: Displayed rights match the database records.",
-      "test_steps_array": [
-        {
-          "step_no": 1,
-          "action": "Navigate to the Global Rights page under Rights & Permissions tab.",
-          "expected_result": "The page loads successfully."
-        },
-        {
-          "step_no": 2,
-          "action": "Compare displayed licensing rights with the database records.",
-          "expected_result": "Displayed rights match the database records."
-        }
-      ],
-      "id": "tc_b57daa09",
-      "story_id": "story_46dce643",
-      "generated_at": "2026-02-10T03:07:40.846708Z",
-      "approval_status": "draft"
-    },
-    {
-      "test_case_id": "TC-001",
       "test_case_name": "Verify SharePoint link is displayed correctly",
       "test_description": "Ensure the SharePoint document link is displayed with the correct label on the Global Rights page.",
       "test_type": "Positive",
@@ -1444,6 +651,920 @@
       "id": "tc_8c7c193c",
       "story_id": "story_573d2e5e",
       "generated_at": "2026-02-10T07:52:50.983099Z",
+      "approval_status": "draft"
+    },
+    {
+      "id": "tc_ff671f64",
+      "title": "Verify Rights Reverted Dropdown Functionality",
+      "description": "Ensure the Rights Reverted dropdown displays correct options.",
+      "preconditions": [
+        "User is on the Global Rights page."
+      ],
+      "steps": [
+        "Locate the Rights Reverted dropdown near the Save button.",
+        "Click on the dropdown."
+      ],
+      "expected_result": "Dropdown displays options 'All' and 'Partial'.",
+      "priority": "High",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:23:49",
+      "status": "pending",
+      "story_id": "story_eae5f0c1",
+      "generated_at": "2026-02-12T08:53:49.288125Z",
+      "approval_status": "approved",
+      "sent_for_approval_at": "2026-02-12T09:12:49.644705Z",
+      "approved_at": "2026-02-12T09:13:07.380647Z"
+    },
+    {
+      "id": "tc_b1341566",
+      "title": "Verify Reverted Date Field Functionality",
+      "description": "Ensure the Reverted Date field accepts valid date input.",
+      "preconditions": [
+        "User is on the Global Rights page."
+      ],
+      "steps": [
+        "Locate the Reverted Date field near the Save button.",
+        "Enter a valid date in the field."
+      ],
+      "expected_result": "The date is accepted and displayed correctly.",
+      "priority": "High",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:23:49",
+      "status": "pending",
+      "story_id": "story_eae5f0c1",
+      "generated_at": "2026-02-12T08:53:49.288125Z",
+      "approval_status": "approved",
+      "sent_for_approval_at": "2026-02-12T09:12:49.644705Z",
+      "approved_at": "2026-02-12T09:13:07.380647Z"
+    },
+    {
+      "id": "tc_95f98f84",
+      "title": "Verify Reverted Comments Field Functionality",
+      "description": "Ensure the Reverted Comments field accepts free text input.",
+      "preconditions": [
+        "User is on the Global Rights page."
+      ],
+      "steps": [
+        "Locate the Reverted Comments field near the Save button.",
+        "Enter a comment in the field."
+      ],
+      "expected_result": "The comment is accepted and displayed correctly.",
+      "priority": "Medium",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:23:49",
+      "status": "pending",
+      "story_id": "story_eae5f0c1",
+      "generated_at": "2026-02-12T08:53:49.288125Z",
+      "approval_status": "approved",
+      "sent_for_approval_at": "2026-02-12T09:12:49.644705Z",
+      "approved_at": "2026-02-12T09:13:07.380647Z"
+    },
+    {
+      "id": "tc_e6ecf170",
+      "title": "Verify Optional Fields Can Be Left Blank",
+      "description": "Ensure that all new fields can be left blank and the form can still be submitted.",
+      "preconditions": [
+        "User is on the Global Rights page."
+      ],
+      "steps": [
+        "Leave Rights Reverted, Reverted Date, and Reverted Comments fields blank.",
+        "Click the Save button."
+      ],
+      "expected_result": "Form submits successfully without any validation errors.",
+      "priority": "High",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:23:49",
+      "status": "pending",
+      "story_id": "story_eae5f0c1",
+      "generated_at": "2026-02-12T08:53:49.288125Z",
+      "approval_status": "approved",
+      "sent_for_approval_at": "2026-02-12T09:12:49.644705Z",
+      "approved_at": "2026-02-12T09:13:07.380647Z"
+    },
+    {
+      "id": "tc_6aa79329",
+      "title": "Verify Form Submission with All Fields Filled",
+      "description": "Ensure the form can be submitted with all new fields filled.",
+      "preconditions": [
+        "User is on the Global Rights page."
+      ],
+      "steps": [
+        "Select 'All' from Rights Reverted dropdown.",
+        "Enter a valid date in Reverted Date.",
+        "Enter a comment in Reverted Comments.",
+        "Click the Save button."
+      ],
+      "expected_result": "Form submits successfully and all data is saved correctly.",
+      "priority": "High",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:23:49",
+      "status": "pending",
+      "story_id": "story_eae5f0c1",
+      "generated_at": "2026-02-12T08:53:49.288125Z",
+      "approval_status": "approved",
+      "sent_for_approval_at": "2026-02-12T09:12:49.644705Z",
+      "approved_at": "2026-02-12T09:13:07.380647Z"
+    },
+    {
+      "id": "tc_83cd847c",
+      "title": "Verify Invalid Date Input in Reverted Date Field",
+      "description": "Ensure the Reverted Date field does not accept invalid date input.",
+      "preconditions": [
+        "User is on the Global Rights page."
+      ],
+      "steps": [
+        "Locate the Reverted Date field near the Save button.",
+        "Enter an invalid date (e.g., '31/02/2023')."
+      ],
+      "expected_result": "The system displays an error message indicating invalid date.",
+      "priority": "Medium",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:23:49",
+      "status": "pending",
+      "story_id": "story_eae5f0c1",
+      "generated_at": "2026-02-12T08:53:49.288125Z",
+      "approval_status": "approved",
+      "sent_for_approval_at": "2026-02-12T09:12:49.644705Z",
+      "approved_at": "2026-02-12T09:13:07.380647Z"
+    },
+    {
+      "id": "tc_94d60122",
+      "title": "Verify Dropdown Default Value",
+      "description": "Ensure the Rights Reverted dropdown has no default selection.",
+      "preconditions": [
+        "User is on the Global Rights page."
+      ],
+      "steps": [
+        "Locate the Rights Reverted dropdown near the Save button."
+      ],
+      "expected_result": "Dropdown shows no default selection.",
+      "priority": "Low",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:23:49",
+      "status": "pending",
+      "story_id": "story_eae5f0c1",
+      "generated_at": "2026-02-12T08:53:49.288125Z",
+      "approval_status": "approved",
+      "sent_for_approval_at": "2026-02-12T09:12:49.644705Z",
+      "approved_at": "2026-02-12T09:13:07.380647Z"
+    },
+    {
+      "id": "tc_c0241dbc",
+      "title": "Verify Comments Field Character Limit",
+      "description": "Ensure the Reverted Comments field has a character limit.",
+      "preconditions": [
+        "User is on the Global Rights page."
+      ],
+      "steps": [
+        "Locate the Reverted Comments field near the Save button.",
+        "Enter a comment exceeding the character limit."
+      ],
+      "expected_result": "The system displays an error message indicating the character limit has been exceeded.",
+      "priority": "Medium",
+      "type": "Boundary",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:23:49",
+      "status": "pending",
+      "story_id": "story_eae5f0c1",
+      "generated_at": "2026-02-12T08:53:49.288125Z",
+      "approval_status": "approved",
+      "sent_for_approval_at": "2026-02-12T09:12:49.644705Z",
+      "approved_at": "2026-02-12T09:13:07.380647Z"
+    },
+    {
+      "id": "tc_361787cd",
+      "title": "Verify Partial Rights Reversion Selection",
+      "description": "Ensure the user can select 'Partial' from the Rights Reverted dropdown.",
+      "preconditions": [
+        "User is on the Global Rights page."
+      ],
+      "steps": [
+        "Locate the Rights Reverted dropdown near the Save button.",
+        "Select 'Partial' from the dropdown."
+      ],
+      "expected_result": "The selection is accepted and displayed correctly.",
+      "priority": "Medium",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:23:49",
+      "status": "pending",
+      "story_id": "story_eae5f0c1",
+      "generated_at": "2026-02-12T08:53:49.288125Z",
+      "approval_status": "approved",
+      "sent_for_approval_at": "2026-02-12T09:12:49.644705Z",
+      "approved_at": "2026-02-12T09:13:07.380647Z"
+    },
+    {
+      "id": "tc_e03a7f4a",
+      "title": "Verify Form Submission with Only Comments Filled",
+      "description": "Ensure the form can be submitted with only the Reverted Comments field filled.",
+      "preconditions": [
+        "User is on the Global Rights page."
+      ],
+      "steps": [
+        "Leave Rights Reverted and Reverted Date fields blank.",
+        "Enter a comment in Reverted Comments.",
+        "Click the Save button."
+      ],
+      "expected_result": "Form submits successfully and the comment is saved correctly.",
+      "priority": "Medium",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:23:49",
+      "status": "pending",
+      "story_id": "story_eae5f0c1",
+      "generated_at": "2026-02-12T08:53:49.288125Z",
+      "approval_status": "approved",
+      "sent_for_approval_at": "2026-02-12T09:12:49.644705Z",
+      "approved_at": "2026-02-12T09:13:07.380647Z"
+    },
+    {
+      "id": "tc_c458cf86",
+      "title": "Verify Active - Action Required status for cancelled contracts",
+      "description": "Validate that the deal status is set to 'Active - Action Required' for deals with cancelled contracts and new corrected contracts.",
+      "preconditions": [
+        "A deal with a cancelled contract and a new corrected contract exists."
+      ],
+      "steps": [
+        "Create a Non TA Prepaid Deal.",
+        "Create multiple orders against the contract.",
+        "Cancel the contract with reason D81.",
+        "Check the deal status in the DBS UI."
+      ],
+      "expected_result": "The deal status should be 'Active - Action Required'.",
+      "priority": "High",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:59:16",
+      "status": "pending",
+      "story_id": "story_f16f5c78",
+      "generated_at": "2026-02-12T09:29:16.929735Z",
+      "approval_status": "draft"
+    },
+    {
+      "id": "tc_55a6d2c4",
+      "title": "Verify Action Required status for article orders",
+      "description": "Ensure that article orders linked to cancelled contracts are marked as 'Action Required'.",
+      "preconditions": [
+        "A cancelled contract with linked article orders exists."
+      ],
+      "steps": [
+        "Cancel the contract with reason D81.",
+        "Check the status of the linked article orders in the DBS UI."
+      ],
+      "expected_result": "The status of the article orders should be 'Action Required'.",
+      "priority": "High",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:59:16",
+      "status": "pending",
+      "story_id": "story_f16f5c78",
+      "generated_at": "2026-02-12T09:29:16.929735Z",
+      "approval_status": "draft"
+    },
+    {
+      "id": "tc_6d5470c3",
+      "title": "Filter deals by Active - Action Required status",
+      "description": "Validate that deals can be filtered by the 'Active - Action Required' status.",
+      "preconditions": [
+        "Multiple deals with various statuses including 'Active - Action Required' exist."
+      ],
+      "steps": [
+        "Navigate to the deal list.",
+        "Apply filter for 'Active - Action Required' status."
+      ],
+      "expected_result": "Only deals with 'Active - Action Required' status should be displayed.",
+      "priority": "Medium",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:59:16",
+      "status": "pending",
+      "story_id": "story_f16f5c78",
+      "generated_at": "2026-02-12T09:29:16.929735Z",
+      "approval_status": "draft"
+    },
+    {
+      "id": "tc_9f0b6836",
+      "title": "Filter orders by Action Required status",
+      "description": "Ensure that orders can be filtered by the 'Action Required' status.",
+      "preconditions": [
+        "Multiple orders with various statuses including 'Action Required' exist."
+      ],
+      "steps": [
+        "Navigate to the order list.",
+        "Apply filter for 'Action Required' status."
+      ],
+      "expected_result": "Only orders with 'Action Required' status should be displayed.",
+      "priority": "Medium",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:59:16",
+      "status": "pending",
+      "story_id": "story_f16f5c78",
+      "generated_at": "2026-02-12T09:29:16.929735Z",
+      "approval_status": "draft"
+    },
+    {
+      "id": "tc_6e58cb14",
+      "title": "Verify status for orders after contract cancellation with reason D82",
+      "description": "Check that orders are marked as 'Action Required' after cancelling a contract with reason D82.",
+      "preconditions": [
+        "A cancelled contract with linked article orders exists."
+      ],
+      "steps": [
+        "Cancel the contract with reason D82.",
+        "Check the status of the linked article orders in the DBS UI."
+      ],
+      "expected_result": "The status of the article orders should be 'Action Required'.",
+      "priority": "High",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:59:16",
+      "status": "pending",
+      "story_id": "story_f16f5c78",
+      "generated_at": "2026-02-12T09:29:16.929735Z",
+      "approval_status": "draft"
+    },
+    {
+      "id": "tc_70884534",
+      "title": "Verify incorrect status handling for non-cancelled contracts",
+      "description": "Ensure that orders linked to non-cancelled contracts do not show 'Action Required'.",
+      "preconditions": [
+        "A deal with an active contract and linked orders exists."
+      ],
+      "steps": [
+        "Check the status of the linked article orders in the DBS UI."
+      ],
+      "expected_result": "The status of the article orders should not be 'Action Required'.",
+      "priority": "Medium",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:59:16",
+      "status": "pending",
+      "story_id": "story_f16f5c78",
+      "generated_at": "2026-02-12T09:29:16.929735Z",
+      "approval_status": "draft"
+    },
+    {
+      "id": "tc_cb67968e",
+      "title": "Verify system behavior when cancelling a contract without linked orders",
+      "description": "Check that cancelling a contract without linked orders does not affect order statuses.",
+      "preconditions": [
+        "A deal with a cancelled contract and no linked orders exists."
+      ],
+      "steps": [
+        "Cancel the contract with reason D81.",
+        "Check the order statuses in the DBS UI."
+      ],
+      "expected_result": "No orders should be marked as 'Action Required'.",
+      "priority": "Low",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:59:16",
+      "status": "pending",
+      "story_id": "story_f16f5c78",
+      "generated_at": "2026-02-12T09:29:16.929735Z",
+      "approval_status": "draft"
+    },
+    {
+      "id": "tc_2eb034e0",
+      "title": "Verify system response to invalid cancellation reason",
+      "description": "Ensure that the system handles invalid cancellation reasons appropriately.",
+      "preconditions": [
+        "A deal with an active contract exists."
+      ],
+      "steps": [
+        "Attempt to cancel the contract with an invalid reason code.",
+        "Check for error messages or system responses."
+      ],
+      "expected_result": "The system should return an error message indicating invalid reason code.",
+      "priority": "High",
+      "type": "Security",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:59:16",
+      "status": "pending",
+      "story_id": "story_f16f5c78",
+      "generated_at": "2026-02-12T09:29:16.929735Z",
+      "approval_status": "draft"
+    },
+    {
+      "id": "tc_5d8c6ea5",
+      "title": "Verify UI updates after contract cancellation",
+      "description": "Ensure that the UI reflects the correct statuses immediately after a contract is cancelled.",
+      "preconditions": [
+        "A deal with a cancelled contract and linked orders exists."
+      ],
+      "steps": [
+        "Cancel the contract with reason D81.",
+        "Refresh the DBS UI.",
+        "Check the statuses of the deal and linked orders."
+      ],
+      "expected_result": "The statuses should be updated to 'Active - Action Required' and 'Action Required' respectively.",
+      "priority": "Medium",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:59:16",
+      "status": "pending",
+      "story_id": "story_f16f5c78",
+      "generated_at": "2026-02-12T09:29:16.929735Z",
+      "approval_status": "draft"
+    },
+    {
+      "id": "tc_88e438b4",
+      "title": "Verify system performance under load",
+      "description": "Test the system's performance when multiple contracts are cancelled simultaneously.",
+      "preconditions": [
+        "Multiple deals with active contracts exist."
+      ],
+      "steps": [
+        "Simultaneously cancel multiple contracts with valid reasons.",
+        "Monitor system performance and response times."
+      ],
+      "expected_result": "The system should handle the load without significant performance degradation.",
+      "priority": "Low",
+      "type": "Functional",
+      "covers_ac": [
+        "AC1"
+      ],
+      "created_at": "2026-02-12T14:59:16",
+      "status": "pending",
+      "story_id": "story_f16f5c78",
+      "generated_at": "2026-02-12T09:29:16.929735Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-001",
+      "test_case_name": "Display Licensing Rights in Correct Order",
+      "test_description": "Validate that the Licensing Rights are displayed in the specified sequential order.",
+      "preconditions": [
+        "User has access to the Global Rights page under Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Navigate to the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Check the order of Licensing Rights",
+          "step_expected": "Licensing Rights are displayed in the correct sequential order"
+        }
+      ],
+      "expected_result": "Licensing Rights are displayed in the specified order",
+      "priority": "High",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-12T21:50:18",
+      "status": "pending",
+      "id": "tc_32498e7c",
+      "story_id": "story_7578420b",
+      "generated_at": "2026-02-12T16:20:19.417628Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-002",
+      "test_case_name": "Verify Presence of All Licensing Rights",
+      "test_description": "Ensure all Licensing Rights are present on the Global Rights page.",
+      "preconditions": [
+        "User has access to the Global Rights page under Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Navigate to the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Check for the presence of all Licensing Rights",
+          "step_expected": "All Licensing Rights are listed on the page"
+        }
+      ],
+      "expected_result": "All Licensing Rights are present on the page",
+      "priority": "High",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-12T21:50:18",
+      "status": "pending",
+      "id": "tc_7e921876",
+      "story_id": "story_7578420b",
+      "generated_at": "2026-02-12T16:20:19.417628Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-003",
+      "test_case_name": "Check for Non-Prod Licensing Rights",
+      "test_description": "Validate that the Licensing Rights not in Prod are highlighted correctly.",
+      "preconditions": [
+        "User has access to the Global Rights page under Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Navigate to the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Identify Licensing Rights highlighted in red",
+          "step_expected": "Licensing Rights not in Prod are highlighted in red"
+        }
+      ],
+      "expected_result": "Non-Prod Licensing Rights are highlighted in red",
+      "priority": "Medium",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-12T21:50:18",
+      "status": "pending",
+      "id": "tc_9bca394e",
+      "story_id": "story_7578420b",
+      "generated_at": "2026-02-12T16:20:19.417628Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-004",
+      "test_case_name": "Access Control for Global Rights Page",
+      "test_description": "Ensure that only authorized users can access the Global Rights page.",
+      "preconditions": [
+        "User is not authorized to access the Global Rights page"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Attempt to navigate to the Global Rights page",
+          "step_expected": "Access denied message is displayed"
+        }
+      ],
+      "expected_result": "Unauthorized users cannot access the Global Rights page",
+      "priority": "High",
+      "test_type": "Security",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-12T21:50:18",
+      "status": "pending",
+      "id": "tc_0577fbcb",
+      "story_id": "story_7578420b",
+      "generated_at": "2026-02-12T16:20:19.417628Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-005",
+      "test_case_name": "Check for Page Load Performance",
+      "test_description": "Validate that the Global Rights page loads within acceptable time limits.",
+      "preconditions": [
+        "User has access to the Global Rights page under Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Start timer and navigate to the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Stop timer once the page is fully loaded",
+          "step_expected": "Page load time is recorded"
+        }
+      ],
+      "expected_result": "Global Rights page loads within 3 seconds",
+      "priority": "Medium",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-12T21:50:18",
+      "status": "pending",
+      "id": "tc_a155039e",
+      "story_id": "story_7578420b",
+      "generated_at": "2026-02-12T16:20:19.417628Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-006",
+      "test_case_name": "Verify Licensing Rights Count",
+      "test_description": "Ensure the count of displayed Licensing Rights matches the expected number.",
+      "preconditions": [
+        "User has access to the Global Rights page under Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Navigate to the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Count the number of Licensing Rights displayed",
+          "step_expected": "Count matches the expected number of Licensing Rights"
+        }
+      ],
+      "expected_result": "Displayed Licensing Rights count matches the expected count",
+      "priority": "Medium",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-12T21:50:18",
+      "status": "pending",
+      "id": "tc_d40bbffe",
+      "story_id": "story_7578420b",
+      "generated_at": "2026-02-12T16:20:19.417628Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-007",
+      "test_case_name": "Check for UI Consistency",
+      "test_description": "Validate that the UI elements on the Global Rights page are consistent.",
+      "preconditions": [
+        "User has access to the Global Rights page under Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Navigate to the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Inspect UI elements for consistency",
+          "step_expected": "UI elements are consistent with design specifications"
+        }
+      ],
+      "expected_result": "UI elements are consistent across the Global Rights page",
+      "priority": "Low",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-12T21:50:18",
+      "status": "pending",
+      "id": "tc_f9c3ea5d",
+      "story_id": "story_7578420b",
+      "generated_at": "2026-02-12T16:20:19.417628Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-008",
+      "test_case_name": "Check for Responsiveness",
+      "test_description": "Ensure the Global Rights page is responsive on different screen sizes.",
+      "preconditions": [
+        "User has access to the Global Rights page under Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Open Global Rights page on a desktop",
+          "step_expected": "Page displays correctly"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Open Global Rights page on a tablet",
+          "step_expected": "Page displays correctly"
+        },
+        {
+          "step_number": 3,
+          "step_description": "Open Global Rights page on a mobile device",
+          "step_expected": "Page displays correctly"
+        }
+      ],
+      "expected_result": "Global Rights page is responsive on all devices",
+      "priority": "Medium",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-12T21:50:18",
+      "status": "pending",
+      "id": "tc_f3b52b41",
+      "story_id": "story_7578420b",
+      "generated_at": "2026-02-12T16:20:19.417628Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-009",
+      "test_case_name": "Check for Error Handling",
+      "test_description": "Validate that appropriate error messages are displayed for invalid actions.",
+      "preconditions": [
+        "User has access to the Global Rights page under Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Attempt to perform an invalid action on the Global Rights page",
+          "step_expected": "Error message is displayed"
+        }
+      ],
+      "expected_result": "Appropriate error messages are shown for invalid actions",
+      "priority": "Medium",
+      "test_type": "Negative",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-12T21:50:18",
+      "status": "pending",
+      "id": "tc_c8a60d58",
+      "story_id": "story_7578420b",
+      "generated_at": "2026-02-12T16:20:19.417628Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-010",
+      "test_case_name": "Check for Data Integrity",
+      "test_description": "Ensure that the data displayed on the Global Rights page is accurate and up-to-date.",
+      "preconditions": [
+        "User has access to the Global Rights page under Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Navigate to the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Verify the displayed Licensing Rights against the source data",
+          "step_expected": "Displayed data matches the source data"
+        }
+      ],
+      "expected_result": "Data displayed on the Global Rights page is accurate and up-to-date",
+      "priority": "High",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-12T21:50:18",
+      "status": "pending",
+      "id": "tc_6d96a906",
+      "story_id": "story_7578420b",
+      "generated_at": "2026-02-12T16:20:19.417628Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-011",
+      "test_case_name": "Check for Session Timeout",
+      "test_description": "Validate that the session times out after a period of inactivity.",
+      "preconditions": [
+        "User has access to the Global Rights page under Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Log in and navigate to the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Wait for the session timeout period",
+          "step_expected": "Session times out and user is logged out"
+        }
+      ],
+      "expected_result": "User session times out after inactivity",
+      "priority": "High",
+      "test_type": "Security",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-12T21:50:18",
+      "status": "pending",
+      "id": "tc_7ba9d1b9",
+      "story_id": "story_7578420b",
+      "generated_at": "2026-02-12T16:20:19.417628Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-012",
+      "test_case_name": "Check for Cross-Site Scripting Vulnerability",
+      "test_description": "Ensure that the Global Rights page is protected against XSS attacks.",
+      "preconditions": [
+        "User has access to the Global Rights page under Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Attempt to inject a script into the Global Rights page",
+          "step_expected": "Script is not executed and no errors occur"
+        }
+      ],
+      "expected_result": "Global Rights page is secure against XSS attacks",
+      "priority": "High",
+      "test_type": "Security",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-12T21:50:18",
+      "status": "pending",
+      "id": "tc_11c33f71",
+      "story_id": "story_7578420b",
+      "generated_at": "2026-02-12T16:20:19.417628Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-013",
+      "test_case_name": "Check for SQL Injection Vulnerability",
+      "test_description": "Ensure that the Global Rights page is protected against SQL injection attacks.",
+      "preconditions": [
+        "User has access to the Global Rights page under Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Attempt to perform a SQL injection on the Global Rights page",
+          "step_expected": "No data is leaked and the application remains secure"
+        }
+      ],
+      "expected_result": "Global Rights page is secure against SQL injection attacks",
+      "priority": "High",
+      "test_type": "Security",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-12T21:50:18",
+      "status": "pending",
+      "id": "tc_2bb13d1c",
+      "story_id": "story_7578420b",
+      "generated_at": "2026-02-12T16:20:19.417628Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-014",
+      "test_case_name": "Check for Boundary Conditions",
+      "test_description": "Validate the behavior of the Global Rights page when the maximum number of Licensing Rights is displayed.",
+      "preconditions": [
+        "User has access to the Global Rights page under Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Simulate maximum Licensing Rights data",
+          "step_expected": "Global Rights page displays all Licensing Rights without errors"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Scroll through the Licensing Rights",
+          "step_expected": "All Licensing Rights are accessible and displayed correctly"
+        }
+      ],
+      "expected_result": "Global Rights page handles maximum Licensing Rights data without issues",
+      "priority": "Medium",
+      "test_type": "Boundary",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-12T21:50:18",
+      "status": "pending",
+      "id": "tc_206e617a",
+      "story_id": "story_7578420b",
+      "generated_at": "2026-02-12T16:20:19.417628Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-015",
+      "test_case_name": "Check for Empty State Handling",
+      "test_description": "Ensure the Global Rights page handles empty state gracefully.",
+      "preconditions": [
+        "User has access to the Global Rights page under Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Simulate an empty Licensing Rights scenario",
+          "step_expected": "Global Rights page displays a user-friendly message indicating no rights available"
+        }
+      ],
+      "expected_result": "Global Rights page handles empty state gracefully",
+      "priority": "Low",
+      "test_type": "Boundary",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-12T21:50:18",
+      "status": "pending",
+      "id": "tc_aee9714a",
+      "story_id": "story_7578420b",
+      "generated_at": "2026-02-12T16:20:19.417628Z",
       "approval_status": "draft"
     }
   ]

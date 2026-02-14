@@ -17,7 +17,7 @@ load_dotenv(project_root / ".env")
 
 from services.storage import LocalStorage
 from utils.session import init_session_state
-from utils.styles import apply_custom_styles, render_page_header, render_feature_card
+from utils.styles import apply_custom_styles
 from config import config
 
 # Page configuration
@@ -42,371 +42,183 @@ total_docs = len(storage.get_documents())
 
 # Calculate total test cases across all stories
 total_test_cases = 0
+approved_tests = 0
 for story in storage.get_stories():
-    total_test_cases += len(storage.get_test_cases(story['id']))
+    tests = storage.get_test_cases(story['id'])
+    total_test_cases += len(tests)
+    approved_tests += len([t for t in tests if t.get('approval_status') == 'approved'])
 
-# ==================== HEADER ====================
-st.markdown("""
-<div style="text-align: center; padding: 2rem 0;">
-    <h1 style="
-        font-size: 3.5rem;
-        font-weight: 800;
-        background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
-        margin-bottom: 0.5rem;
-        letter-spacing: -0.02em;
-    ">🧪 QE Test Case Generator</h1>
-    <p style="
-        color: #64748b;
-        font-size: 1.25rem;
-        font-weight: 400;
-        margin: 0;
-    ">AI-Powered Test Case Generation using RAG Technology</p>
-</div>
-""", unsafe_allow_html=True)
+# ==================== HERO SECTION ====================
+st.markdown("# 🧪 QE Test Case Generator")
+st.markdown("#### *AI-Powered Test Generation with RAG Technology*")
+
+# Tech stack badges
+cols = st.columns(6)
+with cols[0]:
+    st.info("🔗 Jira")
+with cols[1]:
+    st.info("📄 Confluence") 
+with cols[2]:
+    st.info("🤖  LLM")
+with cols[3]:
+    st.info("🔍 Pinecone")
+with cols[4]:
+    st.info("📊 RAG")
+with cols[5]:
+    st.info("📤 Export")
 
 st.divider()
 
-# ==================== METRICS ====================
-st.markdown("""
-<style>
-.metric-container {
-    background: linear-gradient(135deg, rgba(99, 102, 241, 0.05) 0%, rgba(139, 92, 246, 0.05) 100%);
-    border: 1px solid rgba(99, 102, 241, 0.15);
-    border-radius: 16px;
-    padding: 1.5rem;
-    text-align: center;
-    transition: all 0.3s ease;
-}
-.metric-container:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 30px rgba(99, 102, 241, 0.15);
-    border-color: rgba(99, 102, 241, 0.3);
-}
-.metric-icon {
-    font-size: 2.5rem;
-    margin-bottom: 0.5rem;
-}
-.metric-value {
-    font-size: 2.5rem;
-    font-weight: 700;
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-}
-.metric-label {
-    color: #64748b;
-    font-size: 0.95rem;
-    font-weight: 500;
-    margin-top: 0.25rem;
-}
-</style>
-""", unsafe_allow_html=True)
+# ==================== LIVE STATS ====================
+st.markdown("### 📊 Live Dashboard")
 
 col1, col2, col3, col4 = st.columns(4)
 
 with col1:
-    st.markdown(f"""
-    <div class="metric-container">
-        <div class="metric-icon">📁</div>
-        <div class="metric-value">{len(projects)}</div>
-        <div class="metric-label">Projects</div>
-    </div>
-    """, unsafe_allow_html=True)
+    st.metric("📁 Projects", len(projects))
 
 with col2:
-    st.markdown(f"""
-    <div class="metric-container">
-        <div class="metric-icon">📝</div>
-        <div class="metric-value">{total_stories}</div>
-        <div class="metric-label">Stories</div>
-    </div>
-    """, unsafe_allow_html=True)
+    st.metric("📝 Stories", total_stories)
 
 with col3:
-    st.markdown(f"""
-    <div class="metric-container">
-        <div class="metric-icon">📚</div>
-        <div class="metric-value">{total_docs}</div>
-        <div class="metric-label">Documents</div>
-    </div>
-    """, unsafe_allow_html=True)
+    st.metric("🧪 Test Cases", total_test_cases)
 
 with col4:
-    st.markdown(f"""
-    <div class="metric-container">
-        <div class="metric-icon">🧪</div>
-        <div class="metric-value">{total_test_cases}</div>
-        <div class="metric-label">Test Cases</div>
-    </div>
-    """, unsafe_allow_html=True)
+    approval_rate = f"{(approved_tests/total_test_cases*100):.0f}%" if total_test_cases > 0 else "0%"
+    st.metric("✅ Approved", approval_rate)
 
 st.divider()
 
 # ==================== WORKFLOW ====================
-st.markdown("""
-<h2 style="
-    text-align: center;
-    font-weight: 600;
-    color: #1e293b;
-    margin-bottom: 1.5rem;
-">🚀 Getting Started</h2>
-
-<div style="
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 1rem;
-    margin-bottom: 2rem;
-    flex-wrap: wrap;
-">
-    <div style="
-        background: linear-gradient(135deg, #6366f1, #8b5cf6);
-        color: white;
-        padding: 0.5rem 1.25rem;
-        border-radius: 25px;
-        font-weight: 600;
-        font-size: 0.9rem;
-    ">1. Projects</div>
-    <span style="color: #cbd5e1; font-size: 1.5rem;">→</span>
-    <div style="
-        background: linear-gradient(135deg, #8b5cf6, #a855f7);
-        color: white;
-        padding: 0.5rem 1.25rem;
-        border-radius: 25px;
-        font-weight: 600;
-        font-size: 0.9rem;
-    ">2. Stories</div>
-    <span style="color: #cbd5e1; font-size: 1.5rem;">→</span>
-    <div style="
-        background: linear-gradient(135deg, #a855f7, #c084fc);
-        color: white;
-        padding: 0.5rem 1.25rem;
-        border-radius: 25px;
-        font-weight: 600;
-        font-size: 0.9rem;
-    ">3. Generate</div>
-    <span style="color: #cbd5e1; font-size: 1.5rem;">→</span>
-    <div style="
-        background: linear-gradient(135deg, #c084fc, #e879f9);
-        color: white;
-        padding: 0.5rem 1.25rem;
-        border-radius: 25px;
-        font-weight: 600;
-        font-size: 0.9rem;
-    ">4. Dashboard</div>
-</div>
-""", unsafe_allow_html=True)
-
-# Feature cards
-col1, col2 = st.columns(2)
-
-with col1:
-    st.markdown("""
-    <div style="
-        background: white;
-        border-radius: 16px;
-        padding: 1.5rem;
-        margin-bottom: 1rem;
-        box-shadow: 0 4px 20px rgba(99, 102, 241, 0.08);
-        border: 1px solid rgba(99, 102, 241, 0.1);
-        transition: all 0.3s ease;
-    ">
-        <div style="display: flex; align-items: center; margin-bottom: 0.75rem;">
-            <span style="
-                font-size: 2rem;
-                margin-right: 0.75rem;
-                background: linear-gradient(135deg, #6366f1, #8b5cf6);
-                -webkit-background-clip: text;
-                -webkit-text-fill-color: transparent;
-            ">📁</span>
-            <h3 style="margin: 0; font-weight: 600; color: #1e293b;">Create Project</h3>
-        </div>
-        <p style="color: #64748b; font-size: 0.9rem; margin: 0; line-height: 1.6;">
-            Organize your testing efforts by creating projects. Each project contains multiple user stories and test cases.
-        </p>
-    </div>
-    """, unsafe_allow_html=True)
-    
-    st.markdown("""
-    <div style="
-        background: white;
-        border-radius: 16px;
-        padding: 1.5rem;
-        box-shadow: 0 4px 20px rgba(99, 102, 241, 0.08);
-        border: 1px solid rgba(99, 102, 241, 0.1);
-        transition: all 0.3s ease;
-    ">
-        <div style="display: flex; align-items: center; margin-bottom: 0.75rem;">
-            <span style="
-                font-size: 2rem;
-                margin-right: 0.75rem;
-                background: linear-gradient(135deg, #a855f7, #c084fc);
-                -webkit-background-clip: text;
-                -webkit-text-fill-color: transparent;
-            ">🚀</span>
-            <h3 style="margin: 0; font-weight: 600; color: #1e293b;">Generate Tests</h3>
-        </div>
-        <p style="color: #64748b; font-size: 0.9rem; margin: 0; line-height: 1.6;">
-            Use AI with RAG to generate comprehensive test cases. Positive, negative, boundary, and security tests.
-        </p>
-    </div>
-    """, unsafe_allow_html=True)
-
-with col2:
-    st.markdown("""
-    <div style="
-        background: white;
-        border-radius: 16px;
-        padding: 1.5rem;
-        margin-bottom: 1rem;
-        box-shadow: 0 4px 20px rgba(99, 102, 241, 0.08);
-        border: 1px solid rgba(99, 102, 241, 0.1);
-        transition: all 0.3s ease;
-    ">
-        <div style="display: flex; align-items: center; margin-bottom: 0.75rem;">
-            <span style="
-                font-size: 2rem;
-                margin-right: 0.75rem;
-                background: linear-gradient(135deg, #8b5cf6, #a855f7);
-                -webkit-background-clip: text;
-                -webkit-text-fill-color: transparent;
-            ">📝</span>
-            <h3 style="margin: 0; font-weight: 600; color: #1e293b;">Add Stories</h3>
-        </div>
-        <p style="color: #64748b; font-size: 0.9rem; margin: 0; line-height: 1.6;">
-            Create stories from multiple sources: Manual entry, Jira, Confluence, or document uploads. Combine them all!
-        </p>
-    </div>
-    """, unsafe_allow_html=True)
-    
-    st.markdown("""
-    <div style="
-        background: white;
-        border-radius: 16px;
-        padding: 1.5rem;
-        box-shadow: 0 4px 20px rgba(99, 102, 241, 0.08);
-        border: 1px solid rgba(99, 102, 241, 0.1);
-        transition: all 0.3s ease;
-    ">
-        <div style="display: flex; align-items: center; margin-bottom: 0.75rem;">
-            <span style="
-                font-size: 2rem;
-                margin-right: 0.75rem;
-                background: linear-gradient(135deg, #c084fc, #e879f9);
-                -webkit-background-clip: text;
-                -webkit-text-fill-color: transparent;
-            ">📊</span>
-            <h3 style="margin: 0; font-weight: 600; color: #1e293b;">Review & Export</h3>
-        </div>
-        <p style="color: #64748b; font-size: 0.9rem; margin: 0; line-height: 1.6;">
-            Review generated test cases, edit as needed, approve, and export to TestRail or other formats.
-        </p>
-    </div>
-    """, unsafe_allow_html=True)
-
-st.divider()
-
-# ==================== QUICK ACTIONS ====================
-st.markdown("""
-<h2 style="
-    text-align: center;
-    font-weight: 600;
-    color: #1e293b;
-    margin-bottom: 1.5rem;
-">⚡ Quick Actions</h2>
-""", unsafe_allow_html=True)
-
-col1, col2, col3 = st.columns(3)
-
-with col1:
-    if st.button("➕ Create New Project", use_container_width=True, type="primary"):
-        st.switch_page("pages/1_Projects.py")
-
-with col2:
-    if projects and st.button("📝 Add User Story", use_container_width=True, type="primary"):
-        st.switch_page("pages/2_Stories.py")
-    elif not projects:
-        st.button("📝 Add User Story", use_container_width=True, disabled=True)
-        st.caption("Create a project first")
-
-with col3:
-    if total_stories > 0 and st.button("🚀 Generate Tests", use_container_width=True, type="primary"):
-        st.switch_page("pages/3_Generate.py")
-    elif total_stories == 0:
-        st.button("🚀 Generate Tests", use_container_width=True, disabled=True)
-        st.caption("Add stories first")
-
-st.divider()
-
-# ==================== INTEGRATIONS ====================
-st.markdown("""
-<h2 style="
-    text-align: center;
-    font-weight: 600;
-    color: #1e293b;
-    margin-bottom: 1.5rem;
-">🔌 Integrations</h2>
-""", unsafe_allow_html=True)
+st.markdown("### 🚀 Get Started")
 
 col1, col2, col3, col4 = st.columns(4)
 
 with col1:
-    st.markdown("""
-    <div style="text-align: center; padding: 1rem;">
-        <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🔗</div>
-        <div style="font-weight: 600; color: #1e293b;">Jira</div>
-        <div style="font-size: 0.8rem; color: #64748b;">Real-time API</div>
-    </div>
-    """, unsafe_allow_html=True)
+    with st.container(border=True):
+        st.markdown("#### 1️⃣ Projects")
+        st.caption("Create and organize testing projects")
+        if st.button("Open Projects →", key="nav1", use_container_width=True, type="primary"):
+            st.switch_page("pages/1_Projects.py")
 
 with col2:
-    st.markdown("""
-    <div style="text-align: center; padding: 1rem;">
-        <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">📄</div>
-        <div style="font-weight: 600; color: #1e293b;">Confluence</div>
-        <div style="font-size: 0.8rem; color: #64748b;">Real-time API</div>
-    </div>
-    """, unsafe_allow_html=True)
+    with st.container(border=True):
+        st.markdown("#### 2️⃣ Stories")
+        st.caption("Import from Jira, Confluence, files")
+        btn_disabled = len(projects) == 0
+        if st.button("Open Stories →", key="nav2", use_container_width=True, type="primary", disabled=btn_disabled):
+            st.switch_page("pages/2_Stories.py")
+        if btn_disabled:
+            st.caption("⚠️ Create project first")
 
 with col3:
-    st.markdown("""
-    <div style="text-align: center; padding: 1rem;">
-        <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🤖</div>
-        <div style="font-weight: 600; color: #1e293b;">OpenAI</div>
-        <div style="font-size: 0.8rem; color: #64748b;">GPT-4 Turbo</div>
-    </div>
-    """, unsafe_allow_html=True)
+    with st.container(border=True):
+        st.markdown("#### 3️⃣ Generate")
+        st.caption("AI creates test cases with RAG")
+        btn_disabled = total_stories == 0
+        if st.button("Open Generate →", key="nav3", use_container_width=True, type="primary", disabled=btn_disabled):
+            st.switch_page("pages/3_Generate.py")
+        if btn_disabled:
+            st.caption("⚠️ Add stories first")
 
 with col4:
-    st.markdown("""
-    <div style="text-align: center; padding: 1rem;">
-        <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🔍</div>
-        <div style="font-weight: 600; color: #1e293b;">Pinecone</div>
-        <div style="font-size: 0.8rem; color: #64748b;">Vector Search</div>
-    </div>
-    """, unsafe_allow_html=True)
+    with st.container(border=True):
+        st.markdown("#### 4️⃣ Dashboard")
+        st.caption("Review and export test cases")
+        if st.button("Open Dashboard →", key="nav4", use_container_width=True, type="primary"):
+            st.switch_page("pages/4_Dashboard.py")
+
+st.divider()
+
+# ==================== FEATURES ====================
+st.markdown("### ✨ Key Features")
+
+col1, col2, col3 = st.columns(3)
+
+with col1:
+    with st.container(border=True):
+        st.markdown("##### 🔗 Jira Integration")
+        st.write("Real-time API connection to import user stories, requirements, and acceptance criteria directly from Jira.")
+        st.success("Active", icon="✅")
+    
+    with st.container(border=True):
+        st.markdown("##### 📄 Confluence Sync")
+        st.write("Import documentation pages from Confluence. Perfect for specs, requirements wikis, and design docs.")
+        st.success("Active", icon="✅")
+
+with col2:
+    with st.container(border=True):
+        st.markdown("##### 🤖 GPT-4 Models")
+        st.write("Powered by OpenAI's latest models. Generates comprehensive positive, negative, boundary & security tests.")
+        st.success("Active", icon="✅")
+    
+    with st.container(border=True):
+        st.markdown("##### 🔍 RAG Pipeline")
+        st.write("Retrieval-Augmented Generation with Pinecone. Context-aware generation using your domain knowledge.")
+        st.success("Active", icon="✅")
+
+with col3:
+    with st.container(border=True):
+        st.markdown("##### 📤 Document Upload")
+        st.write("Upload PDF, DOCX, TXT, or Markdown. AI extracts requirements using advanced document parsing.")
+        st.success("Active", icon="✅")
+    
+    with st.container(border=True):
+        st.markdown("##### 📊 Export Options")
+        st.write("Export to Excel with formatted tables, CSV for data analysis, or copy to clipboard.")
+        st.info("Active", icon="✅")
+
+st.divider()
+
+# ==================== TECH STACK ====================
+st.markdown("### 🔧 Technology Stack")
+
+col1, col2, col3, col4, col5 = st.columns(5)
+
+with col1:
+    with st.container(border=True):
+        st.markdown("##### 🎯 Streamlit")
+        st.caption("Frontend Framework")
+
+with col2:
+    with st.container(border=True):
+        st.markdown("##### ⚡ FastAPI")
+        st.caption("Backend API")
+
+with col3:
+    with st.container(border=True):
+        st.markdown("##### 🧠 OpenAI")
+        st.caption("LLM Engine")
+
+with col4:
+    with st.container(border=True):
+        st.markdown("##### 🌲 Pinecone")
+        st.caption("Vector Database")
+
+with col5:
+    with st.container(border=True):
+        st.markdown("##### 📚 Docling")
+        st.caption("Document Parser")
 
 st.divider()
 
 # ==================== SYSTEM INFO ====================
-with st.expander("ℹ️ System Information", expanded=False):
+with st.expander("ℹ️ System Information"):
     col1, col2 = st.columns(2)
 
     with col1:
         st.markdown(f"""
-        **Application:**
-        - Version: {config.APP_VERSION}
+        **Application Info:**
+        - Version: `{config.APP_VERSION}`
         - Storage: Local JSON (POC)
+        - Status: Development
 
         **Capabilities:**
         - ✅ RAG-enhanced test generation
         - ✅ Multi-source requirements
-        - ✅ Edit/Add test cases
+        - ✅ Edit/Add/Delete test cases
         - ✅ Approval workflow
+        - ✅ Excel/CSV export with formatting
         """)
 
     with col2:
@@ -417,21 +229,15 @@ with st.expander("ℹ️ System Information", expanded=False):
         - 📄 Confluence import (Real API)
         - 📤 File upload (PDF, DOCX, TXT, MD)
 
-        **AI Models:**
+        **Available AI Models:**
         - GPT-4 Turbo (recommended)
-        - GPT-4o
+        - GPT-4o / GPT-4o Mini
         - GPT-3.5 Turbo
+        - o1-preview / o1-mini
         """)
 
 # ==================== FOOTER ====================
-st.markdown("""
-<div style="
-    text-align: center;
-    padding: 2rem 0;
-    color: #94a3b8;
-    font-size: 0.85rem;
-">
-    🧪 QE Test Case Generator POC • Built with Streamlit + RAG<br>
-    <span style="font-size: 0.75rem;">For Internal Use Only</span>
-</div>
-""", unsafe_allow_html=True)
+st.divider()
+col1, col2, col3 = st.columns([1, 2, 1])
+with col2:
+    st.caption("🧪 **QE Test Case Generator** • POC v1.0 • Built with ❤️")

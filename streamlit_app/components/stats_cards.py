@@ -18,14 +18,20 @@ def render_stats_cards(test_cases: list):
         st.info("No test cases to display statistics for")
         return
 
-    # Calculate stats
+    # Calculate stats - handle both test_type and type fields
     total = len(test_cases)
-    positive = len([tc for tc in test_cases if tc.get('test_type') == 'Positive'])
-    negative = len([tc for tc in test_cases if tc.get('test_type') == 'Negative'])
-    boundary = len([tc for tc in test_cases if tc.get('test_type') == 'Boundary'])
-
-    # Display in 4 columns
-    col1, col2, col3, col4 = st.columns(4)
+    
+    def get_type(tc):
+        return tc.get('test_type') or tc.get('type', 'Unknown')
+    
+    functional = len([tc for tc in test_cases if get_type(tc) == 'Functional'])
+    positive = len([tc for tc in test_cases if get_type(tc) == 'Positive'])
+    negative = len([tc for tc in test_cases if get_type(tc) == 'Negative'])
+    boundary = len([tc for tc in test_cases if get_type(tc) == 'Boundary'])
+    security = len([tc for tc in test_cases if get_type(tc) == 'Security'])
+    
+    # Display in columns - show the most relevant types
+    col1, col2, col3, col4, col5 = st.columns(5)
 
     with col1:
         st.metric(
@@ -36,13 +42,21 @@ def render_stats_cards(test_cases: list):
 
     with col2:
         st.metric(
+            label="🔧 Functional",
+            value=functional,
+            delta=f"{functional/total*100:.0f}%" if total > 0 else "0%",
+            help="Functional test cases"
+        )
+
+    with col3:
+        st.metric(
             label="✅ Positive",
             value=positive,
             delta=f"{positive/total*100:.0f}%" if total > 0 else "0%",
             help="Happy path scenarios"
         )
 
-    with col3:
+    with col4:
         st.metric(
             label="❌ Negative",
             value=negative,
@@ -50,12 +64,13 @@ def render_stats_cards(test_cases: list):
             help="Error and invalid input scenarios"
         )
 
-    with col4:
+    with col5:
+        other = boundary + security
         st.metric(
-            label="⚠️ Boundary",
-            value=boundary,
-            delta=f"{boundary/total*100:.0f}%" if total > 0 else "0%",
-            help="Edge cases and limits"
+            label="⚠️ Other",
+            value=other,
+            delta=f"{other/total*100:.0f}%" if total > 0 else "0%",
+            help="Boundary, Security, Integration cases"
         )
 
 

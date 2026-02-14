@@ -29,20 +29,34 @@ def render_acceptance_criteria_coverage(
 
     st.subheader("✅ Acceptance Criteria Coverage")
 
+    def get_type(tc):
+        return tc.get('test_type') or tc.get('type', 'Unknown')
+    
+    def tc_covers_ac(tc, ac_id):
+        """Check if test case covers an acceptance criterion - handle multiple formats"""
+        # Format 1: acceptance_criteria as string (e.g., "AC1")
+        ac = tc.get('acceptance_criteria', '')
+        if ac == ac_id or ac_id in str(ac):
+            return True
+        # Format 2: covers_ac as array (e.g., ["AC1", "AC2"])
+        covers = tc.get('covers_ac', [])
+        if isinstance(covers, list) and ac_id in covers:
+            return True
+        return False
+    
     for criterion in acceptance_criteria:
         ac_id = criterion['id']
         ac_text = criterion['text']
 
         # Find matching test cases
-        matching_tests = [
-            tc for tc in test_cases
-            if tc.get('acceptance_criteria') == ac_id
-        ]
+        matching_tests = [tc for tc in test_cases if tc_covers_ac(tc, ac_id)]
 
         # Count by type
-        positive = len([tc for tc in matching_tests if tc.get('test_type') == 'Positive'])
-        negative = len([tc for tc in matching_tests if tc.get('test_type') == 'Negative'])
-        boundary = len([tc for tc in matching_tests if tc.get('test_type') == 'Boundary'])
+        functional = len([tc for tc in matching_tests if get_type(tc) == 'Functional'])
+        positive = len([tc for tc in matching_tests if get_type(tc) == 'Positive'])
+        negative = len([tc for tc in matching_tests if get_type(tc) == 'Negative'])
+        boundary = len([tc for tc in matching_tests if get_type(tc) == 'Boundary'])
+        security = len([tc for tc in matching_tests if get_type(tc) == 'Security'])
 
         # Display criterion with coverage
         with st.container():
@@ -55,14 +69,18 @@ def render_acceptance_criteria_coverage(
                 # Show test type breakdown
                 if matching_tests:
                     breakdown = []
+                    if functional > 0:
+                        breakdown.append(f"🔧 {functional} Functional")
                     if positive > 0:
                         breakdown.append(f"✅ {positive} Positive")
                     if negative > 0:
                         breakdown.append(f"❌ {negative} Negative")
                     if boundary > 0:
                         breakdown.append(f"⚠️ {boundary} Boundary")
+                    if security > 0:
+                        breakdown.append(f"🔐 {security} Security")
 
-                    st.caption(" • ".join(breakdown))
+                    st.caption(" • ".join(breakdown) if breakdown else f"📋 {len(matching_tests)} test cases")
                 else:
                     st.caption("⚠️ No test cases covering this criterion")
 
@@ -94,12 +112,19 @@ def render_coverage_summary(
     total_criteria = len(acceptance_criteria)
     covered_criteria = 0
 
+    def tc_covers_ac_summary(tc, ac_id):
+        """Check if test case covers an acceptance criterion"""
+        ac = tc.get('acceptance_criteria', '')
+        if ac == ac_id or ac_id in str(ac):
+            return True
+        covers = tc.get('covers_ac', [])
+        if isinstance(covers, list) and ac_id in covers:
+            return True
+        return False
+    
     for criterion in acceptance_criteria:
         ac_id = criterion['id']
-        matching_tests = [
-            tc for tc in test_cases
-            if tc.get('acceptance_criteria') == ac_id
-        ]
+        matching_tests = [tc for tc in test_cases if tc_covers_ac_summary(tc, ac_id)]
         if matching_tests:
             covered_criteria += 1
 

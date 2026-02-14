@@ -494,6 +494,26 @@ class LocalStorage:
         logger.info(f"Deleted test case: {test_case_id}")
         return True
 
+    def delete_test_cases_for_story(self, story_id: str) -> int:
+        """
+        Delete all test cases for a story.
+        
+        Args:
+            story_id: Story ID
+            
+        Returns:
+            Number of test cases deleted
+        """
+        test_cases = self._load_test_cases()
+        original_count = len(test_cases)
+        
+        test_cases = [tc for tc in test_cases if tc.get('story_id') != story_id]
+        deleted_count = original_count - len(test_cases)
+        
+        self._save_test_cases(test_cases)
+        logger.info(f"Deleted {deleted_count} test cases for story: {story_id}")
+        return deleted_count
+
     def get_test_case_stats(self, story_id: str) -> Dict:
         """
         Get statistics about test cases for a story.

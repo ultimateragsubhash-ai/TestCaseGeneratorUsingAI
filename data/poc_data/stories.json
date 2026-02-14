@@ -50,32 +50,6 @@
       "created_at": "2026-02-09T07:27:58.336358Z"
     },
     {
-      "id": "story_cbefffad",
-      "project_id": "proj_584fd6f3",
-      "title": "PLM Enhancement",
-      "requirements": "## Jira: ERLR-115 - As an editorial team member, I want to access the Rights sharepoint document link directly from the Global Right section of the Product Setup tab, So that I can quickly navigate to relevant rights documentation without leaving the product context. \n\n* Display a label with SharePoint document link embedded in the Global Rights section of Product Setup:\n** *Label:* \"Rights Data User Aid\" (with SharePoint link embedded)\n** *Access:* The link should be accessible to all users who currently have access to the Global Rights section of Product Setup in PROD\n** *Dependency:* SharePoint document link to be provided: [https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]\n\n+*Screenshot of suggested location:*+\u00a0\n\n!image-20260130-161855.png|width=891,alt=\"image-20260130-161855.png\"!\n\n### Acceptance Criteria\n* Display a label with SharePoint document link embedded in the Global Rights section of Product Setup:\n** *Label:* \"Rights Data User Aid\" (with SharePoint link embedded)\n** *Access:* The link should be accessible to all users who currently have access to the Global Rights section of Product Setup in PROD\n** *Dependency:* SharePoint document link to be provided: [https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights Management/Rights Data User Aid.docx|https://wiley.sharepoint.com/:w:/r/teams/legal-dept/Rights%20Management/Rights%20Data%20User%20Aid.docx]\n\n+*Screenshot of suggested location:*+\u00a0\n\n!image-20260130-161855.png|width=891,alt=\"image-20260130-161855.png\"!",
-      "source_type": "jira",
-      "jira_url": null,
-      "jira_id": "ERLR-115",
-      "confluence_url": null,
-      "confluence_id": null,
-      "uploaded_file_path": null,
-      "created_at": "2026-02-10T01:05:05.253111Z"
-    },
-    {
-      "id": "story_46dce643",
-      "project_id": "proj_584fd6f3",
-      "title": "Enhancements in GBPM",
-      "requirements": "## Jira: ERLR-106 - As a user with access to the Global Rights page under Rights & Permissions tab, I want to see an updated list of Licensing Rights, So that I can manage rights and permissions effectively.\n\n*Note*: Highlighted in {color:#bf2600}red {color}are the Licensing Rights that are NOT in Prod.\n\n*Licensing Rights to be displayed in sequential order as depicted below:*\n\n# 1st serial\n# 2nd serial\n# Book Club\n# Audio\n# {color:#bf2600}Audio adaptation{color}\n# {color:#bf2600}non dramatic Audio{color}\n# {color:#bf2600}Video adaptation{color}\n# Translation\n# Reprint\n# Permissions, in any media\n# Merchandising\n# All Electronic\n# {color:#bf2600}Electronic Courses{color}\n# {color:#bf2600}AI-Fine Tuning{color}\n# {color:#bf2600}AI-Training Rights{color}\n# {color:#bf2600}AI-RAG/Inference Rights{color}\n# {color:#bf2600}AI-Generative Rights{color}\n# {color:#bf2600}AI-Public Display Rights{color}\n# {color:#bf2600}AI-Product Rights{color}\n# {color:#bf2600}AI-Tokenize{color}\n# {color:#bf2600}AI-Vectorize{color}\n# {color:#bf2600}Multimedia{color}\n# {color:#bf2600}Electronic Media{color}\n# TV/Film\n# {color:#bf2600}Radio{color}\n# {color:#bf2600}Podcast{color}\n# {color:#bf2600}Adaptations{color}\n# {color:#bf2600}Database Rights{color}\n\n### Acceptance Criteria\n*Note*: Highlighted in {color:#bf2600}red {color}are the Licensing Rights that are NOT in Prod.\n\n*Licensing Rights to be displayed in sequential order as depicted below:*\n\n# 1st serial\n# 2nd serial\n# Book Club\n# Audio\n# {color:#bf2600}Audio adaptation{color}\n# {color:#bf2600}non dramatic Audio{color}\n# {color:#bf2600}Video adaptation{color}\n# Translation\n# Reprint\n# Permissions, in any media\n# Merchandising\n# All Electronic\n# {color:#bf2600}Electronic Courses{color}\n# {color:#bf2600}AI-Fine Tuning{color}\n# {color:#bf2600}AI-Training Rights{color}\n# {color:#bf2600}AI-RAG/Inference Rights{color}\n# {color:#bf2600}AI-Generative Rights{color}\n# {color:#bf2600}AI-Public Display Rights{color}\n# {color:#bf2600}AI-Product Rights{color}\n# {color:#bf2600}AI-Tokenize{color}\n# {color:#bf2600}AI-Vectorize{color}\n# {color:#bf2600}Multimedia{color}\n# {color:#bf2600}Electronic Media{color}\n# TV/Film\n# {color:#bf2600}Radio{color}\n# {color:#bf2600}Podcast{color}\n# {color:#bf2600}Adaptations{color}\n# {color:#bf2600}Database Rights{color}",
-      "source_type": "jira",
-      "jira_url": null,
-      "jira_id": "ERLR-106",
-      "confluence_url": null,
-      "confluence_id": null,
-      "uploaded_file_path": null,
-      "created_at": "2026-02-10T03:06:18.372624Z"
-    },
-    {
       "id": "story_e5795b8f",
       "project_id": "proj_584fd6f3",
       "title": "GBPM Enhancement sharepoint",
@@ -100,6 +74,45 @@
       "confluence_id": null,
       "uploaded_file_path": "C:\\Users\\jsubhash\\AppData\\Local\\Temp\\tc_uploads\\Void_Fill_and_PA_Analysis.docx",
       "created_at": "2026-02-10T07:44:51.338064Z"
+    },
+    {
+      "id": "story_eae5f0c1",
+      "project_id": "proj_584fd6f3",
+      "title": "Revised rights",
+      "requirements": "## Jira: ERLR-116 -  As a GBPM user managing licensing rights   I want to have fields to capture rights reversion information on the Global Rights page   So that I can track and document when rights have been reverted back to the author or other parties\n\n  Three new fields need to be added to the Global Rights page to capture information \n  related to rights reversion. These fields will allow users to document whether rights \n  have been reverted, when the reversion occurred, and any relevant comments. All three \n  fields are optional (not mandatory).\n\nAddition of 3 new fields on the Global Rights page (placement near Save button):\n\n* *Rights Reverted:* Dropdown with values \"All\" or \"Partial\" (not mandatory)\n* *Reverted Date:* Date field (not mandatory)\n* *Reverted Comments:* Free text field (not mandatory)\n\nScreenshot of preferred location:\n\n!image-20260203-205711.png|width=910,alt=\"image-20260203-205711.png\"!\n\n!image-20260203-205711.png|thumbnail!\n\n\n\n### Acceptance Criteria\n  Three new fields need to be added to the Global Rights page to capture information \n  related to rights reversion. These fields will allow users to document whether rights \n  have been reverted, when the reversion occurred, and any relevant comments. All three \n  fields are optional (not mandatory).\n\nAddition of 3 new fields on the Global Rights page (placement near Save button):\n\n* *Rights Reverted:* Dropdown with values \"All\" or \"Partial\" (not mandatory)\n* *Reverted Date:* Date field (not mandatory)\n* *Reverted Comments:* Free text field (not mandatory)\n\nScreenshot of preferred location:\n\n!image-20260203-205711.png|width=910,alt=\"image-20260203-205711.png\"!\n\n!image-20260203-205711.png|thumbnail!\n\n",
+      "source_type": "jira",
+      "jira_url": null,
+      "jira_id": "ERLR-116",
+      "confluence_url": null,
+      "confluence_id": null,
+      "uploaded_file_path": null,
+      "created_at": "2026-02-12T08:52:10.582859Z"
+    },
+    {
+      "id": "story_f16f5c78",
+      "project_id": "proj_f9b6e1bd",
+      "title": "GBPM Rights enhancements",
+      "requirements": "## Jira: ASOTC-15588 - Story for Additional Status - Non-TA-Order status as Manual Action Required in DBS UI for a cancelled contract+ QA Prep\n\nThis story is for the incremental work showing the status in the Deal contracts and Article orders for the orders that require manual action wrt moving from one cancelled contract to a new contract. \n\n\u201cActive - Action Required\u201d at the deal level\n\n# Introduce a status: at the deal level (Active - Action Required) for those deals that have Contracts that are cancelled, have new (corrected contracts) replacing the previous contract and have article orders linked to the previous cancelled contracts that have to be moved to the new contract.\n# It must be possible to filter the deal list by this status as it is for the other statuses.\n\n\n\nbpstatus for order (Action Required)\n\n# Introduce a status \u201cAction required\u201d for Article orders.\n# This status must be set on those orders that belong to a contract that has been cancelled and new (corrected) contract created. Purpose is to identify the orders that require manual actions. (to move from the cancelled contract to the corrected new contract).\n# It must be possible to filter the Order list based on this status just in the same way we can filter by other statuses.\n\n\n\nThis story resolved the bug reported below ASOTC-14942\n\n\n\nOrders status showing incorrect in DBS UI for a cancelled contract -Non TA Prepaid\n\nSteps to reproduce:\n\n1.create a Non TA Prepaid Deal- DE2002661\n\n!image-20251121-113236.png|width=663,alt=\"image-20251121-113236.png\"!\n\n\n\n2.conatrct will create, create multiple orders against the contract from AS\n\n!image-20251121-113333.png|width=663,alt=\"image-20251121-113333.png\"!\n\n\n\n3.Cancel the contract with cancel reason -D81, using below query from Insomnia\n\nmutation sendContractOrderToSap {\ntestFunction(\n\u00a0 input: {\n\u00a0\u00a0 name: \"send-cancel-contract-to-sap\"\n\u00a0\u00a0 data: {\n\u00a0\u00a0\u00a0 biId: \"CT1002718\"\n\u00a0\u00a0\u00a0 reasonCode: \"D81\"\n\u00a0\u00a0 }\n\u00a0 }\n) {\n\u00a0 data\n}\n}\n\nContract cancellation confirmation received from SAP with reason 81\n\n!image-20251121-113017.png|width=663,alt=\"image-20251121-113017.png\"!\n\nOrder status showing as completed instead of \u201cManual Action Required\u201d both for cancel reason D81 and D82\n\n### Acceptance Criteria\nThis story is for the incremental work showing the status in the Deal contracts and Article orders for the orders that require manual action wrt moving from one cancelled contract to a new contract. \n\n\u201cActive - Action Required\u201d at the deal level\n\n# Introduce a status: at the deal level (Active - Action Required) for those deals that have Contracts that are cancelled, have new (corrected contracts) replacing the previous contract and have article orders linked to the previous cancelled contracts that have to be moved to the new contract.\n# It must be possible to filter the deal list by this status as it is for the other statuses.\n\n\n\nbpstatus for order (Action Required)\n\n# Introduce a status \u201cAction required\u201d for Article orders.\n# This status must be set on those orders that belong to a contract that has been cancelled and new (corrected) contract created. Purpose is to identify the orders that require manual actions. (to move from the cancelled contract to the corrected new contract).\n# It must be possible to filter the Order list based on this status just in the same way we can filter by other statuses.\n\n\n\nThis story resolved the bug reported below ASOTC-14942\n\n\n\nOrders status showing incorrect in DBS UI for a cancelled contract -Non TA Prepaid\n\nSteps to reproduce:\n\n1.create a Non TA Prepaid Deal- DE2002661\n\n!image-20251121-113236.png|width=663,alt=\"image-20251121-113236.png\"!\n\n\n\n2.conatrct will create, create multiple orders against the contract from AS\n\n!image-20251121-113333.png|width=663,alt=\"image-20251121-113333.png\"!\n\n\n\n3.Cancel the contract with cancel reason -D81, using below query from Insomnia\n\nmutation sendContractOrderToSap {\ntestFunction(\n\u00a0 input: {\n\u00a0\u00a0 name: \"send-cancel-contract-to-sap\"\n\u00a0\u00a0 data: {\n\u00a0\u00a0\u00a0 biId: \"CT1002718\"\n\u00a0\u00a0\u00a0 reasonCode: \"D81\"\n\u00a0\u00a0 }\n\u00a0 }\n) {\n\u00a0 data\n}\n}\n\nContract cancellation confirmation received from SAP with reason 81\n\n!image-20251121-113017.png|width=663,alt=\"image-20251121-113017.png\"!\n\nOrder status showing as completed instead of \u201cManual Action Required\u201d both for cancel reason D81 and D82",
+      "source_type": "jira",
+      "jira_url": null,
+      "jira_id": "ASOTC-15588",
+      "confluence_url": null,
+      "confluence_id": null,
+      "uploaded_file_path": null,
+      "created_at": "2026-02-12T09:24:58.425817Z"
+    },
+    {
+      "id": "story_7578420b",
+      "project_id": "proj_546f8fa2",
+      "title": "Demo demo",
+      "requirements": "## Jira: ERLR-106 - As a user with access to the Global Rights page under Rights & Permissions tab, I want to see an updated list of Licensing Rights, So that I can manage rights and permissions effectively.\n\n*Note*: Highlighted in {color:#bf2600}red {color}are the Licensing Rights that are NOT in Prod.\n\n*Licensing Rights to be displayed in sequential order as depicted below:*\n\n# 1st serial\n# 2nd serial\n# Book Club\n# Audio\n# {color:#bf2600}Audio adaptation{color}\n# {color:#bf2600}non dramatic Audio{color}\n# {color:#bf2600}Video adaptation{color}\n# Translation\n# Reprint\n# Permissions, in any media\n# Merchandising\n# All Electronic\n# {color:#bf2600}Electronic Courses{color}\n# {color:#bf2600}AI-Fine Tuning{color}\n# {color:#bf2600}AI-Training Rights{color}\n# {color:#bf2600}AI-RAG/Inference Rights{color}\n# {color:#bf2600}AI-Generative Rights{color}\n# {color:#bf2600}AI-Public Display Rights{color}\n# {color:#bf2600}AI-Product Rights{color}\n# {color:#bf2600}AI-Tokenize{color}\n# {color:#bf2600}AI-Vectorize{color}\n# {color:#bf2600}Multimedia{color}\n# {color:#bf2600}Electronic Media{color}\n# TV/Film\n# {color:#bf2600}Radio{color}\n# {color:#bf2600}Podcast{color}\n# {color:#bf2600}Adaptations{color}\n# {color:#bf2600}Database Rights{color}\n\n### Acceptance Criteria\n*Note*: Highlighted in {color:#bf2600}red {color}are the Licensing Rights that are NOT in Prod.\n\n*Licensing Rights to be displayed in sequential order as depicted below:*\n\n# 1st serial\n# 2nd serial\n# Book Club\n# Audio\n# {color:#bf2600}Audio adaptation{color}\n# {color:#bf2600}non dramatic Audio{color}\n# {color:#bf2600}Video adaptation{color}\n# Translation\n# Reprint\n# Permissions, in any media\n# Merchandising\n# All Electronic\n# {color:#bf2600}Electronic Courses{color}\n# {color:#bf2600}AI-Fine Tuning{color}\n# {color:#bf2600}AI-Training Rights{color}\n# {color:#bf2600}AI-RAG/Inference Rights{color}\n# {color:#bf2600}AI-Generative Rights{color}\n# {color:#bf2600}AI-Public Display Rights{color}\n# {color:#bf2600}AI-Product Rights{color}\n# {color:#bf2600}AI-Tokenize{color}\n# {color:#bf2600}AI-Vectorize{color}\n# {color:#bf2600}Multimedia{color}\n# {color:#bf2600}Electronic Media{color}\n# TV/Film\n# {color:#bf2600}Radio{color}\n# {color:#bf2600}Podcast{color}\n# {color:#bf2600}Adaptations{color}\n# {color:#bf2600}Database Rights{color}",
+      "source_type": "jira",
+      "jira_url": null,
+      "jira_id": "ERLR-106",
+      "confluence_url": null,
+      "confluence_id": null,
+      "uploaded_file_path": null,
+      "created_at": "2026-02-12T14:12:10.679673Z"
     }
   ]
 }

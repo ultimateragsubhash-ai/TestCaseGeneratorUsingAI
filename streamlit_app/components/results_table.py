@@ -31,14 +31,31 @@ def render_results_table(test_cases: list, story_id: str = None):
                 add_test_case_dialog(story_id, len(test_cases))
 
     # Convert to DataFrame for better display
+    # Handle both storage format (test_case_id, test_case_name) and generate format (id, title)
     df_data = []
 
     for tc in test_cases:
+        # Get ID - try storage format first, then generate format
+        tc_id = tc.get('test_case_id') or tc.get('id', 'N/A')
+        
+        # Get Name/Title - try storage format first, then generate format
+        tc_name = tc.get('test_case_name') or tc.get('title') or tc.get('description', 'N/A')
+        
+        # Get Type - try storage format first, then generate format
+        tc_type = tc.get('test_type') or tc.get('type', 'N/A')
+        
+        # Get Criteria - try storage format first, then covers_ac array
+        tc_criteria = tc.get('acceptance_criteria')
+        if not tc_criteria and tc.get('covers_ac'):
+            tc_criteria = ', '.join(tc.get('covers_ac', []))
+        if not tc_criteria:
+            tc_criteria = 'N/A'
+        
         df_data.append({
-            "ID": tc.get('test_case_id', 'N/A'),
-            "Test Case": tc.get('test_case_name', 'N/A'),
-            "Type": tc.get('test_type', 'N/A'),
-            "Criteria": tc.get('acceptance_criteria', 'N/A'),
+            "ID": tc_id,
+            "Test Case": tc_name,
+            "Type": tc_type,
+            "Criteria": tc_criteria,
             "Priority": tc.get('priority', 'Medium'),
             "_id": tc.get('id')  # Hidden column for actions
         })
@@ -68,41 +85,104 @@ def render_results_table(test_cases: list, story_id: str = None):
     st.caption("Click on any test case to view details, edit, or delete")
 
     for i, tc in enumerate(test_cases):
+        # Get display values (handle both formats)
+        display_id = tc.get('test_case_id') or tc.get('id', f'TC-{i+1}')
+        display_name = tc.get('test_case_name') or tc.get('title', 'Unnamed')
+        display_type = tc.get('test_type') or tc.get('type', 'N/A')
+        display_criteria = tc.get('acceptance_criteria')
+        if not display_criteria and tc.get('covers_ac'):
+            display_criteria = ', '.join(tc.get('covers_ac', []))
+        if not display_criteria:
+            display_criteria = 'N/A'
+        
         with st.expander(
-            f"{tc.get('test_case_id', 'TC-' + str(i+1))}: {tc.get('test_case_name', 'Unnamed')}",
+            f"{display_id}: {display_name}",
             expanded=False
         ):
             # Display full test case details
             col1, col2 = st.columns([2, 1])
 
             with col1:
-                st.markdown(f"**Type:** {tc.get('test_type', 'N/A')}")
-                st.markdown(f"**Acceptance Criteria:** {tc.get('acceptance_criteria', 'N/A')}")
+                st.markdown(f"**Type:** {display_type}")
+                st.markdown(f"**Acceptance Criteria:** {display_criteria}")
                 st.markdown(f"**Priority:** {tc.get('priority', 'Medium')}")
+                
+                # Show description if different from title
+                if tc.get('description') and tc.get('description') != display_name:
+                    st.markdown(f"**Description:** {tc.get('description')}")
 
             with col2:
-                # Test type badge
-                test_type = tc.get('test_type', 'N/A')
+                # Test type badge with proper colors
+                test_type = display_type
                 color = config.get_test_type_color(test_type)
 
                 if color == "green":
                     st.success(f"✅ {test_type}")
                 elif color == "red":
                     st.error(f"❌ {test_type}")
-                else:
+                elif color == "blue":
+                    st.info(f"🔧 {test_type}")
+                elif color == "purple":
+                    st.warning(f"🔐 {test_type}")
+                elif color == "orange":
                     st.warning(f"⚠️ {test_type}")
+                else:
+                    st.info(f"📋 {test_type}")
 
             st.divider()
 
-            # Preconditions
-            if tc.get('preconditions'):
+            # Preconditions - handle both string and array format
+            preconditions = tc.get('preconditions')
+            if preconditions:
                 st.markdown("**🔧 Preconditions:**")
-                st.text(tc['preconditions'])
+                if isinstance(preconditions, list):
+                    for pre in preconditions:
+                        st.markdown(f"- {pre}")
+                else:
+                    st.text(preconditions)
 
-            # Test steps
-            if tc.get('test_steps'):
-                st.markdown("**📝 Test Steps:**")
-                st.text(tc['test_steps'])
+            # Test steps - handle string, array of strings, or array of objects
+            test_steps = tc.get('test_steps')
+            steps_array = tc.get('steps')
+            test_steps_array = tc.get('test_steps_array')  # Storage format
+            
+            st.markdown("**📝 Test Steps:**")
+            
+            if test_steps_array and isinstance(test_steps_array, list):
+                # Storage format with step objects
+                for step_obj in test_steps_array:
+                    if isinstance(step_obj, dict):
+                        step_no = step_obj.get('step_number', step_obj.get('step_no', ''))
+                        action = step_obj.get('step_description', step_obj.get('action', ''))
+                        expected = step_obj.get('step_expected', step_obj.get('expected_result', ''))
+                        st.markdown(f"{step_no}. {action}")
+                        if expected:
+                            st.caption(f"   → Expected: {expected}")
+            elif test_steps and isinstance(test_steps, list):
+                # Array of step objects
+                for step_obj in test_steps:
+                    if isinstance(step_obj, dict):
+                        step_num = step_obj.get('step_number', step_obj.get('step', step_obj.get('step_no', '')))
+                        action = step_obj.get('step_description', step_obj.get('action', step_obj.get('description', '')))
+                        expected = step_obj.get('step_expected', step_obj.get('expected', step_obj.get('expected_result', '')))
+                        st.markdown(f"{step_num}. {action}")
+                        if expected:
+                            st.caption(f"   → Expected: {expected}")
+                    else:
+                        st.markdown(f"- {step_obj}")
+            elif test_steps and isinstance(test_steps, str):
+                st.text(test_steps)
+            elif steps_array and isinstance(steps_array, list):
+                for j, step in enumerate(steps_array, 1):
+                    if isinstance(step, dict):
+                        step_num = step.get('step_number', j)
+                        action = step.get('step_description', step.get('action', str(step)))
+                        expected = step.get('step_expected', step.get('expected', ''))
+                        st.markdown(f"{step_num}. {action}")
+                        if expected:
+                            st.caption(f"   → Expected: {expected}")
+                    else:
+                        st.markdown(f"{j}. {step}")
 
             # Expected result
             if tc.get('expected_result'):
@@ -130,23 +210,52 @@ def render_results_table(test_cases: list, story_id: str = None):
 
 def edit_test_case_dialog(tc: dict, story_id: str):
     """Edit a test case using dialog."""
-    @st.dialog(f"Edit Test Case: {tc.get('test_case_id', 'TC')}", width="large")
+    # Get display ID (handle both formats)
+    display_id = tc.get('test_case_id') or tc.get('id', 'TC')
+    
+    @st.dialog(f"Edit Test Case: {display_id}", width="large")
     def edit_form():
         st.markdown("### ✏️ Edit Test Case")
+        
+        # Get current values (handle both formats)
+        current_name = tc.get('test_case_name') or tc.get('title', '')
+        current_type = tc.get('test_type') or tc.get('type', 'Functional')
+        current_criteria = tc.get('acceptance_criteria')
+        if not current_criteria and tc.get('covers_ac'):
+            current_criteria = ', '.join(tc.get('covers_ac', []))
+        if not current_criteria:
+            current_criteria = ''
+        
+        # Get preconditions (handle array or string)
+        current_preconditions = tc.get('preconditions', '')
+        if isinstance(current_preconditions, list):
+            current_preconditions = '\n'.join(f"- {p}" for p in current_preconditions)
+        
+        # Get steps (handle both test_steps string and steps array)
+        current_steps = tc.get('test_steps', '')
+        if not current_steps and tc.get('steps'):
+            steps = tc.get('steps', [])
+            current_steps = '\n'.join(f"{i+1}. {s}" for i, s in enumerate(steps))
         
         # Form fields
         new_name = st.text_input(
             "Test Case Name *",
-            value=tc.get('test_case_name', ''),
+            value=current_name,
             key="edit_tc_name"
         )
+        
+        type_options = ["Functional", "Positive", "Negative", "Boundary", "Security", "Integration", "Performance"]
+        try:
+            type_index = type_options.index(current_type)
+        except ValueError:
+            type_index = 0
         
         col1, col2, col3 = st.columns(3)
         with col1:
             new_type = st.selectbox(
                 "Test Type",
-                options=["Positive", "Negative", "Boundary", "Security", "Integration", "Performance"],
-                index=["Positive", "Negative", "Boundary", "Security", "Integration", "Performance"].index(tc.get('test_type', 'Positive')) if tc.get('test_type') in ["Positive", "Negative", "Boundary", "Security", "Integration", "Performance"] else 0,
+                options=type_options,
+                index=type_index,
                 key="edit_tc_type"
             )
         with col2:
@@ -159,20 +268,20 @@ def edit_test_case_dialog(tc: dict, story_id: str):
         with col3:
             new_ac = st.text_input(
                 "Acceptance Criteria",
-                value=tc.get('acceptance_criteria', ''),
+                value=current_criteria,
                 key="edit_tc_ac"
             )
         
         new_preconditions = st.text_area(
             "Preconditions",
-            value=tc.get('preconditions', ''),
+            value=current_preconditions,
             height=80,
             key="edit_tc_preconditions"
         )
         
         new_steps = st.text_area(
             "Test Steps *",
-            value=tc.get('test_steps', ''),
+            value=current_steps,
             height=150,
             key="edit_tc_steps"
         )
@@ -234,11 +343,15 @@ def edit_test_case_dialog(tc: dict, story_id: str):
 
 def delete_test_case_dialog(tc: dict, story_id: str):
     """Delete a test case with confirmation dialog."""
-    @st.dialog(f"Delete Test Case: {tc.get('test_case_id', 'TC')}")
+    # Get display values (handle both formats)
+    display_id = tc.get('test_case_id') or tc.get('id', 'TC')
+    display_name = tc.get('test_case_name') or tc.get('title', 'Unnamed')
+    
+    @st.dialog(f"Delete Test Case: {display_id}")
     def confirm_delete():
         st.warning("⚠️ **Are you sure you want to delete this test case?**")
         st.write("")
-        st.markdown(f"**{tc.get('test_case_name', 'Unnamed')}**")
+        st.markdown(f"**{display_name}**")
         st.write("")
         
         col1, col2 = st.columns(2)
@@ -391,15 +504,33 @@ def render_test_case_table_compact(test_cases: list):
         st.info("No test cases available")
         return
 
-    # Create simplified DataFrame
+    # Create simplified DataFrame - handle both formats
     df_data = []
 
     for tc in test_cases:
+        # Get ID - try storage format first, then generate format
+        tc_id = tc.get('test_case_id') or tc.get('id', 'N/A')
+        
+        # Get Name/Title - try storage format first, then generate format
+        tc_name = tc.get('test_case_name') or tc.get('title') or tc.get('description', 'N/A')
+        if len(tc_name) > 50:
+            tc_name = tc_name[:50] + "..."
+        
+        # Get Type - try storage format first, then generate format
+        tc_type = tc.get('test_type') or tc.get('type', 'N/A')
+        
+        # Get Criteria - try storage format first, then covers_ac array
+        tc_criteria = tc.get('acceptance_criteria')
+        if not tc_criteria and tc.get('covers_ac'):
+            tc_criteria = ', '.join(tc.get('covers_ac', []))
+        if not tc_criteria:
+            tc_criteria = 'N/A'
+        
         df_data.append({
-            "ID": tc.get('test_case_id', 'N/A'),
-            "Test Case": tc.get('test_case_name', 'N/A')[:50] + "...",  # Truncate
-            "Type": tc.get('test_type', 'N/A'),
-            "Criteria": tc.get('acceptance_criteria', 'N/A')
+            "ID": tc_id,
+            "Test Case": tc_name,
+            "Type": tc_type,
+            "Criteria": tc_criteria
         })
 
     df = pd.DataFrame(df_data)

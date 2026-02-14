@@ -128,11 +128,14 @@ def flatten_test_cases_for_export(test_cases: List[Dict], blank_repeated: bool =
         # 1. First try test_steps_array (structured array)
         if tc.get('test_steps_array'):
             steps = tc['test_steps_array']
-        # 2. Then try steps array (from generate function)
+        # 2. Then try test_steps if it's already an array
+        elif tc.get('test_steps') and isinstance(tc.get('test_steps'), list):
+            steps = tc['test_steps']
+        # 3. Then try steps array (from generate function)
         elif tc.get('steps') and isinstance(tc.get('steps'), list):
             steps = tc['steps']
-        # 3. Finally parse test_steps string (formatted string from storage)
-        elif tc.get('test_steps'):
+        # 4. Finally parse test_steps string (formatted string from storage)
+        elif tc.get('test_steps') and isinstance(tc.get('test_steps'), str):
             steps = parse_test_steps_string(tc['test_steps'])
         
         if not steps:
@@ -153,13 +156,16 @@ def flatten_test_cases_for_export(test_cases: List[Dict], blank_repeated: bool =
                 
                 # Handle step as string or dict
                 if isinstance(step, dict):
-                    step_num = step.get('step_no', i)
+                    # Support multiple field name formats
+                    step_num = step.get('step_number', step.get('step_no', i))
                     step_desc = (
+                        step.get('step_description') or
                         step.get('action') or 
                         step.get('description') or 
                         step.get('step', str(step))
                     )
                     step_expected = (
+                        step.get('step_expected') or
                         step.get('expected_result') or 
                         step.get('expected') or 
                         ''
@@ -321,7 +327,7 @@ def get_clipboard_text(df: pd.DataFrame) -> str:
     return export_df.to_csv(index=False, sep='\t')
 
 
-def style_preview_dataframe(df: pd.DataFrame) -> pd.io.formats.style.Styler:
+def style_preview_dataframe(df: pd.DataFrame):
     """Apply alternating colors to preview dataframe based on test case groups."""
     
     # Remove internal columns for display
@@ -578,40 +584,18 @@ def generate_test_cases(story: Dict, ai_config: Dict, project_id: str):
         acceptance_criteria = test_gen_service._extract_acceptance_criteria(story['requirements'])
         ac_text = "\n".join([f"- {ac['id']}: {ac['text']}" for ac in acceptance_criteria])
         
+        # Import prompts from the prompts module
+        from services.prompts import SIMPLE_SYSTEM_PROMPT, build_simple_user_prompt
+        
         # Build prompts
-        system_prompt = """You are an expert QA engineer. Generate test cases as JSON.
+        system_prompt = SIMPLE_SYSTEM_PROMPT
 
-Output Format:
-{
-  "test_cases": [
-    {
-      "id": "TC001",
-      "title": "Test case title",
-      "description": "What this test validates",
-      "preconditions": ["Precondition 1"],
-      "steps": ["Step 1", "Step 2"],
-      "expected_result": "Expected outcome",
-      "priority": "High|Medium|Low",
-      "type": "Functional|Security|Boundary",
-      "covers_ac": ["AC1"]
-    }
-  ]
-}
-
-Generate 5-15 test cases covering all requirements. Include positive, negative, and edge cases."""
-
-        user_prompt = f"""Generate test cases for:
-
-## Story: {story['title']}
-
-## Requirements:
-{story['requirements']}
-
-## Acceptance Criteria:
-{ac_text}
-
-Return ONLY valid JSON."""
-
+        user_prompt = build_simple_user_prompt(
+            story_title=story['title'],
+            requirements=story['requirements'],
+            acceptance_criteria=ac_text
+        )
+        
         # Initialize OpenAI client (sync for streaming)
         from app.config import settings
         client = OpenAI(api_key=settings.OPENAI_API_KEY)
@@ -659,10 +643,11 @@ Return ONLY valid JSON."""
             result = json.loads(json_str)
             test_cases = result.get('test_cases', [])
             
-            # Add metadata
+            # Add metadata and ensure test_case_id is set
             for i, tc in enumerate(test_cases):
-                if 'id' not in tc:
-                    tc['id'] = f"TC{i+1:03d}"
+                # Ensure test_case_id exists (fallback if LLM didn't provide it)
+                if 'test_case_id' not in tc:
+                    tc['test_case_id'] = f"TC-{i+1:03d}"
                 tc['created_at'] = time.strftime("%Y-%m-%dT%H:%M:%S")
                 tc['status'] = 'pending'
             
@@ -690,10 +675,17 @@ Return ONLY valid JSON."""
         st.subheader(f"📋 Generated Test Cases ({len(test_cases)})")
         
         for i, tc in enumerate(test_cases):
-            with st.expander(f"🧪 {tc.get('id', f'TC{i+1:03d}')}: {tc.get('title', 'Test Case')}", expanded=(i < 2)):
+            # Get display values (handle both old and new formats)
+            tc_id = tc.get('test_case_id') or tc.get('id', f'TC-{i+1:03d}')
+            tc_name = tc.get('test_case_name') or tc.get('title', 'Test Case')
+            tc_desc = tc.get('test_description') or tc.get('description', 'N/A')
+            tc_type = tc.get('test_type') or tc.get('type', 'Functional')
+            
+            with st.expander(f"🧪 {tc_id}: {tc_name}", expanded=(i < 2)):
                 col1, col2 = st.columns([3, 1])
                 with col1:
-                    st.markdown(f"**Description:** {tc.get('description', 'N/A')}")
+                    st.markdown(f"**Description:** {tc_desc}")
+                    st.markdown(f"**Type:** {tc_type}")
                 with col2:
                     priority = tc.get('priority', 'Medium')
                     priority_colors = {'High': '🔴', 'Medium': '🟡', 'Low': '🟢'}
@@ -701,18 +693,56 @@ Return ONLY valid JSON."""
                 
                 if tc.get('preconditions'):
                     st.markdown("**Preconditions:**")
-                    for pre in tc.get('preconditions', []):
-                        st.markdown(f"- {pre}")
+                    preconditions = tc.get('preconditions', [])
+                    if isinstance(preconditions, list):
+                        for pre in preconditions:
+                            st.markdown(f"- {pre}")
+                    else:
+                        st.markdown(preconditions)
                 
-                if tc.get('steps'):
-                    st.markdown("**Steps:**")
-                    for j, step in enumerate(tc.get('steps', []), 1):
-                        st.markdown(f"{j}. {step}")
+                # Handle test_steps - can be array of objects, array of strings, or string
+                test_steps = tc.get('test_steps')
+                steps = tc.get('steps')
                 
-                st.markdown(f"**Expected Result:** {tc.get('expected_result', 'N/A')}")
+                st.markdown("**Steps:**")
+                if test_steps and isinstance(test_steps, list):
+                    # Array of step objects
+                    for step_obj in test_steps:
+                        if isinstance(step_obj, dict):
+                            # Handle multiple field name formats
+                            step_num = step_obj.get('step_number', step_obj.get('step', step_obj.get('step_no', '')))
+                            action = step_obj.get('step_description', step_obj.get('action', step_obj.get('description', '')))
+                            expected = step_obj.get('step_expected', step_obj.get('expected', step_obj.get('expected_result', '')))
+                            st.markdown(f"{step_num}. {action}")
+                            if expected:
+                                st.caption(f"   → Expected: {expected}")
+                        else:
+                            st.markdown(f"- {step_obj}")
+                elif test_steps and isinstance(test_steps, str):
+                    # String format
+                    st.markdown(test_steps)
+                elif steps and isinstance(steps, list):
+                    # Simple array of strings
+                    for j, step in enumerate(steps, 1):
+                        if isinstance(step, dict):
+                            step_num = step.get('step_number', j)
+                            action = step.get('step_description', step.get('action', str(step)))
+                            expected = step.get('step_expected', step.get('expected', ''))
+                            st.markdown(f"{step_num}. {action}")
+                            if expected:
+                                st.caption(f"   → Expected: {expected}")
+                        else:
+                            st.markdown(f"{j}. {step}")
                 
-                if tc.get('covers_ac'):
-                    st.caption(f"Covers: {', '.join(tc.get('covers_ac', []))}")
+                st.markdown(f"**Overall Expected Result:** {tc.get('expected_result', 'N/A')}")
+                
+                # Handle both acceptance_criteria (string) and covers_ac (array)
+                ac = tc.get('acceptance_criteria') or tc.get('covers_ac')
+                if ac:
+                    if isinstance(ac, list):
+                        st.caption(f"Covers: {', '.join(ac)}")
+                    else:
+                        st.caption(f"Covers: {ac}")
 
         # Save test cases to storage
         storage.save_test_cases(story_id, result['test_cases'])

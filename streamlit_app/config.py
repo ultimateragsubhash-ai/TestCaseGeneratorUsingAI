@@ -68,9 +68,13 @@ class StreamlitConfig:
         colors = {
             "Positive": "green",
             "Negative": "red",
-            "Boundary": "orange"
+            "Boundary": "orange",
+            "Functional": "blue",
+            "Security": "purple",
+            "Integration": "cyan",
+            "Performance": "teal"
         }
-        return colors.get(test_type, "gray")
+        return colors.get(test_type, "blue")  # Default to blue for unknown types
 
     @staticmethod
     def get_approval_status_info(status: str) -> Dict:

@@ -402,26 +402,23 @@ The AI generates test cases with:
 ### 🔍 Advanced Retrieval Techniques
 | # | Enhancement | Description |
 |---|-------------|-------------|
-| 3 | **CRAG (Corrective RAG)** | Evaluate retrieval quality and correct if needed |
-| 4 | **Self-RAG** | Self-reflective retrieval with quality validation |
-| 5 | **Hybrid Retriever** | Combine Dense (embeddings) + Sparse (BM25) + Reranker |
-| 6 | **HyDE** | Hypothetical Document Embeddings for better semantic match |
-| 7 | **Query Expansion & Decomposition** | Expand queries for better coverage |
-| 8 | **Parent-Child Chunking** | Precise matching on small chunks, full context from parent |
-| 9 | **Multi-Index Strategy** | Separate indexes for requirements, test cases, bug reports |
-| 10 | **Project-Level Retrieval** | Combine context from current story + other stories in project |
-| 11 | **Contextual Compression** | Compress retrieved context to most relevant parts |
-| 12 | **Enhanced Metadata Filtering** | Filter by story type, date, author, tags before vector search |
-| 13 | **Dynamic Top-K Selection** | Adjust top_k based on query complexity |
+| 3 | **CRAG (Corrective RAG)** | Evaluate retrieval quality and correct if needed. First Fall back with Hybrid Retriever, Second Fall back with Hybrid Retriver + Reranker |
+| 4 | **Hybrid Retriever** | Combine Dense (embeddings) + Sparse (BM25) + Reranker |
+| 5 | **Parent-Child Chunking** | Precise matching on small chunks, full context from parent |
+| 6 | **Multi-Index Strategy** | Separate indexes for requirements, test cases, bug reports |
+| 7 | **Project-Level Retrieval** | Combine context from current story + other stories in project |
+| 8 | **Contextual Compression** | Compress retrieved context to most relevant parts |
+| 9 | **Enhanced Metadata Filtering** | Filter by story type, date, author, tags before vector search |
+| 10 | **Dynamic Top-K Selection** | Adjust top_k based on query complexity |
 
 ### 💾 Caching & Performance
 | # | Enhancement | Description |
 |---|-------------|-------------|
-| 14 | **Semantic Cache** | Cache similar queries to avoid redundant LLM calls |
-| 15 | **Tiered Caching (Redis)** | L1: In-memory, L2: Redis, L3: Persistent storage |
+| 14 | **Semantic Cache** | Cache similar queries to avoid redundant LLM calls (GPT Cache) |
+| 15 | **Tiered Caching (Redis)** | L1: In-memory, L2: Redis, L3: Persistent storage (For Document and other cache) |
 | 16 | **Batch Processing** | Process multiple stories/test cases in parallel |
 
-### 🤖 Prompt & Model Optimization
+### 🤖 Prompt & Model Optimization (Test different techiniques and fix to a one defined approach)
 | # | Enhancement | Description |
 |---|-------------|-------------|
 | 17 | **Few-Shot Learning** | Include domain-specific examples in prompts |
@@ -431,13 +428,13 @@ The AI generates test cases with:
 | 21 | **Parallel Generation** | Generate different test types in parallel |
 | 22 | **Speculative Decoding** | Draft with small model, verify with large model |
 
-### 📈 Quality & Learning
+### 📈 Quality & Learning (For fixing a prompt and make LLM to learn from feedback)
 | # | Enhancement | Description |
 |---|-------------|-------------|
 | 23 | **Feedback Loop** | Track user approvals/rejections to improve prompts |
 | 24 | **A/B Testing Prompts** | Test different prompt versions for quality |
 | 25 | **LLM Quality Scoring** | Use separate LLM to score generated test cases |
-| 26 | **Two-Level Approval** | Auto-review by LLM + Manual review by user |
+| 26 | **Two-Level Approval** | Auto-review by different LLM + Manual review by user |
 
 ### 🔗 Integrations
 | # | Enhancement | Description |
