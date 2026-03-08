@@ -602,3 +602,15 @@ HTTP response body: {"error":{"code":"NOT_FOUND","message":"Resource cloud: aws 
 2026-02-13 21:11:31 - rag_app - INFO - [main.py:528] - API is ready!
 2026-02-13 21:11:32 - rag_app - INFO - [main.py:529] - ============================================================
 2026-02-13 21:18:47 - rag_app - INFO - [main.py:541] - Shutting down QE Test Case Generator - RAG API...
+2026-02-17 14:47:38 - rag_app - INFO - [main.py:496] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-17 14:47:38 - rag_app - INFO - [main.py:498] - ============================================================
+2026-02-17 14:47:38 - rag_app - INFO - [main.py:499] - Starting QE Test Case Generator - RAG API (POC)
+2026-02-17 14:47:38 - rag_app - INFO - [main.py:500] - ============================================================
+2026-02-17 14:47:38 - rag_app - INFO - [main.py:505] - Initializing Document RAG services...
+2026-02-17 14:47:41 - rag_app.vector_service - INFO - [vector_service.py:68] - Connected to Pinecone index: tc-generator
+2026-02-17 14:47:45 - rag_app - INFO - [main.py:510] - ✓ Document RAG services initialized!
+2026-02-17 14:47:45 - rag_app - INFO - [main.py:520] - Initializing document cache service (local)...
+2026-02-17 14:47:45 - rag_app - INFO - [main.py:522] - ✓ Document cache service initialized!
+2026-02-17 14:47:45 - rag_app - INFO - [main.py:527] - ============================================================
+2026-02-17 14:47:45 - rag_app - INFO - [main.py:528] - API is ready!
+2026-02-17 14:47:45 - rag_app - INFO - [main.py:529] - ============================================================

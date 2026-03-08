@@ -113,6 +113,19 @@
       "confluence_id": null,
       "uploaded_file_path": null,
       "created_at": "2026-02-12T14:12:10.679673Z"
+    },
+    {
+      "id": "story_94565aac",
+      "project_id": "proj_546f8fa2",
+      "title": "GBPM GBPM",
+      "requirements": "## Jira: ERLR-106 - As a user with access to the Global Rights page under Rights & Permissions tab, I want to see an updated list of Licensing Rights, So that I can manage rights and permissions effectively.\n\n*Note*: Highlighted in {color:#bf2600}red {color}are the Licensing Rights that are NOT in Prod.\n\n*Licensing Rights to be displayed in sequential order as depicted below:*\n\n# 1st serial\n# 2nd serial\n# Book Club\n# Audio\n# {color:#bf2600}Audio adaptation{color}\n# {color:#bf2600}non dramatic Audio{color}\n# {color:#bf2600}Video adaptation{color}\n# Translation\n# Reprint\n# Permissions, in any media\n# Merchandising\n# All Electronic\n# {color:#bf2600}Electronic Courses{color}\n# {color:#bf2600}AI-Fine Tuning{color}\n# {color:#bf2600}AI-Training Rights{color}\n# {color:#bf2600}AI-RAG/Inference Rights{color}\n# {color:#bf2600}AI-Generative Rights{color}\n# {color:#bf2600}AI-Public Display Rights{color}\n# {color:#bf2600}AI-Product Rights{color}\n# {color:#bf2600}AI-Tokenize{color}\n# {color:#bf2600}AI-Vectorize{color}\n# {color:#bf2600}Multimedia{color}\n# {color:#bf2600}Electronic Media{color}\n# TV/Film\n# {color:#bf2600}Radio{color}\n# {color:#bf2600}Podcast{color}\n# {color:#bf2600}Adaptations{color}\n# {color:#bf2600}Database Rights{color}\n\n### Acceptance Criteria\n*Note*: Highlighted in {color:#bf2600}red {color}are the Licensing Rights that are NOT in Prod.\n\n*Licensing Rights to be displayed in sequential order as depicted below:*\n\n# 1st serial\n# 2nd serial\n# Book Club\n# Audio\n# {color:#bf2600}Audio adaptation{color}\n# {color:#bf2600}non dramatic Audio{color}\n# {color:#bf2600}Video adaptation{color}\n# Translation\n# Reprint\n# Permissions, in any media\n# Merchandising\n# All Electronic\n# {color:#bf2600}Electronic Courses{color}\n# {color:#bf2600}AI-Fine Tuning{color}\n# {color:#bf2600}AI-Training Rights{color}\n# {color:#bf2600}AI-RAG/Inference Rights{color}\n# {color:#bf2600}AI-Generative Rights{color}\n# {color:#bf2600}AI-Public Display Rights{color}\n# {color:#bf2600}AI-Product Rights{color}\n# {color:#bf2600}AI-Tokenize{color}\n# {color:#bf2600}AI-Vectorize{color}\n# {color:#bf2600}Multimedia{color}\n# {color:#bf2600}Electronic Media{color}\n# TV/Film\n# {color:#bf2600}Radio{color}\n# {color:#bf2600}Podcast{color}\n# {color:#bf2600}Adaptations{color}\n# {color:#bf2600}Database Rights{color}",
+      "source_type": "jira",
+      "jira_url": null,
+      "jira_id": "ERLR-106",
+      "confluence_url": null,
+      "confluence_id": null,
+      "uploaded_file_path": null,
+      "created_at": "2026-02-17T09:22:45.770046Z"
     }
   ]
 }

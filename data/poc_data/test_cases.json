@@ -1566,6 +1566,448 @@
       "story_id": "story_7578420b",
       "generated_at": "2026-02-12T16:20:19.417628Z",
       "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-001",
+      "test_case_name": "Display Licensing Rights in Sequential Order",
+      "test_description": "Validate that the Licensing Rights are displayed in the correct sequential order.",
+      "preconditions": [
+        "User is logged in with access to the Global Rights page",
+        "User navigates to Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Access the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Check the order of Licensing Rights",
+          "step_expected": "Licensing Rights are displayed in the specified sequential order"
+        }
+      ],
+      "expected_result": "Licensing Rights are displayed in the correct order as per requirements.",
+      "priority": "High",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-17T14:54:45",
+      "status": "pending",
+      "id": "tc_4df154db",
+      "story_id": "story_94565aac",
+      "generated_at": "2026-02-17T09:24:45.519422Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-002",
+      "test_case_name": "Verify Presence of All Licensing Rights",
+      "test_description": "Ensure all Licensing Rights are present on the Global Rights page.",
+      "preconditions": [
+        "User is logged in with access to the Global Rights page",
+        "User navigates to Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Access the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Check for the presence of each Licensing Right",
+          "step_expected": "All Licensing Rights are present on the page"
+        }
+      ],
+      "expected_result": "All Licensing Rights are displayed on the Global Rights page.",
+      "priority": "High",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-17T14:54:45",
+      "status": "pending",
+      "id": "tc_6c4f925f",
+      "story_id": "story_94565aac",
+      "generated_at": "2026-02-17T09:24:45.519422Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-003",
+      "test_case_name": "Check for Missing Licensing Rights in Prod",
+      "test_description": "Validate that Licensing Rights not in Prod are highlighted correctly.",
+      "preconditions": [
+        "User is logged in with access to the Global Rights page",
+        "User navigates to Rights & Permissions tab"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Access the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Identify Licensing Rights highlighted in red",
+          "step_expected": "Licensing Rights not in Prod are highlighted in red"
+        }
+      ],
+      "expected_result": "Licensing Rights not in Prod are correctly highlighted in red.",
+      "priority": "Medium",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-17T14:54:45",
+      "status": "pending",
+      "id": "tc_3fb1298e",
+      "story_id": "story_94565aac",
+      "generated_at": "2026-02-17T09:24:45.519422Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-004",
+      "test_case_name": "Verify User Access to Global Rights Page",
+      "test_description": "Ensure that only users with appropriate access can view the Global Rights page.",
+      "preconditions": [
+        "User is logged in with appropriate permissions"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Attempt to access the Global Rights page",
+          "step_expected": "User is able to access the page"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Log in as a user without access",
+          "step_expected": "Access to the Global Rights page is denied"
+        }
+      ],
+      "expected_result": "Access is granted or denied based on user permissions.",
+      "priority": "High",
+      "test_type": "Security",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-17T14:54:45",
+      "status": "pending",
+      "id": "tc_696d4fb7",
+      "story_id": "story_94565aac",
+      "generated_at": "2026-02-17T09:24:45.519422Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-005",
+      "test_case_name": "Check for Unauthorized Access to Licensing Rights",
+      "test_description": "Validate that unauthorized users cannot view Licensing Rights.",
+      "preconditions": [
+        "User is logged in without access to Licensing Rights"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Access the Global Rights page",
+          "step_expected": "Access is denied"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Attempt to view Licensing Rights",
+          "step_expected": "User cannot view Licensing Rights"
+        }
+      ],
+      "expected_result": "Unauthorized users cannot access Licensing Rights.",
+      "priority": "High",
+      "test_type": "Security",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-17T14:54:45",
+      "status": "pending",
+      "id": "tc_75f3c0db",
+      "story_id": "story_94565aac",
+      "generated_at": "2026-02-17T09:24:45.519422Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-006",
+      "test_case_name": "Boundary Test for Licensing Rights List",
+      "test_description": "Check the behavior when the Licensing Rights list is empty.",
+      "preconditions": [
+        "User is logged in with access to the Global Rights page",
+        "Licensing Rights list is empty"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Access the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Check for Licensing Rights",
+          "step_expected": "Message indicating no Licensing Rights available is displayed"
+        }
+      ],
+      "expected_result": "User is informed that no Licensing Rights are available.",
+      "priority": "Medium",
+      "test_type": "Boundary",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-17T14:54:45",
+      "status": "pending",
+      "id": "tc_ded071c4",
+      "story_id": "story_94565aac",
+      "generated_at": "2026-02-17T09:24:45.519422Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-007",
+      "test_case_name": "Boundary Test for Maximum Licensing Rights",
+      "test_description": "Check the behavior when the maximum number of Licensing Rights is displayed.",
+      "preconditions": [
+        "User is logged in with access to the Global Rights page",
+        "Licensing Rights list is populated to maximum capacity"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Access the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Check the number of displayed Licensing Rights",
+          "step_expected": "All Licensing Rights are displayed without truncation"
+        }
+      ],
+      "expected_result": "All Licensing Rights are displayed correctly without any truncation.",
+      "priority": "Medium",
+      "test_type": "Boundary",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-17T14:54:45",
+      "status": "pending",
+      "id": "tc_b860de62",
+      "story_id": "story_94565aac",
+      "generated_at": "2026-02-17T09:24:45.519422Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-008",
+      "test_case_name": "Verify Licensing Rights Sorting Functionality",
+      "test_description": "Ensure that Licensing Rights can be sorted correctly.",
+      "preconditions": [
+        "User is logged in with access to the Global Rights page",
+        "Licensing Rights are displayed"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Access the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Sort Licensing Rights by name",
+          "step_expected": "Licensing Rights are sorted alphabetically"
+        }
+      ],
+      "expected_result": "Licensing Rights are sorted correctly when sorted by name.",
+      "priority": "Medium",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-17T14:54:45",
+      "status": "pending",
+      "id": "tc_77e786d2",
+      "story_id": "story_94565aac",
+      "generated_at": "2026-02-17T09:24:45.519422Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-009",
+      "test_case_name": "Check for Licensing Rights Pagination",
+      "test_description": "Validate that Licensing Rights are paginated correctly if there are too many to display at once.",
+      "preconditions": [
+        "User is logged in with access to the Global Rights page",
+        "Licensing Rights list exceeds display limit"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Access the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Check for pagination controls",
+          "step_expected": "Pagination controls are displayed and functional"
+        }
+      ],
+      "expected_result": "Licensing Rights are paginated correctly with functional pagination controls.",
+      "priority": "Medium",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-17T14:54:45",
+      "status": "pending",
+      "id": "tc_d6cb4544",
+      "story_id": "story_94565aac",
+      "generated_at": "2026-02-17T09:24:45.519422Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-010",
+      "test_case_name": "Verify Licensing Rights Filtering Functionality",
+      "test_description": "Ensure that Licensing Rights can be filtered based on user input.",
+      "preconditions": [
+        "User is logged in with access to the Global Rights page",
+        "Licensing Rights are displayed"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Access the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Apply a filter to Licensing Rights",
+          "step_expected": "Licensing Rights are filtered based on the applied criteria"
+        }
+      ],
+      "expected_result": "Licensing Rights are filtered correctly based on user input.",
+      "priority": "Medium",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-17T14:54:45",
+      "status": "pending",
+      "id": "tc_b28d932f",
+      "story_id": "story_94565aac",
+      "generated_at": "2026-02-17T09:24:45.519422Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-011",
+      "test_case_name": "Check for Licensing Rights Update Functionality",
+      "test_description": "Validate that users can update Licensing Rights if they have permission.",
+      "preconditions": [
+        "User is logged in with access to the Global Rights page",
+        "User has permission to update Licensing Rights"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Access the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Select a Licensing Right to update",
+          "step_expected": "Update form is displayed"
+        },
+        {
+          "step_number": 3,
+          "step_description": "Submit the update",
+          "step_expected": "Licensing Right is updated successfully"
+        }
+      ],
+      "expected_result": "Licensing Rights are updated successfully when the user has permission.",
+      "priority": "High",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-17T14:54:45",
+      "status": "pending",
+      "id": "tc_a6dabd55",
+      "story_id": "story_94565aac",
+      "generated_at": "2026-02-17T09:24:45.519422Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-012",
+      "test_case_name": "Check for Licensing Rights Deletion Functionality",
+      "test_description": "Validate that users can delete Licensing Rights if they have permission.",
+      "preconditions": [
+        "User is logged in with access to the Global Rights page",
+        "User has permission to delete Licensing Rights"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Access the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Select a Licensing Right to delete",
+          "step_expected": "Confirmation prompt is displayed"
+        },
+        {
+          "step_number": 3,
+          "step_description": "Confirm deletion",
+          "step_expected": "Licensing Right is deleted successfully"
+        }
+      ],
+      "expected_result": "Licensing Rights are deleted successfully when the user has permission.",
+      "priority": "High",
+      "test_type": "Functional",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-17T14:54:45",
+      "status": "pending",
+      "id": "tc_dc416664",
+      "story_id": "story_94565aac",
+      "generated_at": "2026-02-17T09:24:45.519422Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-013",
+      "test_case_name": "Check for Licensing Rights Edit Permissions",
+      "test_description": "Ensure that only authorized users can edit Licensing Rights.",
+      "preconditions": [
+        "User is logged in with access to the Global Rights page",
+        "User does not have permission to edit Licensing Rights"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Access the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Attempt to edit a Licensing Right",
+          "step_expected": "Access to edit is denied"
+        }
+      ],
+      "expected_result": "Unauthorized users cannot edit Licensing Rights.",
+      "priority": "High",
+      "test_type": "Security",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-17T14:54:45",
+      "status": "pending",
+      "id": "tc_320e2938",
+      "story_id": "story_94565aac",
+      "generated_at": "2026-02-17T09:24:45.519422Z",
+      "approval_status": "draft"
+    },
+    {
+      "test_case_id": "TC-014",
+      "test_case_name": "Check for Licensing Rights Delete Permissions",
+      "test_description": "Ensure that only authorized users can delete Licensing Rights.",
+      "preconditions": [
+        "User is logged in with access to the Global Rights page",
+        "User does not have permission to delete Licensing Rights"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "step_description": "Access the Global Rights page",
+          "step_expected": "Global Rights page is displayed"
+        },
+        {
+          "step_number": 2,
+          "step_description": "Attempt to delete a Licensing Right",
+          "step_expected": "Access to delete is denied"
+        }
+      ],
+      "expected_result": "Unauthorized users cannot delete Licensing Rights.",
+      "priority": "High",
+      "test_type": "Security",
+      "acceptance_criteria": "AC1",
+      "created_at": "2026-02-17T14:54:45",
+      "status": "pending",
+      "id": "tc_1808036f",
+      "story_id": "story_94565aac",
+      "generated_at": "2026-02-17T09:24:45.519422Z",
+      "approval_status": "draft"
     }
   ]
 }
